@@ -101,7 +101,8 @@ export default function Navbar() {
               aria-expanded={industryDropdownOpen}
               aria-haspopup="true"
             >
-              {t('industries.navTitle', 'Industries')} {industryDropdownOpen ? '▴' : '▾'}
+              <span>{t('industries.navTitle', 'Industries')}</span>
+              <span className="nav-dropdown-arrow" aria-hidden="true">{industryDropdownOpen ? '▴' : '▾'}</span>
             </button>
             {industryDropdownOpen && (
               <div className="nav-dropdown-menu">
