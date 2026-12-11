@@ -1070,137 +1070,167 @@
     "realEstate": {
       "slug": "real-estate",
       "icon": "🏠",
+      "heroBadge": "Real Estate AI · Giant Group-Chat Alerting & Brokerage Ops",
       "heroTitle": "AI operations for real estate teams",
-      "heroSub": "A channel-native agent that connects texts, email, appointments, listing files, offers, and follow-ups so the office can respond faster while people stay in control of client communication.",
-      "problems": {
-        "title": "What gets lost between channels",
-        "items": [
-          "A client texts one team member while another holds the email thread. Staff spend time reconstructing the conversation before they can answer.",
-          "New inquiries, appointment changes, and pending documents arrive throughout the day. Without one owner and one list, follow-ups slip.",
-          "Generic automation can send a message without the right history or authority. A brokerage needs reviewable drafts and clear access boundaries."
-        ]
-      },
-      "solutions": {
-        "title": "What your real estate agent can prepare",
+      "heroHeadline": "Silence giant group texts. Surface only the urgent deal alerts.",
+      "heroSub": "Mute noisy 25-person listing, closing, and team group chats while your AI assistant listens silently on a dedicated US line. Receive a private priority alert only when lockbox issues, deadline changes, or VIP client requests hit, plus a clean daily digest of everything else.",
+      "heroPrimaryCta": "Try the Live Group-Chat Simulator",
+      "heroImageAlt": "Sunlit architectural residence with glass walls opening onto a lush garden, reflecting calm real estate operations",
+      "heroStatusTitle": "Silent Group-Chat Guard Active",
+      "heroStatusSub": "4 active listing & closing threads muted · Priority alerts routed privately",
+      "heroProof": [
+        {
+          "value": "95%+ muted",
+          "label": "Group-chat noise filtered (illustrative)"
+        },
+        {
+          "value": "Dedicated line",
+          "label": "Approved US carrier pilot setup"
+        },
+        {
+          "value": "Silent in groups",
+          "label": "Read-only listener, never posts uninvited"
+        },
+        {
+          "value": "Draft-first",
+          "label": "Humans review and send every reply"
+        }
+      ],
+      "overview": {
+        "kicker": "Built for high-volume agents, team leads, and brokers",
+        "title": "Your brokerage runs on text threads. Keep the signal, mute the chaos.",
+        "body": "You cannot leave a 20-person listing or closing thread because one buried message can derail a showing or rate lock. Yet keeping notifications on wrecks client meetings, focus, and sleep. PeopleFree gives your team a dedicated silent listener plus connected email, calendar, and listing context.",
         "items": [
           {
-            "icon": "📧",
-            "title": "Email triage and reply drafts",
-            "desc": "Sort incoming mail, surface urgent client needs, and prepare replies in the right thread for a person to review."
+            "icon": "💬",
+            "iconKey": "smsGroup",
+            "title": "Giant group-chat monitoring",
+            "desc": "Mute noisy SMS, MMS, or team chats on your phone while your AI watches silently on a dedicated, carrier-tested US number."
           },
           {
-            "icon": "📱",
-            "title": "SMS and MMS follow-up",
-            "desc": "With an approved US line, capture supported text conversations and prepare follow-ups. Group MMS and RCS require a carrier and device pilot."
+            "icon": "🔔",
+            "iconKey": "alertBell",
+            "title": "Separate priority alerts",
+            "desc": "Only genuine emergencies (lockbox failures, moved closing deadlines, VIP seller escalations) break through to your private channel."
           },
           {
-            "icon": "📅",
-            "title": "Showing and meeting coordination",
-            "desc": "Summarize schedule changes, identify conflicts, and prepare confirmations for the responsible team member."
+            "icon": "🔗",
+            "iconKey": "context",
+            "title": "Cross-channel deal context",
+            "desc": "Every alert arrives paired with the matching listing sheet, calendar showing, and prior email thread, plus a ready-to-review draft reply."
           },
           {
             "icon": "📋",
-            "title": "Office action list",
-            "desc": "Bring leads, documents, and promised callbacks into one list with owners, source links, and next steps."
+            "iconKey": "digest",
+            "title": "Calm daily brokerage digest",
+            "desc": "Staging updates, vendor ETAs, photo links, and late-night chatter are summarized cleanly once or twice a day so nothing slips."
+          }
+        ]
+      },
+      "problems": {
+        "title": "Why top producers burn out on messaging",
+        "items": [
+          "Giant 15 to 30+ person group texts buzz nonstop with staging chatter, photo links, contractor ETAs, and late-night thank-yous, drowning out the one message that matters.",
+          "A lockbox code fails 20 minutes before a showing or a lender moves an appraisal deadline up 24 hours, buried 35 messages up in a muted or chaotic thread.",
+          "A buyer texts one team member while another holds the email thread and calendar invite, forcing staff to reconstruct history before replying.",
+          "Generic automation that auto-replies inside client or vendor group chats risks embarrassment, bad advice, or leaking private brokerage notes."
+        ]
+      },
+      "operationsStory": {
+        "kicker": "Calm Operations Architecture",
+        "title": "Four quiet operating lanes working behind every listing and closing",
+        "sub": "From silent SMS group monitoring to cross-channel client drafts, your assistant handles the background triage while you stay focused in the room.",
+        "imageAlt": "Architectural floorplan rolled out beside brass house keys, coffee, and eucalyptus on a sunlit wood desk",
+        "imageCaption": "Every listing thread, showing calendar, and closing milestone organized into one calm operating view.",
+        "lanes": [
+          {
+            "iconKey": "smsGroup",
+            "label": "Lane 01",
+            "title": "Giant Group Chat Guard",
+            "desc": "Listens read-only in noisy listing, vendor, and team threads using your custom VIP, lockbox, and deadline rules."
+          },
+          {
+            "iconKey": "context",
+            "label": "Lane 02",
+            "title": "Cross-Channel Client Context",
+            "desc": "Connects approved email threads, texts, and property records so alerts include exact codes, dates, and history."
+          },
+          {
+            "iconKey": "calendar",
+            "label": "Lane 03",
+            "title": "Showing & Closing Coordination",
+            "desc": "Spots schedule conflicts, tracks promised follow-ups, and prepares confirmations for the responsible agent or TC."
+          },
+          {
+            "iconKey": "digest",
+            "label": "Lane 04",
+            "title": "Daily Brokerage Digest",
+            "desc": "Rolls all non-urgent vendor updates, staging notes, and team chatter into a crisp morning or evening brief."
+          }
+        ]
+      },
+      "solutions": {
+        "title": "What your real estate AI assistant prepares every day",
+        "items": [
+          {
+            "icon": "📱",
+            "iconKey": "smsGroup",
+            "title": "Silent SMS & MMS group watch",
+            "desc": "Configured on an approved US line during pilot onboarding. Monitors high-volume group texts silently and escalates only rule-matched urgencies."
+          },
+          {
+            "icon": "📧",
+            "iconKey": "inbox",
+            "title": "Unified email & text triage",
+            "desc": "Sort incoming buyer, seller, and lender messages across channels, surface urgent needs, and prepare thread-accurate drafts for human review."
+          },
+          {
+            "icon": "📅",
+            "iconKey": "calendar",
+            "title": "Showing & deadline tracking",
+            "desc": "Cross-check incoming reschedule requests and contingency shifts against your calendar and transaction milestones before conflicts hit."
+          },
+          {
+            "icon": "📋",
+            "iconKey": "closing",
+            "title": "Brokerage action list & digests",
+            "desc": "Keep leads, promised documents, feedback follow-ups, and non-urgent group updates organized with clear owners and source links."
           }
         ]
       },
       "examples": {
-        "title": "Inside a better day at the office",
+        "title": "Inside a calmer day at the brokerage",
         "items": [
           {
-            "title": "Multiple texts triaged together",
-            "desc": "A buyer asks to reschedule, a seller wants feedback, and another agent sends an offer package within minutes.",
-            "real": "The agent ties each text to the right record, drafts the safe replies, requests broker approval for the offer package, and keeps the operator in control."
+            "title": "Lockbox crisis caught inside a 20-person thread",
+            "desc": "A buyer agent texts at 2:09 PM that the Supra box is flashing red right before a 2:30 showing, surrounded by staging and photo chatter.",
+            "real": "The assistant keeps the group muted, pushes an immediate private alert with the backup keypad code from the listing sheet, and drafts the direct reply for you to send."
           },
           {
-            "title": "A text reply with email history",
-            "desc": "A prospect replies to the brokerage number after an earlier email exchange.",
-            "real": "The agent finds the email context, prepares a reply, and leaves the send action to the responsible person."
+            "title": "Appraisal deadline moved up inside vendor chat",
+            "desc": "Between plumber invoices and paint updates, the lender warns that underwriting needs signed paperwork 24 hours earlier.",
+            "real": "The assistant flags the rate-lock risk immediately, alerts the agent and TC privately, and leaves all routine contractor updates for the morning digest."
           },
           {
-            "title": "A handoff that stays visible",
-            "desc": "An agent promises a buyer a document while an assistant handles the showing schedule.",
-            "real": "The owner, due time, and source record stay together until the work is complete."
-          }
-        ]
-      },
-      "howItWorks": {
-        "title": "Start with one office workflow",
-        "steps": [
-          {
-            "title": "Choose the first job",
-            "desc": "Pick a high-value workflow such as inbox triage, lead follow-up, or appointment coordination."
-          },
-          {
-            "title": "Connect and test",
-            "desc": "Approve the data sources and people who can use them. Test texting and group messaging on the intended carrier before relying on them."
-          },
-          {
-            "title": "Review, then expand",
-            "desc": "Staff review early drafts and correct the agent. Add more workflows after the first one is dependable."
-          }
-        ]
-      },
-      "cta": {
-        "title": "Give your office a calmer follow-up lane.",
-        "sub": "Tell us where texts, emails, and appointments get tangled. We will scope the first workflow and review rules.",
-        "button": "Discuss your brokerage workflow →"
-      },
-      "heroProof": [
-        {
-          "value": "Office-wide",
-          "label": "Built around the brokerage"
-        },
-        {
-          "value": "Email + text",
-          "label": "One follow-up view when connected"
-        },
-        {
-          "value": "Human review",
-          "label": "Client messages stay in your hands"
-        }
-      ],
-      "overview": {
-        "kicker": "For brokerage teams",
-        "title": "Your office has the context. Give it a way to act.",
-        "body": "Leads arrive in one inbox, clients reply by text, showing details live on a calendar, and the next step hides in a document. A dedicated agent can connect those approved sources and prepare the work for the right person to review.",
-        "items": [
-          {
-            "icon": "📬",
-            "title": "Shared inbox clarity",
-            "desc": "Sort inquiries, requests, and updates into a short action list with the source conversation attached."
-          },
-          {
-            "icon": "💬",
-            "title": "Text with context",
-            "desc": "When a dedicated line is connected, bring replies into the same follow-up view as email. Group texting is tested with your carrier before rollout."
-          },
-          {
-            "icon": "📅",
-            "title": "Appointments and handoffs",
-            "desc": "Track who owns the next step, what was promised, and when the office needs to respond."
-          },
-          {
-            "icon": "📄",
-            "title": "Documents ready for review",
-            "desc": "Organize the details staff need for listing packets, client updates, and recurring office work."
+            "title": "Multiple client texts triaged with email history",
+            "desc": "A buyer asks to move a showing, a VIP seller asks for yesterday’s feedback, and a co-op agent sends an offer package within minutes.",
+            "real": "Each message is tied to its property record and prior emails, safe replies are drafted for review, and the offer package is routed for broker approval."
           }
         ]
       },
       "directAccess": {
-        "kicker": "Texts become a controlled action list",
-        "title": "The real estate agent can triage multiple incoming texts at once",
-        "sub": "When buyers, sellers, agents, and staff text at the same time, the agent ties each message back to the right email thread, calendar event, and client record, then drafts replies for review.",
-        "note": "SMS/MMS, WhatsApp, email, and calendar access are configured around your approved line, carrier, and brokerage review rules.",
+        "kicker": "Private alert & triage lane",
+        "title": "Talk directly to your assistant on the channel you prefer",
+        "sub": "While giant group chats stay muted on your phone, your private channel gives you one calm place to receive priority alerts, ask for listing details, and approve drafts.",
+        "note": "SMS/MMS/RCS group listening, dedicated US number provisioning, and email/calendar connections are configured and carrier-tested during your pilot.",
         "agentName": "Real Estate Ops Agent",
-        "status": "Monitoring approved text and email channels",
-        "liveLabel": "Review-first",
-        "windowLabel": "Example real estate text triage",
+        "status": "Silent in 6 muted group chats · Private alert channel active",
+        "liveLabel": "Read-only in groups",
+        "windowLabel": "Example real estate priority alert and triage conversation",
         "channels": [
           {
             "initial": "SMS",
-            "name": "Texts"
+            "name": "Dedicated US Line"
           },
           {
             "initial": "WA",
@@ -1217,26 +1247,92 @@
         ],
         "messages": [
           {
-            "from": "user",
-            "sender": "Buyer text",
-            "text": "Can we move the 4:30 showing to 5:15? Also is the garage heated?"
+            "from": "agent",
+            "sender": "Priority Alert · 418 Oakridge",
+            "text": "Urgent from the muted 18-person listing group: Buyer agent Sarah Lin reports the lockbox rejected code 4821 ahead of her 2:30 showing. Backup side-gate keypad code is 7390#. Ready-to-send direct SMS drafted for your review."
           },
           {
             "from": "user",
-            "sender": "Seller text",
-            "text": "Any feedback from yesterday’s showing?"
-          },
-          {
-            "from": "user",
-            "sender": "Agent text",
-            "text": "Offer package just came in. Who needs to review first?"
+            "sender": "Lead Agent",
+            "text": "Got it, I texted Sarah directly. Did anything else urgent happen in the Harbor View closing group?"
           },
           {
             "from": "agent",
-            "sender": "Agent",
-            "text": "I matched all three to their records. Drafted the buyer scheduling reply, found the garage note in the listing file, prepared a seller update, and marked the offer package for broker approval before anyone sends."
+            "sender": "Real Estate Ops Agent",
+            "text": "Nothing urgent in Harbor View since noon: plumber invoice and HOA upload were logged for your 6:00 PM digest. One item to watch: VIP seller Dr. Patel has not received yesterday’s showing feedback yet. Draft summary is waiting for your OK."
           }
         ]
+      },
+      "controls": {
+        "kicker": "Brokerage-Grade Safety & Privacy",
+        "title": "Built to protect client trust and never embarrass your team",
+        "sub": "Group chats include outside agents, vendors, lenders, and clients. Every PeopleFree real estate deployment enforces strict silent-listener and privacy boundaries from day one.",
+        "items": [
+          {
+            "title": "Read-only silent listener by default",
+            "desc": "The group-watching lane only observes and triages. Your AI assistant never replies into a group chat uninvited."
+          },
+          {
+            "title": "Strict privacy wall between private records and groups",
+            "desc": "Client notes, commission terms, seller motivation, and private brokerage context stay strictly inside your private channel and never leak back into shared threads."
+          },
+          {
+            "title": "Custom VIP, listing, and quiet-hours rules",
+            "desc": "You decide which VIP clients, lockbox phrases, and contingency deadlines break through after 9 PM, and what waits cleanly for the morning digest."
+          },
+          {
+            "title": "Draft-first, human-in-the-loop sending",
+            "desc": "Every external text, email, or feedback update is prepared as a reviewable draft so agents and brokers stay in full control of client communication."
+          },
+          {
+            "title": "Honest carrier & US number verification",
+            "desc": "Group SMS, MMS, and RCS behavior varies by carrier and device mix. We provision an approved US number and test real group threads with your team before rollout."
+          }
+        ]
+      },
+      "howItWorks": {
+        "title": "Start with your noisiest group chats in three steps",
+        "steps": [
+          {
+            "title": "Pick 2 to 3 noisy threads & define urgency",
+            "desc": "Choose the listing, closing, or team group chats driving the most fatigue and list your VIPs, lockbox triggers, deadlines, and quiet hours."
+          },
+          {
+            "title": "Provision & carrier-test your dedicated line",
+            "desc": "We configure an approved US number and test group SMS/MMS/RCS capture plus your private alert channel (SMS, WhatsApp, or email) on your real devices."
+          },
+          {
+            "title": "Mute the threads, tune rules, then expand",
+            "desc": "Mute the noisy groups on your phone, review early alerts and daily digests, refine sensitivity, and connect inbox, calendar, and showing workflows when ready."
+          }
+        ]
+      },
+      "pilot": {
+        "title": "A focused 2-week brokerage pilot",
+        "sub": "Prove real noise reduction on live group chats before rolling out across the whole office.",
+        "items": [
+          {
+            "metric": "Days 1 to 3",
+            "label": "US number provisioning, carrier verification, and privacy boundary setup"
+          },
+          {
+            "metric": "Days 4 to 7",
+            "label": "Silent monitoring live on 2 to 3 noisy listing or closing group threads"
+          },
+          {
+            "metric": "Week 2",
+            "label": "Tune VIP, lockbox, and quiet-hours alert rules plus Daily Digest format"
+          },
+          {
+            "metric": "Go-Live",
+            "label": "Expand across agents, shared inboxes, showing calendars, and TC handoffs"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to mute your noisiest group chats without missing a deal?",
+        "sub": "Tell us which listing, closing, or team threads drain your day. We will scope a 2-week silent-listener pilot with your urgency rules.",
+        "button": "Scope your brokerage pilot →"
       }
     },
     "content": {
