@@ -9,7 +9,7 @@
   "hero": {
     "title1": "Agentes de IA que sua equipe pode chamar.",
     "title2": " O trabalho real anda.",
-    "sub": "A PeopleFree.work cria agentes de IA que trabalham nos canais que sua equipe já usa: email, mensagens, WhatsApp, Telegram, Signal, Slack, calendários, documentos e ferramentas do negócio.",
+    "sub": "Comece com arquivos autorizados. Conectar e-mail, sistemas e mensagens exige configuração, permissão e testes separados. As capacidades variam por implantação.",
     "subBold": "Eles cuidam do trabalho de fundo para as pessoas focarem em julgamento, relações, criatividade e estratégia.",
     "meetTeam": "Ver exemplos",
     "getInTouch": "Fale conosco"
@@ -20,7 +20,7 @@
     "sickDays": "Revisao humana",
     "languages": "Idiomas compatíveis",
     "current": {
-      "availabilityValue": "24/7",
+      "availabilityValue": "Escopo configurado",
       "availabilityLabel": "Coordenação de fundo",
       "emailValue": "Mensagens + email",
       "emailLabel": "Canais nativos",
@@ -68,7 +68,7 @@
   },
   "dailyLayer": {
     "sectionTitle": "Uma camada operacional diária que a sua equipe pode chamar",
-    "sectionSub": "A integração conecta o seu agente ao email, calendário, documentos, relatórios, mensagens de texto e canais de chat que a empresa já usa. Depois disso, as pessoas podem pedir ajuda pelas ferramentas normais e receber uma lista curta do que precisa de atenção.",
+    "sectionSub": "Explore os dados necessários, o que o agente pode preparar e a decisão que fica com você. Comece com arquivos autorizados. Conectar e-mail, sistemas e mensagens exige configuração, permissão e testes separados. As capacidades variam por implantação.",
     "sources": {
       "email": "Email",
       "calendar": "Calendário",
@@ -322,8 +322,8 @@
       },
       "voiceBilling": {
         "title": "Faturação por voz",
-        "desc": "Dite entradas de tempo e notas de faturação por voz. A sua IA transcreve, estrutura e regista automaticamente.",
-        "real": "Um advogado dita entradas de faturamento por mensagem de voz. A IA transcreve e estrutura automaticamente os registros faturaveis."
+        "desc": "Lançamentos propostos com fontes e incertezas visíveis.",
+        "real": "Um advogado verifica fatos, tempo e cobranças. Nenhum tempo é presumido. Preparação documental e de faturamento; o julgamento jurídico fica com o advogado."
       },
       "legalResearch": {
         "title": "Pesquisa jurídica e redação",
@@ -342,8 +342,8 @@
       },
       "corpTax": {
         "title": "Fiscalidade e contabilidade empresarial",
-        "desc": "Entrega declarações fiscais, gera faturas, categoriza despesas e acompanha obrigações fiscais empresariais.",
-        "real": "Um agente de operações contábeis preparou suporte T4A e T5, além de um pacote T2 para revisão humana em uma pequena empresa."
+        "desc": "Exceções de conciliação e rascunho de lembrete.",
+        "real": "Um contador verifica saldos e disputas, depois aprova o contato. Um contador verifica impostos, cálculos de folha e obrigações. Este exemplo não entrega declarações nem realiza pagamentos."
       },
       "codeReview": {
         "title": "Revisão de código e deployment",
@@ -352,13 +352,13 @@
       },
       "hourTracking": {
         "title": "Rastreamento de horas do cliente",
-        "desc": "Regista horas faturáveis automaticamente, rota folhas de acompanhamento quando ficam completas e alerta quando os orçamentos estão baixos.",
-        "real": "Um assistente IA rastreia horas de cliente em planilhas compartilhadas com rotacao automatica de abas e alertas de orcamento."
+        "desc": "Lançamentos propostos com fontes e incertezas visíveis.",
+        "real": "Um advogado verifica fatos, tempo e cobranças. Nenhum tempo é presumido. Preparação documental e de faturamento; o julgamento jurídico fica com o advogado."
       },
       "infraMonitor": {
         "title": "Monitorização de infraestrutura",
-        "desc": "Monitoriza servidores 24/7 com auto-cura: deteta falhas, tenta reparação automática e escala apenas quando necessário.",
-        "real": "Um engenheiro de operacoes IA executa verificacoes de saude em multiplas instancias de servidor, auto-repara servicos quebrados e gerencia backups criptografados."
+        "desc": "Resumo da mudança, riscos e perguntas de lançamento abertas.",
+        "real": "Um engenheiro revisa código, lançamento e resultado em produção. Alertas e registros autorizados viram uma proposta de resposta. Engenheiros aprovam reparos e lançamentos; cobertura e procedimentos exigem configuração separada."
       },
       "docProcessing": {
         "title": "Processamento de documentos",
@@ -388,7 +388,7 @@
       "familyCoord": {
         "title": "Coordenação do grupo familiar",
         "desc": "Monitoriza chats do grupo familiar, cria automaticamente eventos de calendário a partir de conversas e encaminha alertas escolares.",
-        "real": "Quando alguem menciona planos de jantar no grupo familiar, a IA cria automaticamente um evento no calendario."
+        "real": "O agente propõe um evento com contexto autorizado para confirmação humana."
       },
       "kidsEducation": {
         "title": "Planeamento educacional dos filhos",
@@ -446,9 +446,9 @@
       "slug": "legal",
       "icon": "⚖️",
       "heroTitle": "Operações de IA para escritórios jurídicos",
-      "heroSub": "Um agente jurídico transforma áudios, emails, calendários e documentos em rascunhos de faturamento, prazos, pesquisa e respostas para revisar.",
+      "heroSub": "Lançamentos propostos com fontes e incertezas visíveis. Preparação documental e de faturamento; o julgamento jurídico fica com o advogado.",
       "solutions": {
-        "title": "Como a IA resolve",
+        "title": "Jurídico / O agente prepara",
         "items": [
           {
             "icon": "🎙️",
@@ -528,10 +528,10 @@
         "kicker": "Pergunte pelas ferramentas que voce ja usa",
         "title": "O agente juridico responde por email, Signal e notas de voz",
         "sub": "Envie uma instrucao rapida pelo canal de confianca. O agente prepara anotacoes de faturamento, checagens de prazos, pacotes de pesquisa e respostas em rascunho sem enviar mensagens ao cliente ate uma pessoa aprovar.",
-        "note": "Canais comuns incluem email, Signal, Telegram, notas de voz, calendario e pastas de documentos, configurados segundo as regras de confidencialidade do escritorio.",
+        "note": "Comece com arquivos autorizados. Conectar e-mail, sistemas e mensagens exige configuração, permissão e testes separados. As capacidades variam por implantação.",
         "agentName": "Agente juridico",
-        "status": "Aguardando instrucoes revisadas",
-        "liveLabel": "Revisao primeiro",
+        "status": "Exemplo ilustrativo, sem conexão ativa",
+        "liveLabel": "Rascunho para revisão",
         "windowLabel": "Exemplo de chat com agente juridico",
         "channels": [
           {
@@ -579,29 +579,29 @@
       "slug": "manufacturing",
       "icon": "MFG",
       "heroTitle": "Operações de IA para manufatura",
-      "heroSub": "Um agente dedicado de operações com IA monitora caixas de entrada, ERP, vendas, estoque, contas a receber, envios, relatórios e canais da equipe para que a liderança veja o negócio com clareza todos os dias.",
+      "heroSub": "Lista de exceções separando estoque, compromissos e chegadas desconhecidas. Os arquivos exportados já permitem relatórios úteis. O ERP exige conexão delimitada.",
       "heroProof": [
         {
-          "value": "24/7",
+          "value": "Escopo configurado",
           "label": "monitoramento de email, ERP e operações"
         },
         {
-          "value": "3 vezes/dia",
+          "value": "Agenda acordada",
           "label": "briefings executivos quando você quiser"
         },
         {
-          "value": "Pronto para ERP",
+          "value": "Arquivos autorizados",
           "label": "relatórios de vendas, estoque, recebíveis, backlog e faltas"
         },
         {
-          "value": "Links de relatórios",
+          "value": "Relatórios com fontes",
           "label": "painéis interativos com exportações CSV"
         }
       ],
       "overview": {
         "kicker": "O que você realmente compra",
-        "title": "Não é um chatbot. É um analista de manufatura sempre atento.",
-        "body": "A maioria dos fabricantes já tem os dados. Eles estão espalhados por email, tabelas de ERP, planilhas, conversas com clientes, notas de fornecedores, calendários e conhecimento operacional. O agente fica sobre esses sistemas, transforma atividade bruta em julgamento operacional e entrega aos líderes relatórios, resumos e rascunhos de acompanhamento antes que o dia escape.",
+        "title": "Análise operacional com fontes autorizadas",
+        "body": "Exportações datadas de pedidos, estoque e fornecimento, com definições acordadas. Lista de exceções separando estoque, compromissos e chegadas desconhecidas. Os arquivos exportados já permitem relatórios úteis. O ERP exige conexão delimitada.",
         "items": [
           {
             "icon": "📬",
@@ -611,7 +611,7 @@
           {
             "icon": "🧾",
             "title": "Analista de relatórios ERP",
-            "desc": "Consulta dados de pedidos, faturas, estoque, clientes, produtos, backlog, contas a receber e envios usando regras de relatório combinadas com sua equipe."
+            "desc": "Lista de exceções separando estoque, compromissos e chegadas desconhecidas. Os arquivos exportados já permitem relatórios úteis. O ERP exige conexão delimitada."
           },
           {
             "icon": "📊",
@@ -635,7 +635,7 @@
         ]
       },
       "solutions": {
-        "title": "O que o agente de manufatura pode assumir",
+        "title": "Indústria / O agente prepara",
         "items": [
           {
             "icon": "📬",
@@ -645,12 +645,12 @@
           {
             "icon": "🌅",
             "title": "Briefings executivos diários",
-            "desc": "Produz atualizações de manhã, meio-dia e fim do dia sobre calendário, email, pulso de vendas, envios, cobrança, estoque, faltas, câmbio, clima e notícias de mercado relevantes."
+            "desc": "Prepara um resumo de fontes autorizadas em uma agenda acordada. Cobertura, atualização e entrega exigem configuração e verificação."
           },
           {
             "icon": "🏭",
-            "title": "BI de ERP no estilo SYSPRO",
-            "desc": "Executa relatórios governados de vendas, backlog, envelhecimento de contas a receber, estoque, concentração de clientes, movimento de produtos, exposição a faltas e comparações históricas."
+            "title": "Relatórios com fontes",
+            "desc": "Lista de exceções separando estoque, compromissos e chegadas desconhecidas. Os arquivos exportados já permitem relatórios úteis. O ERP exige conexão delimitada."
           },
           {
             "icon": "📈",
@@ -665,7 +665,7 @@
           {
             "icon": "🔐",
             "title": "Checagens de confiabilidade e segurança",
-            "desc": "Executa checagens diárias de disponibilidade, backups, disco, memória, portas públicas, permissões, saúde de entrega e verificação de links de relatórios."
+            "desc": "Alertas e registros autorizados viram uma proposta de resposta. Engenheiros aprovam reparos e lançamentos; cobertura e procedimentos exigem configuração separada."
           }
         ]
       },
@@ -940,11 +940,11 @@
       "directAccess": {
         "kicker": "Pergunte do chão de fábrica, do escritório ou da estrada",
         "title": "Fale com o agente de manufatura pelo Teams, WhatsApp, email ou Telegram",
-        "sub": "Líderes podem pedir relatórios, aprovar rascunhos e checar exceções sem abrir outro painel. O agente traz contexto de ERP, email, envios e recebíveis de volta ao canal onde a pergunta começou.",
-        "note": "Os canais podem incluir Telegram, WhatsApp, Signal, email, Slack, Microsoft Teams ou um chat web privado, conforme sua política de segurança e regras de aprovação.",
+        "sub": "Os arquivos exportados já permitem relatórios úteis. O ERP exige conexão delimitada. Comece com arquivos autorizados. Conectar e-mail, sistemas e mensagens exige configuração, permissão e testes separados. As capacidades variam por implantação.",
+        "note": "Comece com arquivos autorizados. Conectar e-mail, sistemas e mensagens exige configuração, permissão e testes separados. As capacidades variam por implantação.",
         "agentName": "Agente de Operações de Manufatura",
-        "status": "Ativo nos canais aprovados",
-        "liveLabel": "Ao vivo",
+        "status": "Exemplo ilustrativo, sem conexão ativa",
+        "liveLabel": "Rascunho para revisão",
         "windowLabel": "Exemplo de chat com agente de manufatura",
         "channels": [
           {
@@ -975,23 +975,18 @@
         "messages": [
           {
             "from": "user",
-            "sender": "Diretor de operações",
-            "text": "O que mudou durante a noite? Me dê a versão curta antes da reunião de produção."
+            "sender": "Você fornece",
+            "text": "Quais pedidos abertos precisam de revisão de disponibilidade?"
           },
           {
             "from": "agent",
-            "sender": "Agente",
-            "text": "Três itens precisam de atenção: dois emails prioritários de clientes, um envio agora em risco para sexta-feira e 11 itens de estoque abaixo do ponto de reposição. Marquei premissas onde os dados do ERP estavam defasados."
+            "sender": "O agente prepara",
+            "text": "Lista de exceções separando estoque, compromissos e chegadas desconhecidas."
           },
           {
             "from": "user",
-            "sender": "Líder de vendas",
-            "text": "Monte uma comparação de clientes e produtos em 12 meses para as principais contas. Inclua CSVs e um painel compartilhável."
-          },
-          {
-            "from": "agent",
-            "sender": "Agente",
-            "text": "Pronto. Gerei o painel, anexei o pacote CSV, conferi o link e redigi um resumo claro para aprovação."
+            "sender": "Você decide",
+            "text": "A operação confirma disponibilidade e promessas ao cliente."
           }
         ]
       },
@@ -1040,30 +1035,30 @@
         ]
       },
       "pilot": {
-        "title": "Um piloto focado pode provar valor rapidamente",
-        "sub": "A maioria das equipes começa com um fluxo executivo e expande depois que as regras de relatório e o modelo de confiança são comprovados.",
+        "title": "Uma sequência de avaliação proposta",
+        "sub": "Os arquivos exportados já permitem relatórios úteis. O ERP exige conexão delimitada. Comece com arquivos autorizados. Conectar e-mail, sistemas e mensagens exige configuração, permissão e testes separados. As capacidades variam por implantação.",
         "items": [
           {
-            "metric": "Semana 1",
+            "metric": "01",
             "label": "Mapear sistemas, caixas prioritárias, definições de relatório e aprovações de entrega"
           },
           {
-            "metric": "Semana 2",
+            "metric": "02",
             "label": "Gerar os primeiros briefings e painéis de amostra com dados aprovados"
           },
           {
-            "metric": "Semana 3",
+            "metric": "03",
             "label": "Adicionar relatórios programados, exportações CSV, checagem de links e alertas de exceção"
           },
           {
-            "metric": "Semana 4",
+            "metric": "04",
             "label": "Revisar ROI, ajustar regras e escolher a próxima linha operacional"
           }
         ]
       },
       "cta": {
         "title": "Dê à sua equipe de manufatura um analista de operações com IA.",
-        "sub": "Um agente pode responder pelo Teams ou WhatsApp, ler o ERP, gerar o relatório, verificar o link e preparar acompanhamentos enquanto sua equipe toca o negócio.",
+        "sub": "Lista de exceções separando estoque, compromissos e chegadas desconhecidas. Os arquivos exportados já permitem relatórios úteis. O ERP exige conexão delimitada.",
         "button": "Criar seu agente de manufatura →"
       }
     },
@@ -1071,7 +1066,7 @@
       "slug": "real-estate",
       "icon": "🏠",
       "heroTitle": "Operações de IA para equipes imobiliárias",
-      "heroSub": "Dê à imobiliária uma visão clara dos contatos, conversas com clientes, compromissos e acompanhamentos. Sua equipe controla cada mensagem ao cliente.",
+      "heroSub": "Lista privada de acompanhamentos com fontes e respostas propostas. O acesso a grupos SMS/MMS/RCS exige piloto com consentimento e testes de operadora. Não há monitoramento ativo demonstrado aqui.",
       "problems": {
         "title": "Quando o contexto se perde entre canais",
         "items": [
@@ -1081,27 +1076,27 @@
         ]
       },
       "solutions": {
-        "title": "O que o agente imobiliário pode preparar",
+        "title": "Imobiliário / O agente prepara",
         "items": [
           {
             "icon": "📧",
             "title": "Triagem de e-mail e rascunhos",
-            "desc": "Classifica mensagens, destaca necessidades urgentes e prepara respostas no tópico correto para revisão humana."
+            "desc": "Lista privada de acompanhamentos com fontes e respostas propostas."
           },
           {
             "icon": "📱",
             "title": "Acompanhamento por SMS e MMS",
-            "desc": "Com uma linha americana aprovada, registra conversas compatíveis e prepara contatos. Grupos MMS e RCS exigem um teste real."
+            "desc": "O acesso a grupos SMS/MMS/RCS exige piloto com consentimento e testes de operadora. Não há monitoramento ativo demonstrado aqui."
           },
           {
             "icon": "📅",
             "title": "Coordenação de visitas",
-            "desc": "Resume mudanças, identifica conflitos e prepara confirmações para a pessoa responsável."
+            "desc": "O corretor confirma prazos, destinatários e envios."
           },
           {
             "icon": "📋",
             "title": "Lista de ações da equipe",
-            "desc": "Reúne contatos, documentos e retornos prometidos com responsáveis, fontes e próximas etapas."
+            "desc": "Mensagens autorizadas, atualizações do escritório e prioridades acordadas."
           }
         ]
       },
@@ -1130,21 +1125,21 @@
         "steps": [
           {
             "title": "Escolha a primeira tarefa",
-            "desc": "Selecione triagem de e-mail, acompanhamento de contatos ou coordenação de visitas."
+            "desc": "Escolha um fluxo, autorize seus dados e revisores e teste antes de ampliar."
           },
           {
             "title": "Conecte e teste",
-            "desc": "Aprove fontes e usuários. Teste SMS e grupos com a operadora escolhida antes de depender deles."
+            "desc": "O acesso a grupos SMS/MMS/RCS exige piloto com consentimento e testes de operadora. Não há monitoramento ativo demonstrado aqui."
           },
           {
             "title": "Revise e amplie",
-            "desc": "A equipe revisa os primeiros rascunhos e corrige o agente. Acrescente fluxos quando o primeiro for confiável."
+            "desc": "O corretor confirma prazos, destinatários e envios."
           }
         ]
       },
       "cta": {
         "title": "Devolva tempo à sua equipe",
-        "sub": "Conte onde sua equipe perde o fio da conversa. Vamos definir um primeiro fluxo útil e suas regras de revisão.",
+        "sub": "Escolha um fluxo, autorize seus dados e revisores e teste antes de ampliar.",
         "button": "Conversar sobre sua operação →"
       },
       "heroProof": [
@@ -1164,77 +1159,60 @@
       "overview": {
         "kicker": "Para equipes imobiliárias",
         "title": "Sua equipe tem o contexto. Transforme-o em ação.",
-        "body": "Os contatos chegam por e-mail, clientes respondem por SMS, visitas estão no calendário e a próxima etapa fica em um documento. Um agente dedicado conecta fontes aprovadas e prepara o trabalho para revisão.",
+        "body": "Mensagens autorizadas, atualizações do escritório e prioridades acordadas. Lista privada de acompanhamentos com fontes e respostas propostas. O acesso a grupos SMS/MMS/RCS exige piloto com consentimento e testes de operadora. Não há monitoramento ativo demonstrado aqui.",
         "items": [
           {
             "icon": "📬",
             "title": "Caixa compartilhada clara",
-            "desc": "Organiza consultas e atualizações em uma lista curta com a conversa original."
+            "desc": "Lista privada de acompanhamentos com fontes e respostas propostas."
           },
           {
             "icon": "💬",
             "title": "SMS com contexto",
-            "desc": "Com uma linha dedicada, reúne respostas por texto e e-mail. Conversas em grupo são testadas com a operadora antes do uso."
+            "desc": "O acesso a grupos SMS/MMS/RCS exige piloto com consentimento e testes de operadora. Não há monitoramento ativo demonstrado aqui."
           },
           {
             "icon": "📅",
             "title": "Compromissos e repasses",
-            "desc": "Acompanha o responsável pela próxima etapa, o que foi prometido e quando responder."
+            "desc": "O corretor confirma prazos, destinatários e envios."
           },
           {
             "icon": "📄",
             "title": "Documentos para revisão",
-            "desc": "Organiza dados para fichas de imóveis, atualizações aos clientes e tarefas recorrentes."
+            "desc": "Mensagens autorizadas, atualizações do escritório e prioridades acordadas."
           }
         ]
       },
       "directAccess": {
         "kicker": "Mensagens viram uma lista de acoes controlada",
         "title": "O agente imobiliario consegue triar varias mensagens de uma vez",
-        "sub": "Quando compradores, vendedores, corretores e equipe mandam mensagens ao mesmo tempo, o agente conecta cada uma ao email, calendario e registro de cliente certos, depois rascunha respostas para revisao.",
-        "note": "SMS/MMS, WhatsApp, email e calendario sao configurados em torno da linha aprovada, operadora e regras de revisao da imobiliaria.",
+        "sub": "O acesso a grupos SMS/MMS/RCS exige piloto com consentimento e testes de operadora. Não há monitoramento ativo demonstrado aqui.",
+        "note": "Comece com arquivos autorizados. Conectar e-mail, sistemas e mensagens exige configuração, permissão e testes separados. As capacidades variam por implantação.",
         "agentName": "Agente imobiliario",
-        "status": "Monitorando mensagens e email aprovados",
-        "liveLabel": "Revisao primeiro",
+        "status": "Exemplo ilustrativo, sem conexão ativa",
+        "liveLabel": "Rascunho para revisão",
         "windowLabel": "Exemplo de triagem de mensagens imobiliarias",
         "channels": [
           {
-            "initial": "SMS",
-            "name": "Mensagens"
-          },
-          {
-            "initial": "WA",
-            "name": "WhatsApp"
-          },
-          {
-            "initial": "EM",
-            "name": "Email"
-          },
-          {
-            "initial": "CA",
-            "name": "Calendario"
+            "initial": "DOC",
+            "name": "Fontes ilustrativas"
           }
         ],
         "messages": [
           {
             "from": "user",
-            "sender": "Mensagem comprador",
-            "text": "Podemos mudar a visita de 4:30 para 5:15? E a garagem e aquecida?"
-          },
-          {
-            "from": "user",
-            "sender": "Mensagem vendedor",
-            "text": "Algum feedback da visita de ontem?"
-          },
-          {
-            "from": "user",
-            "sender": "Mensagem corretor",
-            "text": "O pacote de oferta acabou de chegar. Quem revisa primeiro?"
+            "sender": "Você fornece",
+            "text": "Quais mensagens de clientes precisam de acompanhamento hoje?"
           },
           {
             "from": "agent",
-            "sender": "Agente",
-            "text": "Vinculei as tres mensagens aos registros. Rascunhei a resposta de agenda ao comprador, encontrei a nota da garagem no anuncio, preparei uma atualizacao ao vendedor e marquei a oferta para aprovacao do broker antes de enviar."
+            "sender": "O agente prepara",
+            "text": "Lista privada de acompanhamentos com fontes e respostas propostas."
+          },
+          {
+            "from": "user",
+            "sender": "Você decide",
+            "text": "O corretor confirma prazos, destinatários e envios."
           }
         ]
       }
@@ -1243,9 +1221,9 @@
       "slug": "content",
       "icon": "✍️",
       "heroTitle": "Operações de IA para equipes de conteúdo",
-      "heroSub": "Um agente de operacoes de conteudo transforma ideias do WhatsApp, aprovacoes por email, pesquisa, calendarios, tarefas de CMS e rascunhos em trabalho pronto para revisao, enquanto os criativos mantem voz e criterio.",
+      "heroSub": "Rascunho com lista de fontes e afirmações pendentes. Preparação de rascunhos; ferramentas de publicação exigem acesso e aprovação separados.",
       "solutions": {
-        "title": "Como a IA resolve",
+        "title": "Criação de conteúdo / O agente prepara",
         "items": [
           {
             "icon": "✍️",
@@ -1260,17 +1238,17 @@
           {
             "icon": "🎨",
             "title": "Consistencia de voz da marca",
-            "desc": "Sua IA aprende o tom, estilo e vocabulario da sua marca. Cada peca soa como se viesse do seu melhor escritor."
+            "desc": "Prepara um rascunho com o guia de marca fornecido. Um editor verifica a voz."
           },
           {
             "icon": "📱",
             "title": "Publicacao multiplataforma",
-            "desc": "Escreva uma vez, publique em todo lugar. Formatacao automatica para WordPress, Medium, LinkedIn e redes sociais."
+            "desc": "Prepara versões para cada canal. Publicar exige acesso e aprovação separados."
           },
           {
             "icon": "🔍",
             "title": "Pesquisa e verificacao",
-            "desc": "Cada afirmacao verificada, cada estatistica com fonte. Sua IA pesquisa os temas profundamente antes de escrever uma unica palavra."
+            "desc": "Reúne referências e destaca afirmações sem suporte. Um editor verifica fatos e direitos."
           },
           {
             "icon": "📸",
@@ -1325,10 +1303,10 @@
         "kicker": "O trabalho criativo continua no fluxo",
         "title": "Fale com o agente de conteudo pelo WhatsApp, email ou calendario",
         "sub": "Envie uma ideia, peca um briefing, aprove um rascunho ou pergunte o que bloqueia a publicacao pelas ferramentas que a equipe ja checa todos os dias.",
-        "note": "Canais podem incluir WhatsApp, Telegram, email, comentarios no CMS, documentos compartilhados, calendario ou Slack.",
+        "note": "Comece com arquivos autorizados. Conectar e-mail, sistemas e mensagens exige configuração, permissão e testes separados. As capacidades variam por implantação.",
         "agentName": "Agente de conteudo",
-        "status": "Redigindo para revisao",
-        "liveLabel": "Rascunho",
+        "status": "Exemplo ilustrativo, sem conexão ativa",
+        "liveLabel": "Rascunho para revisão",
         "windowLabel": "Exemplo de chat com agente de conteudo",
         "channels": [
           {
@@ -1376,24 +1354,24 @@
       "slug": "software",
       "icon": "💻",
       "heroTitle": "Operações de IA para equipes de software",
-      "heroSub": "Um agente de operacoes de engenharia trabalha no Slack, GitHub, email, CI e ferramentas de monitoramento para preparar reviews, contexto de incidentes, notas de release e checklists para engenheiros.",
+      "heroSub": "Resumo da mudança, riscos e perguntas de lançamento abertas. A preparação técnica interna é demonstrada. O acesso do cliente ao repositório e à CI precisa de configuração; um teste verde não comprova a produção.",
       "solutions": {
-        "title": "Como a IA resolve",
+        "title": "Engenharia de software / O agente prepara",
         "items": [
           {
             "icon": "🔍",
             "title": "Code review e gestao de PRs",
-            "desc": "Busca PRs abertos, gera diagramas de arquitetura, posta comentarios de revisao inline e sinaliza problemas potenciais antes da producao."
+            "desc": "Prepara notas com diff, requisitos e resultados de CI. Engenheiros aprovam comentários e integrações."
           },
           {
             "icon": "🛡️",
-            "title": "Infraestrutura auto-reparavel",
-            "desc": "Monitoramento heartbeat 24/7 em todos os servidores. Detecta falhas, tenta reparo automatico e so escala o que nao consegue reparar."
+            "title": "Revisão de incidentes",
+            "desc": "Resume registros autorizados e propõe uma recuperação. Reparos exigem procedimentos e autorização."
           },
           {
             "icon": "🚀",
             "title": "Gestao de pipeline CI/CD",
-            "desc": "Gerencia pipelines de build, monitora saude dos deploys, faz rollback de deploys falhos e rastreia historico de releases."
+            "desc": "Reúne resultados, notas de reversão e perguntas. Engenheiros aprovam lançamentos e verificam produção."
           },
           {
             "icon": "📋",
@@ -1458,10 +1436,10 @@
         "kicker": "Do alerta para a acao",
         "title": "Acione o agente de engenharia pelo Slack, GitHub, email ou alertas",
         "sub": "O agente reune logs, CI, contexto de PR e status de release, depois rascunha atualizacoes ou checklists enquanto engenheiros mantem arquitetura e julgamento de producao.",
-        "note": "Canais podem incluir Slack, GitHub, email, alertas estilo PagerDuty, Linear, Jira ou um chat web privado.",
+        "note": "Comece com arquivos autorizados. Conectar e-mail, sistemas e mensagens exige configuração, permissão e testes separados. As capacidades variam por implantação.",
         "agentName": "Agente de engenharia",
-        "status": "Observando sistemas de engenharia aprovados",
-        "liveLabel": "Plantao",
+        "status": "Exemplo ilustrativo, sem conexão ativa",
+        "liveLabel": "Rascunho para revisão",
         "windowLabel": "Exemplo de chat com agente de engenharia",
         "channels": [
           {
@@ -1509,39 +1487,39 @@
       "slug": "accounting",
       "icon": "📊",
       "heroTitle": "Operações de IA para equipes contábeis",
-      "heroSub": "Um agente de operações contábeis que trabalha por email, mensagens, pastas compartilhadas, planilhas e software contábil para preparar conciliações, acompanhamentos de faturas e checagens de prazos.",
+      "heroSub": "Exceções de conciliação e rascunho de lembrete. Preparação financeira; pagamentos, declarações e julgamento profissional ficam com pessoas autorizadas.",
       "solutions": {
-        "title": "O que seu agente contábil pode preparar",
+        "title": "Contabilidade / O agente prepara",
         "items": [
           {
             "icon": "🏛️",
-            "title": "Declaracoes fiscais corporativas",
-            "desc": "Prepara e protocola declaracoes T2, T4A, T5, HST/GST. Rastreia obrigacoes, gera comprovantes e garante conformidade com prazos da CRA."
+            "title": "Preparação fiscal",
+            "desc": "Prepara uma lista fiscal com os registros fornecidos. Um contador valida o tratamento e entrega qualquer declaração."
           },
           {
             "icon": "📂",
             "title": "Categorizacao de despesas",
-            "desc": "Categoriza automaticamente transacoes bancarias, digitalizacoes de recibos e cobrangas de cartao de credito nas contas corretas."
+            "desc": "Sugere contas a partir de recibos e um plano aprovado. Lançamentos ambíguos ficam para revisão."
           },
           {
             "icon": "📄",
             "title": "Geracao e rastreamento de faturas",
-            "desc": "Cria faturas profissionais, rastreia status de pagamento, envia lembretes e sinaliza contas vencidas."
+            "desc": "Prepara faturas, correspondências de pagamentos e lembretes. Verifique saldos e destinatários antes de enviar."
           },
           {
             "icon": "📊",
             "title": "Relatorios financeiros",
-            "desc": "Gera demonstracoes de resultado, balancos, relatorios de fluxo de caixa e dashboards financeiros personalizados sob demanda."
+            "desc": "Prepara resumos com datas das fontes e lacunas de conciliação. Um contador valida os demonstrativos."
           },
           {
             "icon": "👥",
-            "title": "Gestao de folha",
-            "desc": "Calcula folha de pagamento, gera contracheques, rastreia ferias acumuladas e protocola recolhimentos do empregador."
+            "title": "Preparação de folha",
+            "desc": "Prepara cálculos de folha com dados aprovados. Uma pessoa autorizada verifica cálculos e recolhimentos."
           },
           {
             "icon": "⏰",
             "title": "Rastreamento de prazos com escalamento",
-            "desc": "Monitora cada prazo fiscal e obrigacao de declaracao. Lembretes comecam suaves e se intensificam conforme a data se aproxima."
+            "desc": "Acompanha obrigações e datas fornecidas. Prazos ausentes e calendários não conectados ficam fora da cobertura."
           }
         ]
       },
@@ -1591,10 +1569,10 @@
         "kicker": "Os livros ficam perto da conversa",
         "title": "Envie recibos, perguntas de faturas e checagens de prazo por email ou mensagem",
         "sub": "O agente contabil prepara conciliacoes, cobrancas de faturas e checklists de entrega, depois pede aprovacao do contador quando o julgamento importa.",
-        "note": "Canais podem incluir email, mensagens, WhatsApp, pastas compartilhadas, Wave, QuickBooks, Xero e planilhas.",
+        "note": "Comece com arquivos autorizados. Conectar e-mail, sistemas e mensagens exige configuração, permissão e testes separados. As capacidades variam por implantação.",
         "agentName": "Agente contabil",
-        "status": "Preparando trabalho para revisao",
-        "liveLabel": "Revisao primeiro",
+        "status": "Exemplo ilustrativo, sem conexão ativa",
+        "liveLabel": "Rascunho para revisão",
         "windowLabel": "Exemplo de chat com agente contabil",
         "channels": [
           {
@@ -1645,53 +1623,41 @@
     "learnMore": "Saiba mais",
     "legal": {
       "title": "Jurídico",
-      "desc": "Voz para faturamento, prazos, triagem de email e pesquisa por email, Signal e ferramentas do escritório."
+      "desc": "Lançamentos propostos com fontes e incertezas visíveis. Preparação documental e de faturamento; o julgamento jurídico fica com o advogado."
     },
     "manufacturing": {
       "title": "Indústria",
-      "desc": "Perguntas no Teams ou WhatsApp viram relatórios ERP, alertas de envio e rascunhos de follow-up."
+      "desc": "Lista de exceções separando estoque, compromissos e chegadas desconhecidas. Os arquivos exportados já permitem relatórios úteis. O ERP exige conexão delimitada."
     },
     "realEstate": {
       "title": "Imobiliário",
-      "desc": "Mensagens, emails, visitas, propostas e follow-ups em uma lista de ações revisável."
+      "desc": "Lista privada de acompanhamentos com fontes e respostas propostas. O acesso a grupos SMS/MMS/RCS exige piloto com consentimento e testes de operadora. Não há monitoramento ativo demonstrado aqui."
     },
     "content": {
       "title": "Criação de conteúdo",
-      "desc": "Ideias no WhatsApp, aprovações por email, CMS, calendário e pesquisa em um fluxo só."
+      "desc": "Rascunho com lista de fontes e afirmações pendentes. Preparação de rascunhos; ferramentas de publicação exigem acesso e aprovação separados."
     },
     "software": {
       "title": "Engenharia de software",
-      "desc": "Alertas do Slack, PRs do GitHub, CI, releases e incidentes preparados para revisão de engenharia."
+      "desc": "Resumo da mudança, riscos e perguntas de lançamento abertas. A preparação técnica interna é demonstrada. O acesso do cliente ao repositório e à CI precisa de configuração; um teste verde não comprova a produção."
     },
     "accounting": {
       "title": "Contabilidade",
-      "desc": "Recibos, faturas, prazos e follow-ups entre email, mensagens e software contábil."
+      "desc": "Exceções de conciliação e rascunho de lembrete. Preparação financeira; pagamentos, declarações e julgamento profissional ficam com pessoas autorizadas."
     }
   },
   "homeSpotlight": {
-    "kicker": "Exemplo imobiliário",
+    "kicker": "Exemplo ilustrativo, sem conexão ativa",
     "title": "Três mensagens chegam ao mesmo tempo. O agente transforma tudo em uma lista controlada.",
-    "sub": "Um comprador quer mudar a visita, um vendedor pede retorno e outro corretor manda uma oferta. O agente conecta mensagens ao histórico de email, calendário e arquivo do imóvel, prepara respostas seguras e pede aprovação quando há julgamento.",
+    "sub": "O acesso a grupos SMS/MMS/RCS exige piloto com consentimento e testes de operadora. Não há monitoramento ativo demonstrado aqui. Lista privada de acompanhamentos com fontes e respostas propostas.",
     "windowLabel": "Cenário imobiliário com várias mensagens",
     "agentName": "Agente de operações imobiliárias",
-    "status": "Monitorando mensagens e email aprovados",
+    "status": "Rascunho para revisão",
     "liveLabel": "Revisão",
     "channels": [
       {
-        "initial": "SMS",
-        "name": "Mensagens"
-      },
-      {
-        "initial": "WA",
-        "name": "WhatsApp"
-      },
-      {
-        "initial": "EM",
-        "name": "Email"
-      },
-      {
-        "initial": "SG",
-        "name": "Signal"
+        "initial": "DOC",
+        "name": "Fontes ilustrativas"
       }
     ],
     "messages": [
@@ -1713,7 +1679,7 @@
       {
         "from": "agent",
         "sender": "Agente",
-        "text": "Relacionei as três mensagens aos registros. Redigi a resposta ao comprador, encontrei a nota da garagem, preparei o retorno ao vendedor e marquei a proposta para aprovação antes do envio."
+        "text": "Lista privada de acompanhamentos com fontes e respostas propostas. O corretor confirma prazos, destinatários e envios."
       }
     ]
   },
@@ -1736,5 +1702,85 @@
       }
     ],
     "note": "O objetivo não é tirar pessoas do negócio. É dar mais espaço para a perspectiva e o talento que só elas trazem."
+  },
+  "capabilityExplorer": {
+    "kicker": "O que você poderia perguntar?",
+    "title": "De uma pergunta útil a um trabalho para revisar.",
+    "sub": "Explore os dados necessários, o que o agente pode preparar e a decisão que fica com você.",
+    "select": "Escolha um setor",
+    "illustration": "Exemplo ilustrativo, sem conexão ativa",
+    "input": "Você fornece",
+    "output": "O agente prepara",
+    "review": "Você decide",
+    "incomplete": "Revisão incompleta",
+    "draft": "Rascunho para revisão",
+    "explore": "Explore este setor",
+    "connection": "Comece com arquivos autorizados. Conectar e-mail, sistemas e mensagens exige configuração, permissão e testes separados. As capacidades variam por implantação.",
+    "language": "Escolher idioma",
+    "navigation": "Abrir navegação",
+    "profileScope": "Perfil de IA ilustrativo",
+    "profileReview": "Escopo e revisão definidos na configuração",
+    "tasks": {
+      "legal": {
+        "question": "Quais atualizações do caso precisam de revisão antes do faturamento?",
+        "input": "Notas e correspondências aprovadas, vinculadas ao caso correto.",
+        "output": "Lançamentos propostos com fontes e incertezas visíveis.",
+        "review": "Um advogado verifica fatos, tempo e cobranças. Nenhum tempo é presumido.",
+        "toggle": "Remover o vínculo com o caso",
+        "held": "O caso não está confirmado. O lançamento aguarda revisão.",
+        "scope": "Preparação documental e de faturamento; o julgamento jurídico fica com o advogado.",
+        "label": "Jurídico"
+      },
+      "manufacturing": {
+        "question": "Quais pedidos abertos precisam de revisão de disponibilidade?",
+        "input": "Exportações datadas de pedidos, estoque e fornecimento, com definições acordadas.",
+        "output": "Lista de exceções separando estoque, compromissos e chegadas desconhecidas.",
+        "review": "A operação confirma disponibilidade e promessas ao cliente.",
+        "toggle": "Remover datas de fornecimento",
+        "held": "As datas de chegada são desconhecidas. Não é possível concluir um compromisso de entrega.",
+        "scope": "Os arquivos exportados já permitem relatórios úteis. O ERP exige conexão delimitada.",
+        "label": "Indústria"
+      },
+      "realEstate": {
+        "question": "Quais mensagens de clientes precisam de acompanhamento hoje?",
+        "input": "Mensagens autorizadas, atualizações do escritório e prioridades acordadas.",
+        "output": "Lista privada de acompanhamentos com fontes e respostas propostas.",
+        "review": "O corretor confirma prazos, destinatários e envios.",
+        "toggle": "Remover um canal de origem",
+        "held": "Este canal está fora da cobertura. Suas mensagens não podem ser consideradas revisadas.",
+        "scope": "O acesso a grupos SMS/MMS/RCS exige piloto com consentimento e testes de operadora. Não há monitoramento ativo demonstrado aqui.",
+        "label": "Imobiliário"
+      },
+      "content": {
+        "question": "Como transformar um briefing aprovado em um rascunho revisável?",
+        "input": "Briefing, guia de marca e referências autorizadas.",
+        "output": "Rascunho com lista de fontes e afirmações pendentes.",
+        "review": "Um editor verifica fatos, direitos e voz antes da publicação.",
+        "toggle": "Remover as fontes",
+        "held": "As afirmações continuam pendentes. Adicione fontes antes da aprovação.",
+        "scope": "Preparação de rascunhos; ferramentas de publicação exigem acesso e aprovação separados.",
+        "label": "Criação de conteúdo"
+      },
+      "software": {
+        "question": "O que um engenheiro deve revisar antes de publicar uma mudança?",
+        "input": "Diff aprovado, requisitos e resultados dos testes.",
+        "output": "Resumo da mudança, riscos e perguntas de lançamento abertas.",
+        "review": "Um engenheiro revisa código, lançamento e resultado em produção.",
+        "toggle": "Remover os resultados dos testes",
+        "held": "O estado dos testes é desconhecido. A prontidão continua não verificada.",
+        "scope": "A preparação técnica interna é demonstrada. O acesso do cliente ao repositório e à CI precisa de configuração; um teste verde não comprova a produção.",
+        "label": "Engenharia de software"
+      },
+      "accounting": {
+        "question": "Quais saldos de faturas precisam de revisão antes de um lembrete?",
+        "input": "Faturas, pagamentos, créditos e contatos autorizados.",
+        "output": "Exceções de conciliação e rascunho de lembrete.",
+        "review": "Um contador verifica saldos e disputas, depois aprova o contato.",
+        "toggle": "Remover os dados de pagamentos",
+        "held": "O saldo não está confirmado. O lembrete fica retido.",
+        "scope": "Preparação financeira; pagamentos, declarações e julgamento profissional ficam com pessoas autorizadas.",
+        "label": "Contabilidade"
+      }
+    }
   }
 }

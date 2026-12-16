@@ -9,7 +9,7 @@
   "hero": {
     "title1": "AI agents your team can message.",
     "title2": " Real work gets done.",
-    "sub": "PeopleFree.work builds AI agents that work through the channels your team already uses: email, texts, WhatsApp, Telegram, Signal, Slack, calendars, documents, and line-of-business tools.",
+    "sub": "Start with approved files. Connections to inboxes, business systems and messaging need separate setup, permission and testing. Capabilities vary by deployment.",
     "subBold": "They handle the background busy work so people can focus on judgment, relationships, creativity, and strategy.",
     "meetTeam": "See Examples",
     "getInTouch": "Talk to Us"
@@ -20,7 +20,7 @@
     "sickDays": "Human review",
     "languages": "Supported languages",
     "current": {
-      "availabilityValue": "24/7",
+      "availabilityValue": "Configured scope",
       "availabilityLabel": "Background coordination",
       "emailValue": "Texts + email",
       "emailLabel": "Native channels",
@@ -68,7 +68,7 @@
   },
   "dailyLayer": {
     "sectionTitle": "A Daily Operating Layer Your Team Can Message",
-    "sectionSub": "Onboarding connects your agent to the email, calendar, documents, reports, texts, and chat channels your business already runs on. From then on, people can ask from normal tools and get a short list of what needs attention.",
+    "sectionSub": "Explore the information a task needs, the work an agent can prepare, and the decision that stays with you. Start with approved files. Connections to inboxes, business systems and messaging need separate setup, permission and testing. Capabilities vary by deployment.",
     "sources": {
       "email": "Email",
       "calendar": "Calendar",
@@ -322,8 +322,8 @@
       },
       "voiceBilling": {
         "title": "Voice-to-Billing",
-        "desc": "Dictate time entries and billing notes by voice. Your AI transcribes, structures, and logs them automatically.",
-        "real": "A litigation attorney dictates billing entries via voice message. The AI transcribes and structures them into billable records automatically."
+        "desc": "Draft entries with source references and uncertain details marked.",
+        "real": "A lawyer checks facts, time and any charge. No time is inferred. Document and billing preparation; legal judgment stays with the lawyer."
       },
       "legalResearch": {
         "title": "Legal Research & Drafting",
@@ -342,8 +342,8 @@
       },
       "corpTax": {
         "title": "Corporate Tax & Accounting",
-        "desc": "Files tax returns, generates invoices, categorizes expenses, and tracks corporate obligations.",
-        "real": "An accounting operations agent prepared T4A and T5 support plus a T2 return packet for human review at a small business."
+        "desc": "Reconciliation exceptions and a reminder draft.",
+        "real": "An accountant checks balances and disputes, then approves outreach. An accountant checks tax treatment, payroll calculations and filing requirements. No filing or payment is performed by this example."
       },
       "codeReview": {
         "title": "Code Review & Deployment",
@@ -352,13 +352,13 @@
       },
       "hourTracking": {
         "title": "Client Hour Tracking",
-        "desc": "Logs billable hours automatically, rotates tracking sheets when hours are exhausted, and alerts when budgets run low.",
-        "real": "An AI assistant tracks client hours in shared spreadsheets with automatic tab rotation and budget alerts."
+        "desc": "Draft entries with source references and uncertain details marked.",
+        "real": "A lawyer checks facts, time and any charge. No time is inferred. Document and billing preparation; legal judgment stays with the lawyer."
       },
       "infraMonitor": {
         "title": "Infrastructure Monitoring",
-        "desc": "Monitors servers 24/7 with self-healing: detects failures, attempts automated repair, and escalates only when needed.",
-        "real": "An AI ops engineer runs heartbeat checks across multiple server instances, self-heals broken services, and manages encrypted backups."
+        "desc": "A change summary, risk notes and unanswered release questions.",
+        "real": "An engineer reviews the code, release and production result. Approved alerts and logs become a proposed response checklist. Engineers approve repairs and releases; coverage and runbooks need separate setup."
       },
       "docProcessing": {
         "title": "Document Processing",
@@ -388,7 +388,7 @@
       "familyCoord": {
         "title": "Family Group Coordination",
         "desc": "Monitors family group chats, auto-creates calendar events from conversations, and forwards school alerts.",
-        "real": "When someone mentions dinner plans in the family group chat, the AI automatically creates a calendar event."
+        "real": "The agent prepares a calendar suggestion from approved context for a person to confirm."
       },
       "kidsEducation": {
         "title": "Kids Education Planning",
@@ -446,9 +446,9 @@
       "slug": "legal",
       "icon": "⚖️",
       "heroTitle": "AI operations for law firms",
-      "heroSub": "A legal operations agent that turns voice notes, email, calendars, and documents into billing drafts, deadline checks, research packets, and client-ready drafts for lawyer review.",
+      "heroSub": "Draft entries with source references and uncertain details marked. Document and billing preparation; legal judgment stays with the lawyer.",
       "solutions": {
-        "title": "What your legal agent can prepare",
+        "title": "Legal / Agent prepares",
         "items": [
           {
             "icon": "🎙️",
@@ -528,10 +528,10 @@
         "kicker": "Ask from the tools you already use",
         "title": "The legal agent is reachable from email, Signal, and voice notes",
         "sub": "Send a quick instruction from the channel you trust. The agent prepares billing notes, deadline checks, research packets, and draft replies without sending client-facing messages until a person approves.",
-        "note": "Common channels include email, Signal, Telegram, voice notes, calendar, and document folders, configured around the firm’s confidentiality rules.",
+        "note": "Start with approved files. Connections to inboxes, business systems and messaging need separate setup, permission and testing. Capabilities vary by deployment.",
         "agentName": "Legal Ops Agent",
-        "status": "Waiting for reviewed instructions",
-        "liveLabel": "Review-first",
+        "status": "Illustrative workflow, no live connection",
+        "liveLabel": "Draft for review",
         "windowLabel": "Example legal agent chat",
         "channels": [
           {
@@ -579,29 +579,29 @@
       "slug": "manufacturing",
       "icon": "MFG",
       "heroTitle": "AI Operations for Manufacturing",
-      "heroSub": "A dedicated AI operations agent that monitors inboxes, ERP, sales, inventory, receivables, shipments, reports, and team channels so leadership sees the business clearly every day.",
+      "heroSub": "An exception list separating stock, commitments and unknown arrivals. Export-based reporting is useful on its own. ERP access requires a scoped connection.",
       "heroProof": [
         {
-          "value": "24/7",
+          "value": "Configured scope",
           "label": "inbox, ERP, and operations monitoring"
         },
         {
-          "value": "3x/day",
+          "value": "Agreed schedule",
           "label": "executive briefings when you want them"
         },
         {
-          "value": "ERP-ready",
+          "value": "Approved exports",
           "label": "sales, inventory, AR, backlog, and shortage reports"
         },
         {
-          "value": "Report links",
+          "value": "Source-based reporting",
           "label": "interactive dashboards with CSV exports"
         }
       ],
       "overview": {
         "kicker": "What you are really buying",
-        "title": "Not a chatbot. A manufacturing analyst that keeps watch.",
-        "body": "Most manufacturers already have the data. It is scattered across email, ERP tables, spreadsheets, customer threads, supplier notes, calendars, and tribal knowledge. The agent sits across those systems, turns raw activity into operational judgment, and hands leaders the reports, summaries, and follow-up drafts they need before the day gets away from them.",
+        "title": "An operations analyst working from approved sources",
+        "body": "Dated order, stock and incoming-supply exports with agreed definitions. An exception list separating stock, commitments and unknown arrivals. Export-based reporting is useful on its own. ERP access requires a scoped connection.",
         "items": [
           {
             "icon": "📬",
@@ -611,7 +611,7 @@
           {
             "icon": "🧾",
             "title": "ERP reporting analyst",
-            "desc": "Queries order, invoice, inventory, customer, product, backlog, AR, and shipment data using reporting rules agreed with your team."
+            "desc": "An exception list separating stock, commitments and unknown arrivals. Export-based reporting is useful on its own. ERP access requires a scoped connection."
           },
           {
             "icon": "📊",
@@ -635,7 +635,7 @@
         ]
       },
       "solutions": {
-        "title": "What the manufacturing agent can own",
+        "title": "Manufacturing / Agent prepares",
         "items": [
           {
             "icon": "📬",
@@ -645,12 +645,12 @@
           {
             "icon": "🌅",
             "title": "Daily executive briefings",
-            "desc": "Produces morning, midday, and evening updates covering calendar, inbox, sales pulse, shipments, collections, inventory, shortages, FX, weather, and relevant market news."
+            "desc": "Prepare a briefing from approved sources on an agreed schedule. Source coverage, refresh times and delivery need separate configuration and verification."
           },
           {
             "icon": "🏭",
-            "title": "ERP and SYSPRO-style BI",
-            "desc": "Runs governed reports across sales, backlog, AR aging, inventory, customer concentration, product movement, shortage exposure, and historical comparisons."
+            "title": "Source-based reporting",
+            "desc": "An exception list separating stock, commitments and unknown arrivals. Export-based reporting is useful on its own. ERP access requires a scoped connection."
           },
           {
             "icon": "📈",
@@ -665,7 +665,7 @@
           {
             "icon": "🔐",
             "title": "Reliability and security checks",
-            "desc": "Runs daily checks for uptime, backups, disk, memory, public ports, permissions, delivery health, and report-link verification."
+            "desc": "Approved alerts and logs become a proposed response checklist. Engineers approve repairs and releases; coverage and runbooks need separate setup."
           }
         ]
       },
@@ -940,11 +940,11 @@
       "directAccess": {
         "kicker": "Ask from the floor, office, or road",
         "title": "Talk to the manufacturing agent from Teams, WhatsApp, email, or Telegram",
-        "sub": "Leaders can request reports, approve drafts, and check exceptions without opening a new dashboard. The agent brings ERP, inbox, shipment, and receivables context back into the channel where the question started.",
-        "note": "Channels can include Telegram, WhatsApp, Signal, email, Slack, Microsoft Teams, or a private web chat, depending on your security policy and approval rules.",
+        "sub": "Export-based reporting is useful on its own. ERP access requires a scoped connection. Start with approved files. Connections to inboxes, business systems and messaging need separate setup, permission and testing. Capabilities vary by deployment.",
+        "note": "Start with approved files. Connections to inboxes, business systems and messaging need separate setup, permission and testing. Capabilities vary by deployment.",
         "agentName": "Manufacturing Ops Agent",
-        "status": "Online across approved channels",
-        "liveLabel": "Live",
+        "status": "Illustrative workflow, no live connection",
+        "liveLabel": "Draft for review",
         "windowLabel": "Example manufacturing agent chat",
         "channels": [
           {
@@ -975,23 +975,18 @@
         "messages": [
           {
             "from": "user",
-            "sender": "COO",
-            "text": "What changed overnight? Give me the short version before the production meeting."
+            "sender": "You provide",
+            "text": "Which open orders need an availability review?"
           },
           {
             "from": "agent",
-            "sender": "Agent",
-            "text": "Three items need attention: two priority customer emails, one shipment now at risk for Friday, and 11 inventory items below reorder threshold. I marked assumptions where ERP data was stale."
+            "sender": "Agent prepares",
+            "text": "An exception list separating stock, commitments and unknown arrivals."
           },
           {
             "from": "user",
-            "sender": "Sales leader",
-            "text": "Build a 12-month customer and product comparison for the top accounts. Include CSVs and a shareable dashboard."
-          },
-          {
-            "from": "agent",
-            "sender": "Agent",
-            "text": "Done. I generated the dashboard, attached the CSV packet, checked the link, and drafted a plain-English summary for approval."
+            "sender": "You decide",
+            "text": "Operations confirms availability and any customer promise."
           }
         ]
       },
@@ -1040,44 +1035,38 @@
         ]
       },
       "pilot": {
-        "title": "A focused pilot can prove value quickly",
-        "sub": "Most teams start with one executive workflow, then expand once the reporting rules and trust model are proven.",
+        "title": "A proposed evaluation sequence",
+        "sub": "Export-based reporting is useful on its own. ERP access requires a scoped connection. Start with approved files. Connections to inboxes, business systems and messaging need separate setup, permission and testing. Capabilities vary by deployment.",
         "items": [
           {
-            "metric": "Week 1",
+            "metric": "01",
             "label": "Map systems, priority inboxes, report definitions, and delivery approvals"
           },
           {
-            "metric": "Week 2",
+            "metric": "02",
             "label": "Generate first briefings and sample dashboards from approved data"
           },
           {
-            "metric": "Week 3",
+            "metric": "03",
             "label": "Add scheduled reports, CSV exports, link checks, and exception alerts"
           },
           {
-            "metric": "Week 4",
+            "metric": "04",
             "label": "Review ROI, tighten rules, and choose the next operating lane"
           }
         ]
       },
       "cta": {
         "title": "Give your manufacturing team an AI operations analyst.",
-        "sub": "One agent can answer from Teams or WhatsApp, read the ERP, generate the report, verify the link, and prepare follow-ups while your people run the business.",
+        "sub": "An exception list separating stock, commitments and unknown arrivals. Export-based reporting is useful on its own. ERP access requires a scoped connection.",
         "button": "Build Your Manufacturing Agent →"
       }
     },
     "realEstate": {
       "slug": "real-estate",
       "icon": "🏠",
-      "heroBadge": "Real Estate AI · Giant Group-Chat Alerting & Brokerage Ops",
       "heroTitle": "AI operations for real estate teams",
-      "heroHeadline": "Silence giant group texts. Surface only the urgent deal alerts.",
-      "heroSub": "Mute noisy 25-person listing, closing, and team group chats while your AI assistant listens silently on a dedicated US line. Receive a private priority alert only when lockbox issues, deadline changes, or VIP client requests hit, plus a clean daily digest of everything else.",
-      "heroPrimaryCta": "Try the Live Group-Chat Simulator",
-      "heroImageAlt": "Sunlit architectural residence with glass walls opening onto a lush garden, reflecting calm real estate operations",
-      "heroStatusTitle": "Silent Group-Chat Guard Active",
-      "heroStatusSub": "4 active listing & closing threads muted · Priority alerts routed privately",
+      "heroSub": "A private follow-up list with source links and draft replies. SMS/MMS/RCS group access is a separate consent and carrier pilot. No live monitoring is demonstrated here.",
       "heroProof": [
         {
           "value": "95%+ muted",
@@ -1090,40 +1079,32 @@
         {
           "value": "Silent in groups",
           "label": "Read-only listener, never posts uninvited"
-        },
-        {
-          "value": "Draft-first",
-          "label": "Humans review and send every reply"
         }
       ],
       "overview": {
         "kicker": "Built for high-volume agents, team leads, and brokers",
         "title": "Your brokerage runs on text threads. Keep the signal, mute the chaos.",
-        "body": "You cannot leave a 20-person listing or closing thread because one buried message can derail a showing or rate lock. Yet keeping notifications on wrecks client meetings, focus, and sleep. PeopleFree gives your team a dedicated silent listener plus connected email, calendar, and listing context.",
+        "body": "Approved messages, office updates and agreed priorities. A private follow-up list with source links and draft replies. SMS/MMS/RCS group access is a separate consent and carrier pilot. No live monitoring is demonstrated here.",
         "items": [
           {
             "icon": "💬",
-            "iconKey": "smsGroup",
             "title": "Giant group-chat monitoring",
-            "desc": "Mute noisy SMS, MMS, or team chats on your phone while your AI watches silently on a dedicated, carrier-tested US number."
+            "desc": "A private follow-up list with source links and draft replies."
           },
           {
             "icon": "🔔",
-            "iconKey": "alertBell",
             "title": "Separate priority alerts",
-            "desc": "Only genuine emergencies (lockbox failures, moved closing deadlines, VIP seller escalations) break through to your private channel."
+            "desc": "SMS/MMS/RCS group access is a separate consent and carrier pilot. No live monitoring is demonstrated here."
           },
           {
             "icon": "🔗",
-            "iconKey": "context",
             "title": "Cross-channel deal context",
-            "desc": "Every alert arrives paired with the matching listing sheet, calendar showing, and prior email thread, plus a ready-to-review draft reply."
+            "desc": "A broker confirms deadlines, recipients and what to send."
           },
           {
             "icon": "📋",
-            "iconKey": "digest",
             "title": "Calm daily brokerage digest",
-            "desc": "Staging updates, vendor ETAs, photo links, and late-night chatter are summarized cleanly once or twice a day so nothing slips."
+            "desc": "Approved messages, office updates and agreed priorities."
           }
         ]
       },
@@ -1132,69 +1113,31 @@
         "items": [
           "Giant 15 to 30+ person group texts buzz nonstop with staging chatter, photo links, contractor ETAs, and late-night thank-yous, drowning out the one message that matters.",
           "A lockbox code fails 20 minutes before a showing or a lender moves an appraisal deadline up 24 hours, buried 35 messages up in a muted or chaotic thread.",
-          "A buyer texts one team member while another holds the email thread and calendar invite, forcing staff to reconstruct history before replying.",
-          "Generic automation that auto-replies inside client or vendor group chats risks embarrassment, bad advice, or leaking private brokerage notes."
-        ]
-      },
-      "operationsStory": {
-        "kicker": "Calm Operations Architecture",
-        "title": "Four quiet operating lanes working behind every listing and closing",
-        "sub": "From silent SMS group monitoring to cross-channel client drafts, your assistant handles the background triage while you stay focused in the room.",
-        "imageAlt": "Architectural floorplan rolled out beside brass house keys, coffee, and eucalyptus on a sunlit wood desk",
-        "imageCaption": "Every listing thread, showing calendar, and closing milestone organized into one calm operating view.",
-        "lanes": [
-          {
-            "iconKey": "smsGroup",
-            "label": "Lane 01",
-            "title": "Giant Group Chat Guard",
-            "desc": "Listens read-only in noisy listing, vendor, and team threads using your custom VIP, lockbox, and deadline rules."
-          },
-          {
-            "iconKey": "context",
-            "label": "Lane 02",
-            "title": "Cross-Channel Client Context",
-            "desc": "Connects approved email threads, texts, and property records so alerts include exact codes, dates, and history."
-          },
-          {
-            "iconKey": "calendar",
-            "label": "Lane 03",
-            "title": "Showing & Closing Coordination",
-            "desc": "Spots schedule conflicts, tracks promised follow-ups, and prepares confirmations for the responsible agent or TC."
-          },
-          {
-            "iconKey": "digest",
-            "label": "Lane 04",
-            "title": "Daily Brokerage Digest",
-            "desc": "Rolls all non-urgent vendor updates, staging notes, and team chatter into a crisp morning or evening brief."
-          }
+          "A buyer texts one team member while another holds the email thread and calendar invite, forcing staff to reconstruct history before replying."
         ]
       },
       "solutions": {
-        "title": "What your real estate AI assistant prepares every day",
+        "title": "Real Estate / Agent prepares",
         "items": [
           {
             "icon": "📱",
-            "iconKey": "smsGroup",
             "title": "Silent SMS & MMS group watch",
-            "desc": "Configured on an approved US line during pilot onboarding. Monitors high-volume group texts silently and escalates only rule-matched urgencies."
+            "desc": "A private follow-up list with source links and draft replies."
           },
           {
             "icon": "📧",
-            "iconKey": "inbox",
             "title": "Unified email & text triage",
-            "desc": "Sort incoming buyer, seller, and lender messages across channels, surface urgent needs, and prepare thread-accurate drafts for human review."
+            "desc": "SMS/MMS/RCS group access is a separate consent and carrier pilot. No live monitoring is demonstrated here."
           },
           {
             "icon": "📅",
-            "iconKey": "calendar",
             "title": "Showing & deadline tracking",
-            "desc": "Cross-check incoming reschedule requests and contingency shifts against your calendar and transaction milestones before conflicts hit."
+            "desc": "A broker confirms deadlines, recipients and what to send."
           },
           {
             "icon": "📋",
-            "iconKey": "closing",
             "title": "Brokerage action list & digests",
-            "desc": "Keep leads, promised documents, feedback follow-ups, and non-urgent group updates organized with clear owners and source links."
+            "desc": "Approved messages, office updates and agreed priorities."
           }
         ]
       },
@@ -1202,136 +1145,75 @@
         "title": "Inside a calmer day at the brokerage",
         "items": [
           {
-            "title": "Lockbox crisis caught inside a 20-person thread",
-            "desc": "A buyer agent texts at 2:09 PM that the Supra box is flashing red right before a 2:30 showing, surrounded by staging and photo chatter.",
-            "real": "The assistant keeps the group muted, pushes an immediate private alert with the backup keypad code from the listing sheet, and drafts the direct reply for you to send."
+            "title": "A showing update needs context",
+            "desc": "A buyer asks to move an appointment and clarify a property detail.",
+            "real": "Using approved office records, the agent can prepare a reply and flag missing information. The agent or broker confirms the appointment and recipient."
           },
           {
-            "title": "Appraisal deadline moved up inside vendor chat",
-            "desc": "Between plumber invoices and paint updates, the lender warns that underwriting needs signed paperwork 24 hours earlier.",
-            "real": "The assistant flags the rate-lock risk immediately, alerts the agent and TC privately, and leaves all routine contractor updates for the morning digest."
+            "title": "A deadline changes in a busy thread",
+            "desc": "A revised document deadline appears among routine vendor updates.",
+            "real": "With authorized channel access and agreed priorities, the agent can prepare a private alert with its source. A broker verifies the deadline and decides the response."
           },
           {
-            "title": "Multiple client texts triaged with email history",
-            "desc": "A buyer asks to move a showing, a VIP seller asks for yesterday’s feedback, and a co-op agent sends an offer package within minutes.",
-            "real": "Each message is tied to its property record and prior emails, safe replies are drafted for review, and the offer package is routed for broker approval."
+            "title": "A handoff needs an owner",
+            "desc": "A follow-up depends on a document and an office colleague.",
+            "real": "The agent can list the source, next step and proposed owner. People confirm responsibility and approve any client communication."
           }
         ]
       },
       "directAccess": {
         "kicker": "Private alert & triage lane",
         "title": "Talk directly to your assistant on the channel you prefer",
-        "sub": "While giant group chats stay muted on your phone, your private channel gives you one calm place to receive priority alerts, ask for listing details, and approve drafts.",
-        "note": "SMS/MMS/RCS group listening, dedicated US number provisioning, and email/calendar connections are configured and carrier-tested during your pilot.",
+        "sub": "SMS/MMS/RCS group access is a separate consent and carrier pilot. No live monitoring is demonstrated here.",
+        "note": "Start with approved files. Connections to inboxes, business systems and messaging need separate setup, permission and testing. Capabilities vary by deployment.",
         "agentName": "Real Estate Ops Agent",
-        "status": "Silent in 6 muted group chats · Private alert channel active",
-        "liveLabel": "Read-only in groups",
+        "status": "Illustrative workflow, no live connection",
+        "liveLabel": "Draft for review",
         "windowLabel": "Example real estate priority alert and triage conversation",
         "channels": [
           {
-            "initial": "SMS",
-            "name": "Dedicated US Line"
-          },
-          {
-            "initial": "WA",
-            "name": "WhatsApp"
-          },
-          {
-            "initial": "EM",
-            "name": "Email"
-          },
-          {
-            "initial": "CL",
-            "name": "Calendar"
+            "initial": "DOC",
+            "name": "Illustrative sources"
           }
         ],
         "messages": [
           {
+            "from": "user",
+            "sender": "You provide",
+            "text": "Which client messages need follow-up today?"
+          },
+          {
             "from": "agent",
-            "sender": "Priority Alert · 418 Oakridge",
-            "text": "Urgent from the muted 18-person listing group: Buyer agent Sarah Lin reports the lockbox rejected code 4821 ahead of her 2:30 showing. Backup side-gate keypad code is 7390#. Ready-to-send direct SMS drafted for your review."
+            "sender": "Agent prepares",
+            "text": "A private follow-up list with source links and draft replies."
           },
           {
             "from": "user",
-            "sender": "Lead Agent",
-            "text": "Got it, I texted Sarah directly. Did anything else urgent happen in the Harbor View closing group?"
-          },
-          {
-            "from": "agent",
-            "sender": "Real Estate Ops Agent",
-            "text": "Nothing urgent in Harbor View since noon: plumber invoice and HOA upload were logged for your 6:00 PM digest. One item to watch: VIP seller Dr. Patel has not received yesterday’s showing feedback yet. Draft summary is waiting for your OK."
-          }
-        ]
-      },
-      "controls": {
-        "kicker": "Brokerage-Grade Safety & Privacy",
-        "title": "Built to protect client trust and never embarrass your team",
-        "sub": "Group chats include outside agents, vendors, lenders, and clients. Every PeopleFree real estate deployment enforces strict silent-listener and privacy boundaries from day one.",
-        "items": [
-          {
-            "title": "Read-only silent listener by default",
-            "desc": "The group-watching lane only observes and triages. Your AI assistant never replies into a group chat uninvited."
-          },
-          {
-            "title": "Strict privacy wall between private records and groups",
-            "desc": "Client notes, commission terms, seller motivation, and private brokerage context stay strictly inside your private channel and never leak back into shared threads."
-          },
-          {
-            "title": "Custom VIP, listing, and quiet-hours rules",
-            "desc": "You decide which VIP clients, lockbox phrases, and contingency deadlines break through after 9 PM, and what waits cleanly for the morning digest."
-          },
-          {
-            "title": "Draft-first, human-in-the-loop sending",
-            "desc": "Every external text, email, or feedback update is prepared as a reviewable draft so agents and brokers stay in full control of client communication."
-          },
-          {
-            "title": "Honest carrier & US number verification",
-            "desc": "Group SMS, MMS, and RCS behavior varies by carrier and device mix. We provision an approved US number and test real group threads with your team before rollout."
+            "sender": "You decide",
+            "text": "A broker confirms deadlines, recipients and what to send."
           }
         ]
       },
       "howItWorks": {
-        "title": "Start with your noisiest group chats in three steps",
+        "title": "Start with one approved office workflow",
         "steps": [
           {
-            "title": "Pick 2 to 3 noisy threads & define urgency",
-            "desc": "Choose the listing, closing, or team group chats driving the most fatigue and list your VIPs, lockbox triggers, deadlines, and quiet hours."
+            "title": "Choose the task and priorities",
+            "desc": "Identify the first workflow, approve its data and reviewers, then test before expanding."
           },
           {
-            "title": "Provision & carrier-test your dedicated line",
-            "desc": "We configure an approved US number and test group SMS/MMS/RCS capture plus your private alert channel (SMS, WhatsApp, or email) on your real devices."
+            "title": "Test sources and consent",
+            "desc": "SMS/MMS/RCS group access is a separate consent and carrier pilot. No live monitoring is demonstrated here."
           },
           {
-            "title": "Mute the threads, tune rules, then expand",
-            "desc": "Mute the noisy groups on your phone, review early alerts and daily digests, refine sensitivity, and connect inbox, calendar, and showing workflows when ready."
-          }
-        ]
-      },
-      "pilot": {
-        "title": "A focused 2-week brokerage pilot",
-        "sub": "Prove real noise reduction on live group chats before rolling out across the whole office.",
-        "items": [
-          {
-            "metric": "Days 1 to 3",
-            "label": "US number provisioning, carrier verification, and privacy boundary setup"
-          },
-          {
-            "metric": "Days 4 to 7",
-            "label": "Silent monitoring live on 2 to 3 noisy listing or closing group threads"
-          },
-          {
-            "metric": "Week 2",
-            "label": "Tune VIP, lockbox, and quiet-hours alert rules plus Daily Digest format"
-          },
-          {
-            "metric": "Go-Live",
-            "label": "Expand across agents, shared inboxes, showing calendars, and TC handoffs"
+            "title": "Review before expanding",
+            "desc": "A broker confirms deadlines, recipients and what to send."
           }
         ]
       },
       "cta": {
-        "title": "Ready to mute your noisiest group chats without missing a deal?",
-        "sub": "Tell us which listing, closing, or team threads drain your day. We will scope a 2-week silent-listener pilot with your urgency rules.",
+        "title": "Give your office a clearer follow-up list.",
+        "sub": "Identify the first workflow, approve its data and reviewers, then test before expanding.",
         "button": "Scope your brokerage pilot →"
       }
     },
@@ -1339,9 +1221,9 @@
       "slug": "content",
       "icon": "✍️",
       "heroTitle": "AI operations for content teams",
-      "heroSub": "A content operations agent that turns WhatsApp ideas, email approvals, research, calendars, CMS tasks, and drafts into review-ready work while creatives keep the voice and judgment.",
+      "heroSub": "A draft with a source checklist and unresolved claims highlighted. Draft preparation; publishing tools require separate access and approval.",
       "solutions": {
-        "title": "What your content agent can prepare",
+        "title": "Content Creation / Agent prepares",
         "items": [
           {
             "icon": "✍️",
@@ -1356,17 +1238,17 @@
           {
             "icon": "🎨",
             "title": "Brand Voice Consistency",
-            "desc": "Your AI learns your brand's tone, style, and vocabulary. Every piece sounds like it came from your best writer."
+            "desc": "Use a supplied brand guide to prepare a draft. An editor checks whether the voice fits."
           },
           {
             "icon": "📱",
             "title": "Multi-Platform Publishing",
-            "desc": "Write once, publish everywhere. Automatic formatting for WordPress, Medium, LinkedIn, and social media platforms."
+            "desc": "Prepare channel-specific versions for review. Publishing requires separate access and approval."
           },
           {
             "icon": "🔍",
             "title": "Research & Fact-Checking",
-            "desc": "Every claim verified, every stat sourced. Your AI researches topics thoroughly before writing a single word."
+            "desc": "Collect references and highlight unsupported claims. An editor verifies facts and rights before publication."
           },
           {
             "icon": "📸",
@@ -1421,10 +1303,10 @@
         "kicker": "Creative work stays in the flow",
         "title": "Message the content agent from WhatsApp, email, or your calendar",
         "sub": "Drop an idea, request a brief, approve a draft, or ask what is blocking publication from the tools the team already checks every day.",
-        "note": "Channels can include WhatsApp, Telegram, email, CMS comments, shared docs, calendar, or Slack.",
+        "note": "Start with approved files. Connections to inboxes, business systems and messaging need separate setup, permission and testing. Capabilities vary by deployment.",
         "agentName": "Content Ops Agent",
-        "status": "Drafting for review",
-        "liveLabel": "Drafting",
+        "status": "Illustrative workflow, no live connection",
+        "liveLabel": "Draft for review",
         "windowLabel": "Example content agent chat",
         "channels": [
           {
@@ -1472,24 +1354,24 @@
       "slug": "software",
       "icon": "💻",
       "heroTitle": "AI operations for software teams",
-      "heroSub": "An engineering operations agent that works through Slack, GitHub, email, CI, and monitoring tools to prepare reviews, incident context, release notes, and checklists for engineers.",
+      "heroSub": "A change summary, risk notes and unanswered release questions. Internal engineering preparation is demonstrated. Client repository and CI access must be configured; a green test is not production proof.",
       "solutions": {
-        "title": "What your engineering agent can prepare",
+        "title": "Software Engineering / Agent prepares",
         "items": [
           {
             "icon": "🔍",
             "title": "Code Review & PR Management",
-            "desc": "Fetches open PRs, generates architecture diagrams, posts inline review comments, and flags potential issues before they reach production."
+            "desc": "Prepare review notes from the approved diff, requirements and CI output. Engineers approve comments and merges."
           },
           {
             "icon": "🛡️",
-            "title": "Self-Healing Infrastructure",
-            "desc": "24/7 heartbeat monitoring across all servers. Detects failures, attempts automated repair, and only escalates what it can't fix."
+            "title": "Incident review",
+            "desc": "Summarize approved alert logs and draft a recovery checklist. Repairs need agreed runbooks and authorization."
           },
           {
             "icon": "🚀",
             "title": "CI/CD Pipeline Management",
-            "desc": "Manages build pipelines, monitors deployment health, rolls back failed deployments, and tracks release history."
+            "desc": "Assemble build results, rollback notes and release questions. Engineers approve releases and verify production."
           },
           {
             "icon": "📋",
@@ -1554,10 +1436,10 @@
         "kicker": "From alert to action",
         "title": "Reach the engineering agent from Slack, GitHub, email, or pager alerts",
         "sub": "The agent can gather logs, CI, PR context, and release status, then draft updates or checklists while engineers keep architecture and production judgment.",
-        "note": "Channels can include Slack, GitHub, email, PagerDuty-style alerts, Linear, Jira, or a private web chat.",
+        "note": "Start with approved files. Connections to inboxes, business systems and messaging need separate setup, permission and testing. Capabilities vary by deployment.",
         "agentName": "Engineering Ops Agent",
-        "status": "Watching approved engineering systems",
-        "liveLabel": "On call",
+        "status": "Illustrative workflow, no live connection",
+        "liveLabel": "Draft for review",
         "windowLabel": "Example engineering agent chat",
         "channels": [
           {
@@ -1605,39 +1487,39 @@
       "slug": "accounting",
       "icon": "📊",
       "heroTitle": "AI operations for accounting teams",
-      "heroSub": "An accounting operations agent that works through email, texts, shared folders, spreadsheets, and accounting software to prepare reconciliations, invoice follow-ups, and deadline checks.",
+      "heroSub": "Reconciliation exceptions and a reminder draft. Financial preparation; payments, filings and professional judgments remain with authorized people.",
       "solutions": {
-        "title": "What your accounting agent can prepare",
+        "title": "Accounting / Agent prepares",
         "items": [
           {
             "icon": "🏛️",
-            "title": "Corporate Tax Filing",
-            "desc": "Prepares and files T2, T4A, T5, HST/GST returns. Tracks obligations, generates slips, and ensures compliance with CRA deadlines."
+            "title": "Tax preparation",
+            "desc": "Prepare a filing checklist from supplied records. An accountant validates tax treatment and submits any return."
           },
           {
             "icon": "📂",
             "title": "Expense Categorization",
-            "desc": "Automatically categorizes bank transactions, receipt scans, and credit card charges into the correct accounts."
+            "desc": "Suggest account categories from receipts and an approved chart of accounts. Ambiguous entries stay open for review."
           },
           {
             "icon": "📄",
             "title": "Invoice Generation & Tracking",
-            "desc": "Creates professional invoices, tracks payment status, sends reminders, and flags overdue accounts."
+            "desc": "Prepare invoice drafts, payment matches and reminder drafts. Check balances and approve recipients before sending."
           },
           {
             "icon": "📊",
             "title": "Financial Reporting",
-            "desc": "Generates profit & loss statements, balance sheets, cash flow reports, and custom financial dashboards on demand."
+            "desc": "Prepare financial summaries with source dates and reconciliation gaps. An accountant validates the statements."
           },
           {
             "icon": "👥",
-            "title": "Payroll Management",
-            "desc": "Calculates payroll, generates pay stubs, tracks vacation accruals, and files employer remittances."
+            "title": "Payroll preparation",
+            "desc": "Prepare payroll working papers from approved employee and pay-period inputs. An authorized person verifies calculations and remittances."
           },
           {
             "icon": "⏰",
             "title": "Deadline Tracking with Escalation",
-            "desc": "Monitors every tax deadline and filing obligation. Reminders start gentle, then escalate as due dates approach."
+            "desc": "Track the obligations and dates you supply. Missing deadlines or unconnected calendars remain outside coverage."
           }
         ]
       },
@@ -1687,10 +1569,10 @@
         "kicker": "Books stay close to the conversation",
         "title": "Send receipts, invoice questions, and deadline checks by email or text",
         "sub": "The accounting agent prepares reconciliations, invoice follow-ups, and filing checklists, then asks for accountant approval where judgment matters.",
-        "note": "Channels can include email, texts, WhatsApp, shared folders, Wave, QuickBooks, Xero, and spreadsheets.",
+        "note": "Start with approved files. Connections to inboxes, business systems and messaging need separate setup, permission and testing. Capabilities vary by deployment.",
         "agentName": "Accounting Ops Agent",
-        "status": "Preparing review-ready work",
-        "liveLabel": "Review-first",
+        "status": "Illustrative workflow, no live connection",
+        "liveLabel": "Draft for review",
         "windowLabel": "Example accounting agent chat",
         "channels": [
           {
@@ -1741,53 +1623,41 @@
     "learnMore": "Learn more",
     "legal": {
       "title": "Legal",
-      "desc": "Voice-to-billing, deadline tracking, email triage, and research packets through email, Signal, and firm tools."
+      "desc": "Draft entries with source references and uncertain details marked. Document and billing preparation; legal judgment stays with the lawyer."
     },
     "manufacturing": {
       "title": "Manufacturing",
-      "desc": "Teams or WhatsApp questions become ERP reports, shipment alerts, customer summaries, and follow-up drafts."
+      "desc": "An exception list separating stock, commitments and unknown arrivals. Export-based reporting is useful on its own. ERP access requires a scoped connection."
     },
     "realEstate": {
       "title": "Real Estate",
-      "desc": "Multiple texts, emails, showings, offers, and follow-ups become one reviewable office action list."
+      "desc": "A private follow-up list with source links and draft replies. SMS/MMS/RCS group access is a separate consent and carrier pilot. No live monitoring is demonstrated here."
     },
     "content": {
       "title": "Content Creation",
-      "desc": "WhatsApp ideas, email approvals, CMS tasks, content calendars, and research packs move in one workflow."
+      "desc": "A draft with a source checklist and unresolved claims highlighted. Draft preparation; publishing tools require separate access and approval."
     },
     "software": {
       "title": "Software Engineering",
-      "desc": "Slack alerts, GitHub PRs, CI context, releases, and incident updates prepared for engineer review."
+      "desc": "A change summary, risk notes and unanswered release questions. Internal engineering preparation is demonstrated. Client repository and CI access must be configured; a green test is not production proof."
     },
     "accounting": {
       "title": "Accounting",
-      "desc": "Receipts, invoices, deadline checks, and follow-up drafts across email, texts, and accounting software."
+      "desc": "Reconciliation exceptions and a reminder draft. Financial preparation; payments, filings and professional judgments remain with authorized people."
     }
   },
   "homeSpotlight": {
-    "kicker": "Real estate example",
+    "kicker": "Illustrative workflow, no live connection",
     "title": "Three texts land at once. The agent turns them into one controlled follow-up list.",
-    "sub": "A buyer asks to move a showing, a seller wants feedback, and another agent sends an offer package. The agent connects the texts to the right email history, calendar, and listing file, drafts the safe replies, and asks for approval where judgment matters.",
+    "sub": "SMS/MMS/RCS group access is a separate consent and carrier pilot. No live monitoring is demonstrated here. A private follow-up list with source links and draft replies.",
     "windowLabel": "Homepage real estate multi-text scenario",
     "agentName": "Real Estate Ops Agent",
-    "status": "Watching approved text and email channels",
+    "status": "Draft for review",
     "liveLabel": "Review-first",
     "channels": [
       {
-        "initial": "SMS",
-        "name": "Texts"
-      },
-      {
-        "initial": "WA",
-        "name": "WhatsApp"
-      },
-      {
-        "initial": "EM",
-        "name": "Email"
-      },
-      {
-        "initial": "SG",
-        "name": "Signal"
+        "initial": "DOC",
+        "name": "Illustrative sources"
       }
     ],
     "messages": [
@@ -1809,7 +1679,7 @@
       {
         "from": "agent",
         "sender": "Agent",
-        "text": "I matched all three messages to their records. I drafted the buyer reply, pulled the garage note from the listing file, prepared a seller update, and marked the offer package for broker approval before anyone sends."
+        "text": "A private follow-up list with source links and draft replies. A broker confirms deadlines, recipients and what to send."
       }
     ]
   },
@@ -1832,5 +1702,85 @@
       }
     ],
     "note": "The goal is not to remove people from the business. It is to give each person more room for the perspective and talent only they bring."
+  },
+  "capabilityExplorer": {
+    "kicker": "What could you ask?",
+    "title": "From a useful question to work you can review.",
+    "sub": "Explore the information a task needs, the work an agent can prepare, and the decision that stays with you.",
+    "select": "Choose an industry",
+    "illustration": "Illustrative workflow, no live connection",
+    "input": "You provide",
+    "output": "Agent prepares",
+    "review": "You decide",
+    "incomplete": "Review incomplete",
+    "draft": "Draft for review",
+    "explore": "Explore this industry",
+    "connection": "Start with approved files. Connections to inboxes, business systems and messaging need separate setup, permission and testing. Capabilities vary by deployment.",
+    "language": "Choose language",
+    "navigation": "Open navigation",
+    "profileScope": "Illustrative AI profile",
+    "profileReview": "Scope and review rules agreed during setup",
+    "tasks": {
+      "legal": {
+        "question": "Which matter updates need review before billing?",
+        "input": "Approved notes, correspondence and a mapping to the correct matter.",
+        "output": "Draft entries with source references and uncertain details marked.",
+        "review": "A lawyer checks facts, time and any charge. No time is inferred.",
+        "toggle": "Remove the matter mapping",
+        "held": "The matter is unconfirmed. Hold the entry for review.",
+        "scope": "Document and billing preparation; legal judgment stays with the lawyer.",
+        "label": "Legal"
+      },
+      "manufacturing": {
+        "question": "Which open orders need an availability review?",
+        "input": "Dated order, stock and incoming-supply exports with agreed definitions.",
+        "output": "An exception list separating stock, commitments and unknown arrivals.",
+        "review": "Operations confirms availability and any customer promise.",
+        "toggle": "Remove incoming-supply dates",
+        "held": "Incoming dates are unknown. A delivery commitment cannot be concluded.",
+        "scope": "Export-based reporting is useful on its own. ERP access requires a scoped connection.",
+        "label": "Manufacturing"
+      },
+      "realEstate": {
+        "question": "Which client messages need follow-up today?",
+        "input": "Approved messages, office updates and agreed priorities.",
+        "output": "A private follow-up list with source links and draft replies.",
+        "review": "A broker confirms deadlines, recipients and what to send.",
+        "toggle": "Remove a source channel",
+        "held": "This channel is outside coverage. Its messages cannot be cleared.",
+        "scope": "SMS/MMS/RCS group access is a separate consent and carrier pilot. No live monitoring is demonstrated here.",
+        "label": "Real Estate"
+      },
+      "content": {
+        "question": "How can an approved brief become a reviewable draft?",
+        "input": "A brief, brand guide and approved reference material.",
+        "output": "A draft with a source checklist and unresolved claims highlighted.",
+        "review": "An editor checks facts, rights and voice before publishing.",
+        "toggle": "Remove the supporting sources",
+        "held": "Claims remain unresolved. Add sources before publication review.",
+        "scope": "Draft preparation; publishing tools require separate access and approval.",
+        "label": "Content Creation"
+      },
+      "software": {
+        "question": "What should an engineer review before a change ships?",
+        "input": "The approved diff, requirements and test output.",
+        "output": "A change summary, risk notes and unanswered release questions.",
+        "review": "An engineer reviews the code, release and production result.",
+        "toggle": "Remove the test output",
+        "held": "Test status is unknown. Release readiness remains unverified.",
+        "scope": "Internal engineering preparation is demonstrated. Client repository and CI access must be configured; a green test is not production proof.",
+        "label": "Software Engineering"
+      },
+      "accounting": {
+        "question": "Which invoice balances need review before a reminder?",
+        "input": "Invoices, payments, credits and approved contact details.",
+        "output": "Reconciliation exceptions and a reminder draft.",
+        "review": "An accountant checks balances and disputes, then approves outreach.",
+        "toggle": "Remove payment data",
+        "held": "The balance is unconfirmed. Hold the reminder.",
+        "scope": "Financial preparation; payments, filings and professional judgments remain with authorized people.",
+        "label": "Accounting"
+      }
+    }
   }
 }

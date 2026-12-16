@@ -1,16 +1,15 @@
 import { useTranslation } from 'react-i18next'
 import { useEffect } from 'react'
 import { RealEstateIcon } from '../components/RealEstateIcons'
-import RealEstateSmsAlertDemo from '../components/RealEstateSmsAlertDemo'
-import RealEstateImpactExplorer from '../components/RealEstateImpactExplorer'
+import CapabilityExplorer from '../components/CapabilityExplorer'
 
 const industryColors = {
-  legal: { accent: '#6366f1', gradient: 'linear-gradient(135deg, #6366f1, #8b5cf6)' },
-  manufacturing: { accent: '#f59e0b', gradient: 'linear-gradient(135deg, #f59e0b, #ef4444)' },
-  realEstate: { accent: '#10b981', gradient: 'linear-gradient(135deg, #10b981, #06b6d4)' },
-  content: { accent: '#ec4899', gradient: 'linear-gradient(135deg, #ec4899, #f472b6)' },
-  software: { accent: '#0ea5e9', gradient: 'linear-gradient(135deg, #0ea5e9, #6366f1)' },
-  accounting: { accent: '#f59e0b', gradient: 'linear-gradient(135deg, #f59e0b, #10b981)' },
+  legal: { accent: '#4f46e5', gradient: 'linear-gradient(135deg, #4f46e5, #6d28d9)' },
+  manufacturing: { accent: '#92400e', gradient: 'linear-gradient(135deg, #92400e, #b91c1c)' },
+  realEstate: { accent: '#047857', gradient: 'linear-gradient(135deg, #047857, #0e7490)' },
+  content: { accent: '#be185d', gradient: 'linear-gradient(135deg, #be185d, #9d174d)' },
+  software: { accent: '#0369a1', gradient: 'linear-gradient(135deg, #0369a1, #4338ca)' },
+  accounting: { accent: '#92400e', gradient: 'linear-gradient(135deg, #92400e, #047857)' },
 }
 
 export default function IndustryPage({ industryKey }) {
@@ -25,16 +24,8 @@ export default function IndustryPage({ industryKey }) {
 
   const icon = t(`industries.${industryKey}.icon`)
   const heroTitle = t(`industries.${industryKey}.heroTitle`)
-  const heroHeadline = t(`industries.${industryKey}.heroHeadline`, { defaultValue: heroTitle })
-  const heroBadge = t(`industries.${industryKey}.heroBadge`, { defaultValue: '' })
-  const heroPrimaryCta = t(`industries.${industryKey}.heroPrimaryCta`, { defaultValue: '' })
-  const heroImageAlt = t(`industries.${industryKey}.heroImageAlt`, { defaultValue: '' })
-  const heroStatusTitle = t(`industries.${industryKey}.heroStatusTitle`, { defaultValue: '' })
-  const heroStatusSub = t(`industries.${industryKey}.heroStatusSub`, { defaultValue: '' })
   const heroSub = t(`industries.${industryKey}.heroSub`)
-  const heroProof = t(`industries.${industryKey}.heroProof`, { returnObjects: true, defaultValue: [] })
   const overview = t(`industries.${industryKey}.overview`, { returnObjects: true, defaultValue: null })
-  const operationsStory = t(`industries.${industryKey}.operationsStory`, { returnObjects: true, defaultValue: null })
 
   const problemsTitle = t(`industries.${industryKey}.problems.title`)
   const problemItems = t(`industries.${industryKey}.problems.items`, { returnObjects: true })
@@ -50,9 +41,9 @@ export default function IndustryPage({ industryKey }) {
   const deliverables = t(`industries.${industryKey}.deliverables`, { returnObjects: true, defaultValue: null })
   const directAccess = t(`industries.${industryKey}.directAccess`, { returnObjects: true, defaultValue: null })
   const controls = t(`industries.${industryKey}.controls`, { returnObjects: true, defaultValue: null })
+  const pilot = t(`industries.${industryKey}.pilot`, { returnObjects: true, defaultValue: null })
   const howTitle = t(`industries.${industryKey}.howItWorks.title`)
   const howSteps = t(`industries.${industryKey}.howItWorks.steps`, { returnObjects: true })
-  const pilot = t(`industries.${industryKey}.pilot`, { returnObjects: true, defaultValue: null })
 
   const ctaTitle = t(`industries.${industryKey}.cta.title`)
   const ctaSub = t(`industries.${industryKey}.cta.sub`)
@@ -65,94 +56,19 @@ export default function IndustryPage({ industryKey }) {
       className={`industry-page ${isRealEstate ? 're-industry-page' : ''}`}
       style={{ '--industry-accent': colors.accent, '--industry-gradient': colors.gradient }}
     >
-      {/* Hero */}
-      {isRealEstate ? (
-        <section className="industry-hero re-hero">
-          <div className="re-hero-inner">
-            <div className="re-hero-copy">
-              <div className="re-hero-badge">
-                <span className="re-hero-badge-icon">
-                  <RealEstateIcon name="hero" size={16} />
-                </span>
-                <span>{heroBadge || heroTitle}</span>
-              </div>
-              <h1 className="industry-hero-title re-hero-title">{heroHeadline}</h1>
-              <p className="re-hero-sub">{heroSub}</p>
-              <div className="re-hero-actions">
-                <button
-                  type="button"
-                  className="btn btn-primary industry-btn"
-                  onClick={() => document.getElementById('sms-group-simulator')?.scrollIntoView({ behavior: 'smooth' })}
-                >
-                  {heroPrimaryCta || t('industries.common.seeSolutions', 'See How It Works')}
-                </button>
-                <a href="mailto:hello@peoplefree.work" className="btn btn-secondary">
-                  {t('hero.getInTouch')}
-                </a>
-              </div>
-            </div>
-
-            <div className="re-hero-visual">
-              <div className="re-hero-photo-frame">
-                <img
-                  src={`${baseUrl}images/real-estate/hero-editorial.webp`}
-                  alt={heroImageAlt || 'Calm architectural real estate workspace'}
-                  className="re-hero-photo"
-                  width="1344"
-                  height="756"
-                />
-                <div className="re-hero-float-card">
-                  <span className="re-hero-float-icon">
-                    <RealEstateIcon name="shield" size={18} />
-                  </span>
-                  <div>
-                    <strong>{heroStatusTitle || 'Silent Group-Chat Guard Active'}</strong>
-                    <span>{heroStatusSub || 'Noisy threads muted · Urgent alerts routed privately'}</span>
-                  </div>
-                </div>
-              </div>
-            </div>
+      <section className="industry-hero">
+        <div className="industry-hero-inner">
+          <div className="industry-hero-icon" aria-hidden="true">{icon}</div>
+          <h1 className="industry-hero-title">{heroTitle}</h1>
+          <p className="industry-hero-sub">{heroSub}</p>
+          <div className="hero-actions">
+            <a href="#capabilities" className="btn btn-primary industry-btn" onClick={event => { event.preventDefault(); document.getElementById('capabilities')?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }) }}>{t('industries.common.seeSolutions')}</a>
+            <a href="mailto:hello@peoplefree.work" className="btn btn-secondary">{t('hero.getInTouch')}</a>
           </div>
-
-          {Array.isArray(heroProof) && heroProof.length > 0 && (
-            <div className="re-hero-proof-wrap">
-              <div className={`industry-proof-strip re-proof-strip ${heroProof.length === 3 ? 'industry-proof-strip-three' : ''}`}>
-                {heroProof.map((item, i) => (
-                  <div className="industry-proof-item re-proof-item" key={i}>
-                    <strong>{item.value}</strong>
-                    <span>{item.label}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          )}
-        </section>
-      ) : (
-        <section className="industry-hero">
-          <div className="industry-hero-inner">
-            <div className="industry-hero-icon">{icon}</div>
-            <h1 className="industry-hero-title">{heroTitle}</h1>
-            <p className="industry-hero-sub">{heroSub}</p>
-            {Array.isArray(heroProof) && heroProof.length > 0 && (
-              <div className={`industry-proof-strip ${heroProof.length === 3 ? 'industry-proof-strip-three' : ''}`}>
-                {heroProof.map((item, i) => (
-                  <div className="industry-proof-item" key={i}>
-                    <strong>{item.value}</strong>
-                    <span>{item.label}</span>
-                  </div>
-                ))}
-              </div>
-            )}
-            <div className="hero-actions">
-              <button className="btn btn-primary industry-btn" onClick={() => document.getElementById('solutions')?.scrollIntoView({ behavior: 'smooth' })}>{t('industries.common.seeSolutions', 'See How It Works')}</button>
-              <a href="mailto:hello@peoplefree.work" className="btn btn-secondary">{t('hero.getInTouch')}</a>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* Real Estate Flagship Interactive Simulator */}
-      {isRealEstate && <RealEstateSmsAlertDemo />}
+          {isRealEstate && <img className="capability-editorial" src={`${baseUrl}images/real-estate/hero-editorial.webp`} alt="" width="1344" height="756" />}
+        </div>
+      </section>
+      <CapabilityExplorer key={industryKey} industryKey={industryKey} />
 
       {overview && Array.isArray(overview.items) && (
         <section className={`section industry-overview-section ${isRealEstate ? 're-overview-section' : ''}`}>
@@ -194,47 +110,6 @@ export default function IndustryPage({ industryKey }) {
         </div>
       </section>}
 
-      {/* Real Estate Visual Operations Story */}
-      {isRealEstate && operationsStory && Array.isArray(operationsStory.lanes) && (
-        <section className="section re-ops-section" id="operations-story">
-          <div className="section-header">
-            <p className="industry-kicker">{operationsStory.kicker}</p>
-            <h2 className="section-title">{operationsStory.title}</h2>
-            <p className="section-sub">{operationsStory.sub}</p>
-          </div>
-          <div className="re-ops-grid">
-            <div className="re-ops-visual">
-              <div className="re-ops-photo-frame">
-                <img
-                  src={`${baseUrl}images/real-estate/calm-operations.webp`}
-                  alt={operationsStory.imageAlt || 'Calm real estate desk with floorplans and house keys'}
-                  className="re-ops-photo"
-                  width="1344"
-                  height="756"
-                />
-              </div>
-              {operationsStory.imageCaption && (
-                <p className="re-ops-caption">{operationsStory.imageCaption}</p>
-              )}
-            </div>
-            <div className="re-ops-lanes">
-              {operationsStory.lanes.map((lane, i) => (
-                <div className="re-ops-lane-card" key={i}>
-                  <div className="re-ops-lane-top">
-                    <span className="re-icon-pill">
-                      <RealEstateIcon name={lane.iconKey || 'check'} size={19} />
-                    </span>
-                    <span className="re-ops-lane-tag">{lane.label}</span>
-                  </div>
-                  <h3>{lane.title}</h3>
-                  <p>{lane.desc}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
       {/* The Solution */}
       <section className="section" id="solutions">
         <div className="section-header">
@@ -257,8 +132,6 @@ export default function IndustryPage({ industryKey }) {
         </div>
       </section>
 
-      {/* Real Estate Interactive Brokerage Signal Explorer */}
-      {isRealEstate && <RealEstateImpactExplorer />}
 
       {operatingSystem && Array.isArray(operatingSystem.items) && (
         <section className="section section-gray industry-os-section">
@@ -279,7 +152,7 @@ export default function IndustryPage({ industryKey }) {
       )}
 
       {/* Specific workflows, with outcomes presented only where evidence exists */}
-      {Array.isArray(exampleItems) && <section className="section examples-section" id="examples">
+      {Array.isArray(exampleItems) && exampleItems.length > 0 && <section className="section examples-section" id="examples">
         <div className="section-header">
           <h2 className="section-title">{examplesTitle}</h2>
         </div>
@@ -412,7 +285,7 @@ export default function IndustryPage({ industryKey }) {
         </section>
       )}
 
-      {controls && Array.isArray(controls.items) && (
+      {!isRealEstate && controls && Array.isArray(controls.items) && (
         <section className="section section-gray industry-controls-section">
           <div className="industry-controls-copy">
             <p className="industry-kicker">{controls.kicker}</p>
@@ -451,7 +324,7 @@ export default function IndustryPage({ industryKey }) {
         </div>
       </section>
 
-      {pilot && Array.isArray(pilot.items) && (
+      {!isRealEstate && pilot && Array.isArray(pilot.items) && (
         <section className="section industry-pilot-section">
           <div className="section-header">
             <h2 className="section-title">{pilot.title}</h2>

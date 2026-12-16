@@ -1,20 +1,21 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
+import CapabilityExplorer from '../components/CapabilityExplorer'
 
 const teamKeys = ['sarah', 'olivia', 'devon', 'marcus', 'priya', 'james', 'sofia', 'elena', 'yuki', 'aisha']
 
 const teamMeta = {
-  sarah: { name: 'Sarah Chen', photo: '/headshots/sarah.png', languages: 'English, Mandarin, Spanish, French, Japanese, Arabic', expertise: 'Executive Operations', availability: '24/7/365', responseTime: '< 20 seconds', color: '#6366f1' },
-  olivia: { name: 'Olivia Laurent', photo: '/headshots/olivia.png', languages: 'English, French, Italian, Spanish, Portuguese, German', expertise: 'Brand & Creative', availability: '24/7/365', responseTime: '< 20 seconds', color: '#d946ef' },
-  devon: { name: 'Devon Park', photo: '/headshots/devon.png', languages: 'English, Python, JavaScript, TypeScript, Rust, Go', expertise: 'Full-Stack Engineering', availability: '24/7/365', responseTime: '< 5 seconds', color: '#10b981' },
-  marcus: { name: 'Marcus Rivera', photo: '/headshots/marcus.png', languages: 'English, Portuguese, German, Korean, Hindi, Russian', expertise: 'Legal Operations', availability: '24/7/365', responseTime: '< 20 seconds', color: '#0ea5e9' },
-  priya: { name: 'Priya Patel', photo: '/headshots/priya.png', languages: 'English, Hindi, Mandarin, French, Italian, Dutch', expertise: 'Real Estate', availability: '24/7/365', responseTime: '< 20 seconds', color: '#f43f5e' },
-  james: { name: 'James Okonkwo', photo: '/headshots/james.png', languages: 'English, Yoruba, Swahili, Japanese, Spanish, Cantonese', expertise: 'Operations & Process', availability: '24/7/365', responseTime: '< 20 seconds', color: '#10b981' },
-  sofia: { name: 'Sofia Reyes', photo: '/headshots/sofia.png', languages: 'English, Spanish, Portuguese, French, Mandarin, Italian', expertise: 'Growth Marketing', availability: '24/7/365', responseTime: '< 20 seconds', color: '#f472b6' },
-  elena: { name: 'Elena Kowalski', photo: '/headshots/elena.png', languages: 'English, Polish, German, Mandarin, Thai, Swedish', expertise: 'Finance & Bookkeeping', availability: '24/7/365', responseTime: '< 20 seconds', color: '#f59e0b' },
-  yuki: { name: 'Yuki Tanaka', photo: '/headshots/yuki.png', languages: 'English, Mandarin, Japanese, Korean, Cantonese, Vietnamese, Thai', expertise: 'Asia-Pacific Markets', availability: '24/7/365', responseTime: '< 20 seconds', color: '#e11d48' },
-  aisha: { name: 'Aisha Mohammed', photo: '/headshots/aisha.png', languages: 'English, Arabic, French, Somali, Turkish, Portuguese', expertise: 'Client Relations', availability: '24/7/365', responseTime: '< 20 seconds', color: '#8b5cf6' },
+  sarah: { name: 'Sarah Chen', photo: '/headshots/sarah.png', languages: 'English, Mandarin, Spanish, French, Japanese, Arabic', expertise: 'Executive Operations', color: '#6366f1' },
+  olivia: { name: 'Olivia Laurent', photo: '/headshots/olivia.png', languages: 'English, French, Italian, Spanish, Portuguese, German', expertise: 'Brand & Creative', color: '#d946ef' },
+  devon: { name: 'Devon Park', photo: '/headshots/devon.png', languages: 'English, Python, JavaScript, TypeScript, Rust, Go', expertise: 'Full-Stack Engineering', color: '#10b981' },
+  marcus: { name: 'Marcus Rivera', photo: '/headshots/marcus.png', languages: 'English, Portuguese, German, Korean, Hindi, Russian', expertise: 'Legal Operations', color: '#0ea5e9' },
+  priya: { name: 'Priya Patel', photo: '/headshots/priya.png', languages: 'English, Hindi, Mandarin, French, Italian, Dutch', expertise: 'Real Estate', color: '#f43f5e' },
+  james: { name: 'James Okonkwo', photo: '/headshots/james.png', languages: 'English, Yoruba, Swahili, Japanese, Spanish, Cantonese', expertise: 'Operations & Process', color: '#10b981' },
+  sofia: { name: 'Sofia Reyes', photo: '/headshots/sofia.png', languages: 'English, Spanish, Portuguese, French, Mandarin, Italian', expertise: 'Growth Marketing', color: '#f472b6' },
+  elena: { name: 'Elena Kowalski', photo: '/headshots/elena.png', languages: 'English, Polish, German, Mandarin, Thai, Swedish', expertise: 'Finance & Bookkeeping', color: '#f59e0b' },
+  yuki: { name: 'Yuki Tanaka', photo: '/headshots/yuki.png', languages: 'English, Mandarin, Japanese, Korean, Cantonese, Vietnamese, Thai', expertise: 'Asia-Pacific Markets', color: '#e11d48' },
+  aisha: { name: 'Aisha Mohammed', photo: '/headshots/aisha.png', languages: 'English, Arabic, French, Somali, Turkish, Portuguese', expertise: 'Client Relations', color: '#8b5cf6' },
 }
 
 const stats = [
@@ -99,7 +100,7 @@ export default function Home() {
           {' '}<em>{t('hero.subBold')}</em>
         </p>
         <div className="hero-actions">
-          <button className="btn btn-primary" onClick={() => document.getElementById('team')?.scrollIntoView({ behavior: 'smooth' })}>{t('hero.meetTeam')}</button>
+          <button className="btn btn-primary" onClick={() => document.getElementById('capabilities')?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })}>{t('hero.meetTeam')}</button>
           <a href="mailto:hello@peoplefree.work" className="btn btn-secondary">{t('hero.getInTouch')}</a>
         </div>
         {homeSpotlight && Array.isArray(homeSpotlight.channels) && Array.isArray(homeSpotlight.messages) && (
@@ -137,6 +138,8 @@ export default function Home() {
           </div>
         )}
       </section>
+
+      <CapabilityExplorer />
 
       {/* Stats */}
       <section className="stats-bar">
@@ -288,10 +291,10 @@ export default function Home() {
         {/* Search Bar - Top */}
         <div className="custom-search-section">
           {!searchTopExpanded ? (
-            <div className="fake-search" onClick={() => setSearchTopExpanded(true)}>
+            <button type="button" className="fake-search" onClick={() => setSearchTopExpanded(true)}>
               <span className="search-icon">🔍</span>
               <span className="search-placeholder">{t('team.search.placeholder')}</span>
-            </div>
+            </button>
           ) : (
             <div className="search-expanded">
               <p className="search-reveal">{t('team.search.reveal')}</p>
@@ -313,8 +316,8 @@ export default function Home() {
                     alt={m.name}
                     loading="lazy"
                   />
-                  <div className="card-badge" style={{ background: m.color }}>
-                    {t('team.available')} {m.availability}
+                  <div className="card-badge">
+                    {t('capabilityExplorer.profileScope')}
                   </div>
                 </div>
                 <div className="card-body">
@@ -322,13 +325,13 @@ export default function Home() {
                   <p className="card-title">{t(`team.members.${key}.title`)}</p>
                   <p className="card-bio">{t(`team.members.${key}.bio`)}</p>
                   <div className="card-meta">
-                    <span className="meta-item">⚡ {t('team.response')} {m.responseTime}</span>
+                    <span className="meta-item">{t('capabilityExplorer.profileReview')}</span>
                     <span className="meta-item">🏆 Expertise: {m.expertise}</span>
                     <span className="meta-item">🌍 {m.languages}</span>
                   </div>
                   <div className="card-skills">
                     {Array.isArray(skills) && skills.map((s) => (
-                      <span key={s} className="skill-tag" style={{ borderColor: m.color + '40', color: m.color }}>{s}</span>
+                      <span key={s} className="skill-tag" style={{ borderColor: m.color + '40' }}>{s}</span>
                     ))}
                   </div>
                 </div>
@@ -347,10 +350,10 @@ export default function Home() {
         {/* Search Bar - Bottom */}
         <div className="custom-search-section">
           {!searchBottomExpanded ? (
-            <div className="fake-search" onClick={() => setSearchBottomExpanded(true)}>
+            <button type="button" className="fake-search" onClick={() => setSearchBottomExpanded(true)}>
               <span className="search-icon">🔍</span>
               <span className="search-placeholder">{t('team.search.placeholder')}</span>
-            </div>
+            </button>
           ) : (
             <div className="search-expanded">
               <p className="search-reveal">{t('team.search.reveal')}</p>
