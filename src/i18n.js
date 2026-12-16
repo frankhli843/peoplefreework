@@ -15,6 +15,10 @@ import pt from './locales/pt.json';
 const urlParams = new URLSearchParams(window.location.search);
 const langParam = urlParams.get('lang');
 
+i18n.on('languageChanged', language => {
+  document.documentElement.lang = language;
+});
+
 i18n
   .use(LanguageDetector)
   .use(initReactI18next)
@@ -30,6 +34,7 @@ i18n
       pt: { translation: pt },
     },
     lng: langParam || undefined,
+    supportedLngs: ['en', 'zh', 'zh-TW', 'ja', 'ko', 'fr', 'es', 'pt'],
     fallbackLng: 'en',
     interpolation: { escapeValue: false },
     detection: {

@@ -23,22 +23,35 @@ const industryRoutes = [
 ]
 
 function LanguagePicker() {
-  const { i18n } = useTranslation()
+  const { t, i18n } = useTranslation()
+  const [open, setOpen] = useState(false)
+  const pickerRef = useRef(null)
+  const buttonRef = useRef(null)
+  useEffect(() => {
+    if (!open) return
+    const outside = event => { if (!pickerRef.current?.contains(event.target)) setOpen(false) }
+    const escape = event => { if (event.key === 'Escape') { setOpen(false); buttonRef.current?.focus() } }
+    document.addEventListener('pointerdown', outside)
+    document.addEventListener('keydown', escape)
+    return () => { document.removeEventListener('pointerdown', outside); document.removeEventListener('keydown', escape) }
+  }, [open])
   const current = languages.find(l => l.code === i18n.language) || languages[0]
 
   const changeLanguage = (code) => {
     i18n.changeLanguage(code)
+    setOpen(false)
+    buttonRef.current?.focus()
     const url = new URL(window.location)
     url.searchParams.set('lang', code)
     window.history.replaceState({}, '', url)
   }
 
   return (
-    <div className="lang-picker">
-      <button className="lang-picker-btn">
+    <div className={`lang-picker ${open ? 'is-open' : ''}`} ref={pickerRef}>
+      <button ref={buttonRef} className="lang-picker-btn" aria-label={t('capabilityExplorer.language')} aria-expanded={open} aria-controls="language-options" onClick={() => setOpen(!open)}>
         🌐 {current.flag} {current.label}
       </button>
-      <div className="lang-dropdown">
+      <div className="lang-dropdown" id="language-options" hidden={!open}>
         {languages.map(l => (
           <button
             key={l.code}
@@ -77,10 +90,10 @@ export default function Navbar() {
     if (location.pathname !== '/') {
       navigate('/')
       setTimeout(() => {
-        document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' })
+        document.getElementById(sectionId)?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
       }, 100)
     } else {
-      document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' })
+      document.getElementById(sectionId)?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
     }
   }, [location.pathname, navigate])
 
@@ -125,7 +138,7 @@ export default function Navbar() {
         <div className="nav-right">
           <LanguagePicker />
           <a href="mailto:hello@peoplefree.work" className="nav-cta">{t('nav.hireTalent')}</a>
-          <button className="mobile-menu-btn" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
+          <button className="mobile-menu-btn" aria-label={t('capabilityExplorer.navigation')} aria-expanded={mobileMenuOpen} onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
             {mobileMenuOpen ? '✕' : '☰'}
           </button>
         </div>
