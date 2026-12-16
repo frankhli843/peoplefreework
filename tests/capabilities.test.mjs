@@ -47,7 +47,7 @@ test('all eight locales have 100% key parity and zero untranslated English leaks
 
   assert.doesNotMatch(
     JSON.stringify(enExplorer),
-    /[—–;]/,
+    /[\u2014\u2013;]/,
     'English showcase copy must contain zero em dashes, en dashes, or prose semicolons',
   )
 
@@ -55,6 +55,11 @@ test('all eight locales have 100% key parity and zero untranslated English leaks
     const copy = resources[lang].translation
     assert.deepEqual(leaves(copy), expected, `${lang} must match English schema with zero fallback`)
     const explorer = copy.capabilityExplorer
+    assert.doesNotMatch(
+      JSON.stringify(explorer),
+      /[\u2014\u2013;\uFF1B]/,
+      `${lang}: showcase copy must contain zero em dashes, en dashes, or prose semicolons`,
+    )
     assert.equal(Object.keys(explorer.tasks).length, 6)
 
     const prompts = Object.values(explorer.tasks).map(task => task.prompt)
@@ -65,6 +70,15 @@ test('all eight locales have 100% key parity and zero untranslated English leaks
       assert.notEqual(explorer.disclosure, enExplorer.disclosure, `${lang}: disclosure must be translated`)
       assert.notEqual(explorer.demoGate, enExplorer.demoGate, `${lang}: demoGate must be translated`)
       assert.notEqual(explorer.previewDrafts, enExplorer.previewDrafts, `${lang}: previewDrafts must be translated`)
+      assert.notEqual(explorer.attachmentBadge, enExplorer.attachmentBadge, `${lang}: attachmentBadge must be translated`)
+      assert.notEqual(explorer.attachmentMeta, enExplorer.attachmentMeta, `${lang}: attachmentMeta must be translated`)
+      assert.notEqual(explorer.openAttachmentBtn, enExplorer.openAttachmentBtn, `${lang}: openAttachmentBtn must be translated`)
+      assert.notEqual(explorer.updatedAttachmentBadge, enExplorer.updatedAttachmentBadge, `${lang}: updatedAttachmentBadge must be translated`)
+      assert.notEqual(explorer.openUpdatedAttachmentBtn, enExplorer.openUpdatedAttachmentBtn, `${lang}: openUpdatedAttachmentBtn must be translated`)
+      assert.notEqual(explorer.expandReportBtn, enExplorer.expandReportBtn, `${lang}: expandReportBtn must be translated`)
+      assert.notEqual(explorer.modalGeneratedPill, enExplorer.modalGeneratedPill, `${lang}: modalGeneratedPill must be translated`)
+      assert.notEqual(explorer.modalUpdatedPill, enExplorer.modalUpdatedPill, `${lang}: modalUpdatedPill must be translated`)
+      assert.notEqual(explorer.closeModal, enExplorer.closeModal, `${lang}: closeModal must be translated`)
     }
 
     for (const industryKey of SHOWCASE_INDUSTRIES) {
@@ -73,11 +87,13 @@ test('all eight locales have 100% key parity and zero untranslated English leaks
       const scenario = SHOWCASE_SCENARIOS[industryKey]
 
       assert.ok(task, `${lang}: missing task ${industryKey}`)
+      assert.ok(task.attachmentTitle?.trim(), `${lang}/${industryKey}: attachmentTitle missing`)
       assert.equal(task.kpis.length, 3, `${lang}/${industryKey}: must have 3 KPIs`)
       assert.equal(task.columns.length, 4, `${lang}/${industryKey}: must have 4 breakdown columns`)
 
       if (lang !== 'en') {
         assert.notEqual(task.prompt, enTask.prompt, `${lang}/${industryKey}: prompt must be translated`)
+        assert.notEqual(task.attachmentTitle, enTask.attachmentTitle, `${lang}/${industryKey}: attachmentTitle must be translated`)
         assert.notEqual(task.headline, enTask.headline, `${lang}/${industryKey}: headline must be translated`)
         assert.notEqual(task.boundary, enTask.boundary, `${lang}/${industryKey}: boundary must be translated`)
       }
@@ -166,15 +182,23 @@ for (const lang of locales) {
         createElement(I18nextProvider, { i18n }, createElement(MemoryRouter, null, createElement(Explorer, { industryKey }))),
       )
       const activeKey = industryKey || 'legal'
-      const task = resources[lang].translation.capabilityExplorer.tasks[activeKey]
+      const explorer = resources[lang].translation.capabilityExplorer
+      const task = explorer.tasks[activeKey]
       const tabMatches = html.match(/role="tab"/g) || []
 
       assert.ok(!html.includes('<select'), `${lang}/${activeKey}: native select dropdown must be removed`)
       assert.ok(!html.includes('type="checkbox"'), `${lang}/${activeKey}: break-it checkbox must be removed`)
+      assert.ok(!html.includes('role="dialog"'), `${lang}/${activeKey}: modal should be closed by default`)
       assert.ok(html.includes('role="tablist"'), `${lang}/${activeKey}: visible pill tablist required`)
       assert.equal(tabMatches.length, industryKey ? 3 : 6, `${lang}/${activeKey}: expected ${industryKey ? 3 : 6} visible pill tabs`)
       assert.ok(html.includes('role="status"'), `${lang}/${activeKey}: live status region required`)
       assert.ok(html.includes('<svg'), `${lang}/${activeKey}: inline SVG bar chart required`)
+      assert.ok(html.includes('showcase-attachment-card'), `${lang}/${activeKey}: generated report attachment card required in chat`)
+      assert.ok(html.includes('showcase-attachment-btn'), `${lang}/${activeKey}: pulsing attachment CTA button required in chat`)
+      assert.ok(html.includes(escapeHtml(explorer.attachmentBadge)), `${lang}/${activeKey}: attachment badge missing`)
+      assert.ok(html.includes(escapeHtml(explorer.openAttachmentBtn)), `${lang}/${activeKey}: open attachment CTA missing`)
+      assert.ok(html.includes(escapeHtml(explorer.expandReportBtn)), `${lang}/${activeKey}: expand report button missing`)
+      assert.ok(html.includes(escapeHtml(task.attachmentTitle)), `${lang}/${activeKey}: attachment title missing`)
       assert.ok(html.includes(escapeHtml(task.headline)), `${lang}/${activeKey}: report headline missing`)
       assert.ok(html.includes(escapeHtml(task.prompt)), `${lang}/${activeKey}: owner prompt missing`)
       assert.ok(!html.includes('capabilityExplorer.'), `${lang}/${activeKey}: raw translation key leaked`)
@@ -185,6 +209,37 @@ for (const lang of locales) {
     }
   })
 }
+
+test('pop-up report modal renders accessible dialog with sticky header, full report, and unique DOM IDs across all 8 locales', async () => {
+  for (const lang of locales) {
+    const i18n = createInstance()
+    await i18n.init({ resources, lng: lang, fallbackLng: false, interpolation: { escapeValue: false } })
+    const explorer = resources[lang].translation.capabilityExplorer
+
+    for (const industryKey of SHOWCASE_INDUSTRIES) {
+      const task = explorer.tasks[industryKey]
+      const html = renderToStaticMarkup(
+        createElement(
+          I18nextProvider,
+          { i18n },
+          createElement(MemoryRouter, null, createElement(Explorer, { industryKey, defaultModalOpen: true })),
+        ),
+      )
+
+      assert.ok(html.includes('role="dialog"'), `${lang}/${industryKey}: dialog role required`)
+      assert.ok(html.includes('aria-modal="true"'), `${lang}/${industryKey}: aria-modal required`)
+      assert.ok(html.includes('showcase-modal-header'), `${lang}/${industryKey}: sticky modal header required`)
+      assert.ok(html.includes(escapeHtml(explorer.modalGeneratedPill)), `${lang}/${industryKey}: generated pill required in modal`)
+      assert.ok(html.includes(escapeHtml(explorer.closeModal)), `${lang}/${industryKey}: close button label required`)
+      assert.ok(html.includes(escapeHtml(explorer.demoGate)), `${lang}/${industryKey}: demo gate notice required`)
+      assert.ok(html.includes(escapeHtml(task.attachmentTitle)), `${lang}/${industryKey}: report title required in modal`)
+
+      // Ensure zero duplicate DOM id attributes (especially SVG pattern IDs) when modal + inline report coexist
+      const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1])
+      assert.equal(new Set(ids).size, ids.length, `${lang}/${industryKey}: duplicate DOM id detected when modal is open`)
+    }
+  }
+})
 
 test('public showcase corpus has no private source references or external data calls', async () => {
   const corpus = JSON.stringify(resources)

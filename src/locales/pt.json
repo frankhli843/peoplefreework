@@ -1715,6 +1715,15 @@
     "agentLabel": "PeopleFree AI",
     "followupsHeading": "Fazer uma pergunta de acompanhamento",
     "jumpToReport": "Ir para o relatório atualizado",
+    "attachmentBadge": "Gerado pelo especialista · Relatório anexo",
+    "attachmentMeta": "3 KPIs · Gráfico · 4 linhas",
+    "openAttachmentBtn": "Clique aqui para abrir o relatório",
+    "updatedAttachmentBadge": "Atualizado pelo especialista · Anexo pronto",
+    "openUpdatedAttachmentBtn": "Abrir relatório atualizado",
+    "expandReportBtn": "Ampliar relatório",
+    "modalGeneratedPill": "Gerado a partir do chat",
+    "modalUpdatedPill": "Atualizado após sua pergunta",
+    "closeModal": "Fechar",
     "boundaryHeading": "Achado e limite dos dados",
     "previewDrafts": "Ver rascunhos preparados",
     "hideDrafts": "Ocultar visão preparada",
@@ -1740,6 +1749,7 @@
         "effort": "Esforço manual ilustrativo: ~4,0 h -> 21 s",
         "prompt": "Reúna tudo o que nossa equipe tratou esta semana em e-mails aprovados e notas de ligações que ainda não está nos rascunhos de cobrança e sinalize o que não foi verificado.",
         "reply": "Conciliei 38 conversas aprovadas e 6 notas de ligações. 14,2 horas faturáveis verificadas (US$ 6.390) estão prontas para revisão e 2 itens seguem retidos sem tempo estimado.",
+        "attachmentTitle": "Relatório semanal de pré-faturamento",
         "headline": "14,2 horas faturáveis comprovadas (US$ 6.390) capturadas. 2 itens retidos sem chute.",
         "scope": "Seg a sex · E-mails e ligações aprovadas · USD · Exemplo ilustrativo",
         "kpis": [
@@ -1863,6 +1873,7 @@
         "effort": "Esforço manual ilustrativo: ~3,5 h -> 17 s",
         "prompt": "Cruze nossas faturas vencidas com o extrato bancário de hoje e prepare lembretes aos clientes, retendo quem tiver transferência pendente ou disputa.",
         "reply": "Cruzei 6 faturas vencidas com o extrato das 8h00 e a caixa de entrada. US$ 24.400 em 4 faturas estão liberados para lembrete e US$ 18.400 seguem retidos por comprovante de transferência e nota de crédito.",
+        "attachmentTitle": "Relatório de cobrança e conciliação bancária",
         "headline": "US$ 24,4 mil em 4 contas vencidas prontos para cobrar. US$ 18,4 mil retidos com segurança.",
         "scope": "Vencidas >15 d · Banco sincronizado 8h00 · USD · Exemplo ilustrativo",
         "kpis": [
@@ -1986,6 +1997,7 @@
         "effort": "Esforço manual ilustrativo: ~3,0 h -> 18 s",
         "prompt": "Quais ordens da programação da fábrica nesta semana correm risco por atraso de material ou acabamento externo, e quem precisa de ligação antes das 10h?",
         "reply": "Revisei 22 ordens ativas, estoques de bancada e e-mails de fornecedores. 18 ordens (US$ 164 mil) estão no prazo, 3 exigem ação hoje e DEMO-WO-903 está retida por falta de certificado térmico.",
+        "attachmentTitle": "Relatório semanal de bloqueios de fábrica",
         "headline": "18 de 22 ordens estão no prazo. 3 precisam de ação com fornecedores hoje.",
         "scope": "Programação semanal · 22 ordens ativas · USD · Exemplo ilustrativo",
         "kpis": [
@@ -2109,6 +2121,7 @@
         "effort": "Esforço manual ilustrativo: ~2,5 h -> 15 s",
         "prompt": "Me atualize sobre nossos imóveis ativos e escrituras desde ontem à tarde: o que realmente precisa de mim antes do meio-dia?",
         "reply": "Organizei 142 mensagens de grupos, bancos e visitas. 3 itens exigem decisão do corretor antes do meio-dia e 1 crédito verbal sem assinatura foi retido.",
+        "attachmentTitle": "Relatório de imóveis e fechamentos",
         "headline": "142 mensagens reduzidas a 3 ações do corretor. 1 crédito verbal retido.",
         "scope": "Imóveis e fechamentos ativos · Desde ontem 16h · USD · Exemplo ilustrativo",
         "kpis": [
@@ -2237,6 +2250,7 @@
         "effort": "Esforço manual ilustrativo: ~2,5 h -> 16 s",
         "prompt": "Estamos seguros para publicar a v2.14 na sexta, ou algum PR mesclado traz risco de trava em migração ou testes faltando?",
         "reply": "Auditei 17 PRs mesclados, migrações SQL e logs de CI da v2.14. 14 PRs estão liberados, 2 pedem ajuste ou aval e DEMO-PR #426 está retido por falta de log de estabilidade.",
+        "attachmentTitle": "Relatório de liberação v2.14",
         "headline": "14 de 17 PRs prontos para v2.14. 1 trava SQL e 1 log faltando bloqueiam o corte.",
         "scope": "Candidata v2.14 · 17 PRs mesclados · USD · Exemplo ilustrativo",
         "kpis": [
@@ -2360,6 +2374,7 @@
         "effort": "Esforço manual ilustrativo: ~2,5 h -> 15 s",
         "prompt": "Compare os vídeos e artigos do mês passado com retenção e entregas de patrocinadores: o que está atrasando antes da janela de sexta?",
         "reply": "Verifiquei 8 entregas agendadas, métricas de retenção e roteiros de patrocínio. 6 estão liberadas para sexta, 1 precisa de revisão de legendas e 1 menção de US$ 3.200 está retida.",
+        "attachmentTitle": "Relatório de prontidão de sexta-feira",
         "headline": "6 de 8 entregas liberadas. 1 roteiro patrocinado e 1 revisão de legendas seguram sexta.",
         "scope": "Auditoria mensal · 8 entregas agendadas · USD · Exemplo ilustrativo",
         "kpis": [

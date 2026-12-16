@@ -1715,6 +1715,15 @@
     "agentLabel": "PeopleFree AI",
     "followupsHeading": "Haz una pregunta de seguimiento",
     "jumpToReport": "Ir al informe actualizado",
+    "attachmentBadge": "Generado por el especialista · Informe adjunto",
+    "attachmentMeta": "3 KPI · Gráfico · 4 filas",
+    "openAttachmentBtn": "Haz clic aquí para abrir el informe",
+    "updatedAttachmentBadge": "Actualizado por el especialista · Adjunto listo",
+    "openUpdatedAttachmentBtn": "Abrir informe actualizado",
+    "expandReportBtn": "Ampliar informe",
+    "modalGeneratedPill": "Generado desde el chat",
+    "modalUpdatedPill": "Actualizado tras tu consulta",
+    "closeModal": "Cerrar",
     "boundaryHeading": "Hallazgo y límite de datos",
     "previewDrafts": "Ver borradores preparados",
     "hideDrafts": "Ocultar vista preparada",
@@ -1740,6 +1749,7 @@
         "effort": "Esfuerzo manual ilustrativo: ~4.0 h -> 21 s",
         "prompt": "Reúne todo lo que atendió nuestro equipo esta semana en correos aprobados y notas de llamadas que aún no esté en borradores de facturación, y marca cualquier dato sin verificar.",
         "reply": "Concilié 38 hilos de correo aprobados y 6 notas de llamadas. Hay 14.2 horas facturables verificadas ($6,390 USD) listas para revisión y 2 elementos retenidos sin estimar tiempo.",
+        "attachmentTitle": "Informe semanal de captura prefactura",
         "headline": "14.2 horas facturables respaldadas ($6,390 USD) capturadas. 2 elementos retenidos sin inventar tiempo.",
         "scope": "Lun a vie · Correos y notas aprobadas · USD · Muestra ilustrativa",
         "kpis": [
@@ -1863,6 +1873,7 @@
         "effort": "Esfuerzo manual ilustrativo: ~3.5 h -> 17 s",
         "prompt": "Cruza nuestras facturas vencidas con el movimiento bancario de hoy y redacta recordatorios, reteniendo cualquier cuenta con transferencia pendiente o disputa.",
         "reply": "Crucé 6 facturas vencidas contra el extracto de las 8:00 AM y el correo. $24,400 USD en 4 facturas están listos para recordatorio y $18,400 USD quedan retenidos por un aviso de transferencia y una nota de crédito.",
+        "attachmentTitle": "Informe de cobranza y cruce bancario",
         "headline": "$24.4K en 4 cuentas vencidas listos para recordar. $18.4K retenidos con seguridad.",
         "scope": "Cartera >15 días · Banco sincronizado 8:00 AM · USD · Muestra ilustrativa",
         "kpis": [
@@ -1986,6 +1997,7 @@
         "effort": "Esfuerzo manual ilustrativo: ~3.0 h -> 18 s",
         "prompt": "¿Qué órdenes del programa de planta de esta semana corren riesgo por materiales atrasados o acabado externo, y a quién hay que llamar antes de las 10 AM?",
         "reply": "Revisé 22 órdenes activas, conteos de inventario y correos de proveedores. 18 órdenes ($164.0K USD) van a tiempo, 3 requieren acción hoy y DEMO-WO-903 está retenida por falta de certificado térmico.",
+        "attachmentTitle": "Informe semanal de bloqueos de planta",
         "headline": "18 de 22 órdenes de taller van en fecha. 3 requieren acción hoy.",
         "scope": "Programa semanal · 22 órdenes activas · USD · Muestra ilustrativa",
         "kpis": [
@@ -2109,6 +2121,7 @@
         "effort": "Esfuerzo manual ilustrativo: ~2.5 h -> 15 s",
         "prompt": "Ponme al día con nuestras propiedades activas y cierres desde ayer por la tarde, ¿qué necesita mi atención antes del mediodía?",
         "reply": "Clasifiqué 142 mensajes entre chats grupales, bancos y visitas. Solo 3 temas requieren decisión del corredor antes del mediodía y 1 crédito verbal sin firma quedó retenido.",
+        "attachmentTitle": "Informe de cierres y propiedades",
         "headline": "142 mensajes resumidos en 3 acciones de corredor. 1 crédito verbal retenido.",
         "scope": "Propiedades y cierres activos · Desde ayer 4:00 PM · USD · Muestra ilustrativa",
         "kpis": [
@@ -2237,6 +2250,7 @@
         "effort": "Esfuerzo manual ilustrativo: ~2.5 h -> 16 s",
         "prompt": "¿Es seguro publicar la versión v2.14 este viernes, o algún PR fusionado introduce bloqueo de migración o pruebas faltantes?",
         "reply": "Audité 17 PRs fusionados, migraciones SQL y reportes CI de v2.14. 14 PRs están listos, 2 requieren ajuste o firma y DEMO-PR #426 queda retenido por falta de registro de estabilidad.",
+        "attachmentTitle": "Informe de control de versión v2.14",
         "headline": "14 de 17 PRs listos para v2.14. 1 bloqueo SQL y 1 prueba faltante frenan el corte.",
         "scope": "Candidato v2.14 · 17 PRs fusionados · USD · Muestra ilustrativa",
         "kpis": [
@@ -2360,6 +2374,7 @@
         "effort": "Esfuerzo manual ilustrativo: ~2.5 h -> 15 s",
         "prompt": "Compara los videos y artículos del último mes con la retención y entregas de patrocinadores, ¿qué está en riesgo antes de la ventana del viernes?",
         "reply": "Revisé 8 entregas programadas, métricas de retención y guiones de patrocinio. 6 piezas están listas para el viernes, 1 requiere ajuste de subtítulos y 1 mención de $3,200 USD está retenida.",
+        "attachmentTitle": "Informe de publicación del viernes",
         "headline": "6 de 8 entregas listas para el viernes. 1 guion patrocinado y 1 control de subtítulos pendientes.",
         "scope": "Auditoría mensual · 8 entregas programadas · USD · Muestra ilustrativa",
         "kpis": [

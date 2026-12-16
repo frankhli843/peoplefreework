@@ -1715,6 +1715,15 @@
     "agentLabel": "PeopleFree AI",
     "followupsHeading": "Poser une question de suivi",
     "jumpToReport": "Aller au rapport mis à jour",
+    "attachmentBadge": "Généré par le spécialiste · Rapport joint",
+    "attachmentMeta": "3 KPI · Graphique · 4 lignes",
+    "openAttachmentBtn": "Cliquez ici pour ouvrir le rapport",
+    "updatedAttachmentBadge": "Mis à jour par le spécialiste · Pièce prête",
+    "openUpdatedAttachmentBtn": "Ouvrir le rapport mis à jour",
+    "expandReportBtn": "Agrandir le rapport",
+    "modalGeneratedPill": "Généré depuis le chat",
+    "modalUpdatedPill": "Mis à jour après votre question",
+    "closeModal": "Fermer",
     "boundaryHeading": "Constat et limite des données",
     "previewDrafts": "Voir les brouillons préparés",
     "hideDrafts": "Masquer la vue préparée",
@@ -1740,6 +1749,7 @@
         "effort": "Effort manuel illustratif : ~4,0 h -> 21 s",
         "prompt": "Rassemble tout ce que notre équipe a traité cette semaine dans les e-mails approuvés et notes d’appels non encore facturés, et signale tout élément non vérifié.",
         "reply": "Rapproché 38 fils d’e-mails approuvés et 6 notes d’appels. 14,2 heures facturables vérifiées (6 390 $ USD) sont prêtes à valider et 2 éléments non vérifiés sont retenus sans temps estimé.",
+        "attachmentTitle": "Rapport hebdomadaire de pré-facturation",
         "headline": "14,2 heures facturables sourcées (6 390 $) capturées. 2 éléments retenus sans temps deviné.",
         "scope": "Lun à ven · E-mails et appels approuvés · USD · Exemple illustratif",
         "kpis": [
@@ -1863,6 +1873,7 @@
         "effort": "Effort manuel illustratif : ~3,5 h -> 17 s",
         "prompt": "Croise nos factures échues avec le flux bancaire du jour et prépare les relances clients, en retenant tout compte avec virement en attente ou litige.",
         "reply": "Croisé 6 factures échues avec le flux bancaire de 8 h 00 et la boîte mail. 24 400 $ USD sur 4 factures sont prêts à relancer et 18 400 $ USD sont retenus pour un avis de virement et un avoir.",
+        "attachmentTitle": "Rapport de relances et contrôle bancaire",
         "headline": "24,4 k$ sur 4 factures échues prêts à relancer. 18,4 k$ retenus en sécurité.",
         "scope": "Créances >15 j · Flux bancaire 8 h 00 · USD · Exemple illustratif",
         "kpis": [
@@ -1986,6 +1997,7 @@
         "effort": "Effort manuel illustratif : ~3,0 h -> 18 s",
         "prompt": "Quels ordres du planning atelier cette semaine risquent un retard matière ou sous-traitance, et qui faut-il appeler avant 10 h ?",
         "reply": "Analysé 22 ordres actifs, stocks bacs et e-mails fournisseurs. 18 ordres (164,0 k$ USD) sont dans les temps, 3 demandent une action avant 10 h et DEMO-WO-903 est retenu sans certificat thermique.",
+        "attachmentTitle": "Rapport hebdomadaire des blocages atelier",
         "headline": "18 ordres sur 22 sont dans les temps. 3 demandent une action fournisseur aujourd’hui.",
         "scope": "Planning semaine · 22 ordres actifs · USD · Exemple illustratif",
         "kpis": [
@@ -2109,6 +2121,7 @@
         "effort": "Effort manuel illustratif : ~2,5 h -> 15 s",
         "prompt": "Résume nos mandats et dossiers sous compromis depuis hier après-midi : qu’est-ce qui demande vraiment mon action avant midi ?",
         "reply": "Trié 142 messages entre groupes SMS, banques et visites. 3 actions courtier sont requises avant midi et 1 crédit verbal non signé est retenu.",
+        "attachmentTitle": "Rapport de mandats et ventes en cours",
         "headline": "142 messages ramenés à 3 actions courtier. 1 crédit verbal retenu.",
         "scope": "Mandats et ventes en cours · Depuis hier 16 h · USD · Exemple illustratif",
         "kpis": [
@@ -2237,6 +2250,7 @@
         "effort": "Effort manuel illustratif : ~2,5 h -> 16 s",
         "prompt": "Pouvons-nous livrer la version v2.14 vendredi sans risque, ou des PR fusionnées présentent-elles un verrou de migration ou des tests manquants ?",
         "reply": "Audité 17 PR fusionnées, migrations SQL et journaux CI pour v2.14. 14 PR sont prêtes, 2 demandent correctif ou accord et DEMO-PR #426 est retenue faute de log de tenue mémoire.",
+        "attachmentTitle": "Rapport de contrôle version v2.14",
         "headline": "14 PR sur 17 prêtes pour v2.14. 1 verrou SQL et 1 log manquant bloquent la sortie.",
         "scope": "Candidat v2.14 · 17 PR fusionnées · USD · Exemple illustratif",
         "kpis": [
@@ -2360,6 +2374,7 @@
         "effort": "Effort manuel illustratif : ~2,5 h -> 15 s",
         "prompt": "Compare nos vidéos et articles du mois dernier avec la rétention et les livrables sponsors : qu’est-ce qui glisse avant la fenêtre de vendredi ?",
         "reply": "Vérifié 8 publications prévues, courbes de rétention et briefs sponsors. 6 sont prêtes pour vendredi, 1 demande un calage sous-titres et 1 lecture sponsor (3 200 $ USD) est retenue.",
+        "attachmentTitle": "Rapport de préparation de publication",
         "headline": "6 sorties sur 8 sont prêtes. 1 script sponsor et 1 QC sous-titres bloquent vendredi.",
         "scope": "Audit mensuel · 8 publications prévues · USD · Exemple illustratif",
         "kpis": [
