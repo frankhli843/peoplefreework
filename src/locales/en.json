@@ -1704,16 +1704,28 @@
     "note": "The goal is not to remove people from the business. It is to give each person more room for the perspective and talent only they bring."
   },
   "capabilityExplorer": {
-    "kicker": "What could you ask?",
-    "title": "From a useful question to work you can review.",
-    "sub": "Explore the information a task needs, the work an agent can prepare, and the decision that stays with you.",
-    "select": "Choose an industry",
-    "illustration": "Illustrative workflow, no live connection",
-    "input": "You provide",
-    "output": "Agent prepares",
-    "review": "You decide",
-    "incomplete": "Review incomplete",
-    "draft": "Draft for review",
+    "kicker": "Chat to finished report",
+    "title": "Ask in your own words. Get the whole picture.",
+    "sub": "Try a question. Explore the report. Ask what comes next.",
+    "disclosure": "Illustrative sample · All businesses, figures, and findings are fictional.",
+    "industryTabsLabel": "Choose an industry example",
+    "promptTabsLabel": "Choose a question for this industry",
+    "chatHeading": "Conversation",
+    "ownerLabel": "You",
+    "agentLabel": "PeopleFree AI",
+    "followupsHeading": "Ask a follow-up in chat",
+    "jumpToReport": "Jump to updated report",
+    "boundaryHeading": "Finding & data boundary",
+    "previewDrafts": "Preview prepared drafts",
+    "hideDrafts": "Hide prepared view",
+    "demoGate": "Demo only. Nothing is sent. · Human approval required",
+    "excludedLabel": "Held out",
+    "status": {
+      "ready": "Ready",
+      "flagged": "Flagged",
+      "held": "Held",
+      "neutral": "Filtered"
+    },
     "explore": "Explore this industry",
     "connection": "Start with approved files. Connections to inboxes, business systems and messaging need separate setup, permission and testing. Capabilities vary by deployment.",
     "language": "Choose language",
@@ -1722,64 +1734,747 @@
     "profileReview": "Scope and review rules agreed during setup",
     "tasks": {
       "legal": {
-        "question": "Which matter updates need review before billing?",
-        "input": "Approved notes, correspondence and a mapping to the correct matter.",
-        "output": "Draft entries with source references and uncertain details marked.",
-        "review": "A lawyer checks facts, time and any charge. No time is inferred.",
-        "toggle": "Remove the matter mapping",
-        "held": "The matter is unconfirmed. Hold the entry for review.",
-        "scope": "Document and billing preparation; legal judgment stays with the lawyer.",
-        "label": "Legal"
-      },
-      "manufacturing": {
-        "question": "Which open orders need an availability review?",
-        "input": "Dated order, stock and incoming-supply exports with agreed definitions.",
-        "output": "An exception list separating stock, commitments and unknown arrivals.",
-        "review": "Operations confirms availability and any customer promise.",
-        "toggle": "Remove incoming-supply dates",
-        "held": "Incoming dates are unknown. A delivery commitment cannot be concluded.",
-        "scope": "Export-based reporting is useful on its own. ERP access requires a scoped connection.",
-        "label": "Manufacturing"
-      },
-      "realEstate": {
-        "question": "Which client messages need follow-up today?",
-        "input": "Approved messages, office updates and agreed priorities.",
-        "output": "A private follow-up list with source links and draft replies.",
-        "review": "A broker confirms deadlines, recipients and what to send.",
-        "toggle": "Remove a source channel",
-        "held": "This channel is outside coverage. Its messages cannot be cleared.",
-        "scope": "SMS/MMS/RCS group access is a separate consent and carrier pilot. No live monitoring is demonstrated here.",
-        "label": "Real Estate"
-      },
-      "content": {
-        "question": "How can an approved brief become a reviewable draft?",
-        "input": "A brief, brand guide and approved reference material.",
-        "output": "A draft with a source checklist and unresolved claims highlighted.",
-        "review": "An editor checks facts, rights and voice before publishing.",
-        "toggle": "Remove the supporting sources",
-        "held": "Claims remain unresolved. Add sources before publication review.",
-        "scope": "Draft preparation; publishing tools require separate access and approval.",
-        "label": "Content Creation"
-      },
-      "software": {
-        "question": "What should an engineer review before a change ships?",
-        "input": "The approved diff, requirements and test output.",
-        "output": "A change summary, risk notes and unanswered release questions.",
-        "review": "An engineer reviews the code, release and production result.",
-        "toggle": "Remove the test output",
-        "held": "Test status is unknown. Release readiness remains unverified.",
-        "scope": "Internal engineering preparation is demonstrated. Client repository and CI access must be configured; a green test is not production proof.",
-        "label": "Software Engineering"
+        "label": "Legal",
+        "overviewTab": "Pre-bill capture",
+        "channel": "WhatsApp · 8:15 AM",
+        "effort": "Illustrative manual effort: ~4.0 hrs -> 21 sec",
+        "prompt": "Pull everything our team handled this week from approved email and call notes that isn't in billing drafts yet, and flag anything unverified.",
+        "reply": "Reconciled 38 approved email threads and 6 call notes. 14.2 verified billable hours ($6,390 USD) are ready for billing review, and 2 unverified items are held with zero guessed time.",
+        "headline": "14.2 source-backed billable hours ($6,390) captured. 2 items held without guessed time.",
+        "scope": "Mon to Fri · Approved emails & call logs · USD · Illustrative sample",
+        "kpis": [
+          {
+            "value": "14.2 hrs ($6,390)",
+            "label": "Verified across 3 matters"
+          },
+          {
+            "value": "11 draft entries",
+            "label": "Linked to timestamps & docs"
+          },
+          {
+            "value": "2 items held",
+            "label": "Unmapped thread, 0.0h guessed"
+          }
+        ],
+        "chartTitle": "Captured billable hours by matter",
+        "chartUnit": "Hours & USD fees",
+        "bars": {
+          "oakwood": {
+            "label": "DEMO-24-108 · Oakwood Lease",
+            "value": "6.4h ($2,880)"
+          },
+          "halcyon": {
+            "label": "DEMO-24-142 · Halcyon IP",
+            "value": "4.8h ($2,160)"
+          },
+          "apex": {
+            "label": "DEMO-24-119 · Apex Logistics",
+            "value": "3.0h ($1,350)"
+          },
+          "unmapped": {
+            "label": "Unmapped · Indemnity cap",
+            "value": "Held (0.0h)"
+          }
+        },
+        "columns": [
+          "Matter & client",
+          "Captured",
+          "Source evidence",
+          "Review status"
+        ],
+        "rows": {
+          "oakwood": {
+            "name": "DEMO-24-108 · Oakwood Commercial Lease",
+            "metric": "6.4h ($2,880)",
+            "detail": "4 redline threads + 48m recorded landlord call",
+            "note": "4 LEDES drafts"
+          },
+          "halcyon": {
+            "name": "DEMO-24-142 · Halcyon IP Licensing",
+            "metric": "4.8h ($2,160)",
+            "detail": "USPTO receipt + 3 associate memo versions",
+            "note": "4 entries ready"
+          },
+          "apex": {
+            "name": "DEMO-24-119 · Apex Logistics",
+            "metric": "3.0h ($1,350)",
+            "detail": "Stipulation filing + 2 opposing-counsel emails",
+            "note": "3 entries ready"
+          },
+          "unmapped": {
+            "name": "Unmapped · \"Re: Indemnity cap\"",
+            "metric": "0.0h",
+            "detail": "New external sender + unlogged cell call",
+            "note": "Assign matter first"
+          }
+        },
+        "boundary": "All 11 ready entries cite exact message timestamps and document versions. Two unverified items on the \"Indemnity cap\" thread stay held at 0.0h until an attorney confirms the matter code and duration.",
+        "nextAction": "11 cited LEDES entries prepared for partner review.",
+        "followups": {
+          "entries": {
+            "chip": "Preview 11 cited billing entries",
+            "userMessage": "Preview the 11 cited billing entries queued for partner sign-off.",
+            "agentReply": "Here are the lead cited LEDES entries prepared for review. The unmapped Indemnity cap thread is excluded.",
+            "drawerTitle": "Prepared LEDES billing preview (11 entries)",
+            "items": [
+              {
+                "title": "DEMO-24-108 · Oakwood Commercial Lease · 2.4h ($1,080)",
+                "meta": "Source: 4 redline threads + 48m landlord call",
+                "body": "Negotiate landlord indemnity cap and update Section 9.2 redline for partner review."
+              },
+              {
+                "title": "DEMO-24-142 · Halcyon IP Licensing · 1.8h ($810)",
+                "meta": "Source: USPTO filing receipt + associate memo v3",
+                "body": "Review USPTO office action receipt and reconcile claim-scope comments."
+              },
+              {
+                "title": "DEMO-24-119 · Apex Logistics · 1.5h ($675)",
+                "meta": "Source: Stipulation PDF + 2 opposing-counsel replies",
+                "body": "Finalize scheduling stipulation and confirm filing date with opposing counsel."
+              }
+            ],
+            "exclusion": "Unmapped \"Re: Indemnity cap\" thread stays excluded from export with 0.0h guessed."
+          },
+          "heldReason": {
+            "chip": "Show why the 4th thread is held",
+            "userMessage": "Show why the 4th thread was held back from billing.",
+            "agentReply": "Two verification checks blocked it: an unrecognized external domain and a 14-minute mobile call with no matter code.",
+            "drawerTitle": "Held-item audit: Unmapped \"Re: Indemnity cap\"",
+            "items": [
+              {
+                "title": "Check 1 · Unknown external sender",
+                "meta": "No match in approved client matter directory",
+                "body": "Incoming email discusses an indemnity cap but does not match any active matter ID."
+              },
+              {
+                "title": "Check 2 · Unlogged 14-minute call note",
+                "meta": "Rule: zero inferred time",
+                "body": "Duration remains at 0.0h until the handling attorney confirms whether this work is billable."
+              }
+            ],
+            "exclusion": "Prepared an internal clarification note to the handling associate before any time is logged."
+          }
+        }
       },
       "accounting": {
-        "question": "Which invoice balances need review before a reminder?",
-        "input": "Invoices, payments, credits and approved contact details.",
-        "output": "Reconciliation exceptions and a reminder draft.",
-        "review": "An accountant checks balances and disputes, then approves outreach.",
-        "toggle": "Remove payment data",
-        "held": "The balance is unconfirmed. Hold the reminder.",
-        "scope": "Financial preparation; payments, filings and professional judgments remain with authorized people.",
-        "label": "Accounting"
+        "label": "Accounting",
+        "overviewTab": "AR & bank check",
+        "channel": "Email · 8:05 AM",
+        "effort": "Illustrative manual effort: ~3.5 hrs -> 17 sec",
+        "prompt": "Cross-check our overdue invoices against today's bank feed and draft client reminders, hold anyone with an unposted wire or dispute.",
+        "reply": "Matched 6 overdue invoices against the 8:00 AM bank feed and inbox. $24,400 USD across 4 invoices is clear to remind, and $18,400 USD is safely held for an unposted wire receipt and pending credit memo.",
+        "headline": "$24.4K across 4 overdue accounts ready to remind. $18.4K safely held.",
+        "scope": "AR >15 days · Bank feed synced 8:00 AM · USD · Illustrative sample",
+        "kpis": [
+          {
+            "value": "$42,800",
+            "label": "Total >15d overdue (6 invoices)"
+          },
+          {
+            "value": "$24,400 clear",
+            "label": "4 invoices verified to remind"
+          },
+          {
+            "value": "$18,400 held",
+            "label": "Wire advice + open credit memo"
+          }
+        ],
+        "chartTitle": "Overdue balance clearance by account",
+        "chartUnit": "USD open balance",
+        "bars": {
+          "bramble": {
+            "label": "DEMO-INV-4082 · Bramble Roasters",
+            "value": "$9,600 (28d)"
+          },
+          "ridgeway": {
+            "label": "DEMO-INV-4091 · Ridgeway HVAC",
+            "value": "$8,200 (21d)"
+          },
+          "harborline": {
+            "label": "DEMO-INV-4104, 4109 · Harborline Dental",
+            "value": "$6,600 (17d)"
+          },
+          "northshore": {
+            "label": "DEMO-INV-4077 · Northshore Cabinetry (+1)",
+            "value": "$18,400 (Held)"
+          }
+        },
+        "columns": [
+          "Client & invoice",
+          "Balance",
+          "Bank & inbox check",
+          "Review status"
+        ],
+        "rows": {
+          "bramble": {
+            "name": "Bramble & Co. Roasters (DEMO-INV-4082)",
+            "metric": "$9,600 · 28d",
+            "detail": "No ACH match, zero disputes. Polite reminder + PDF attached.",
+            "note": "Draft ready"
+          },
+          "ridgeway": {
+            "name": "Ridgeway HVAC Services (DEMO-INV-4091)",
+            "metric": "$8,200 · 21d",
+            "detail": "Signed work order verified. AP reminder draft ready.",
+            "note": "Draft ready"
+          },
+          "harborline": {
+            "name": "Harborline Dental (DEMO-INV-4104, 4109)",
+            "metric": "$6,600 · 17d",
+            "detail": "Auto-pay card expired Dec 1. Card-update draft ready.",
+            "note": "Draft ready"
+          },
+          "northshore": {
+            "name": "Northshore Cabinetry (+1 held)",
+            "metric": "$18,400 · 24d",
+            "detail": "$12.9K Dec 15 wire receipt + $5.5K credit memo pending.",
+            "note": "Excluded from outreach"
+          }
+        },
+        "boundary": "Three accounts passed bank-feed and dispute checks through 8:00 AM. Northshore ($12,900 wire receipt in inbox) and one $5,500 pending credit memo are held so no client receives a false reminder.",
+        "nextAction": "3 tailored reminder emails queued for accountant sign-off.",
+        "followups": {
+          "reminders": {
+            "chip": "Preview 3 tailored reminder drafts",
+            "userMessage": "Preview the 3 client reminder drafts queued for accountant approval.",
+            "agentReply": "Three client-specific reminder drafts are ready below. Northshore Cabinetry is automatically excluded.",
+            "drawerTitle": "Prepared client reminder drafts (3 emails)",
+            "items": [
+              {
+                "title": "To: AP · Bramble & Co. Roasters · $9,600 (DEMO-INV-4082)",
+                "meta": "28 days overdue · PDF copy attached",
+                "body": "Friendly check-in on DEMO-INV-4082 ($9,600 USD). Please let us know if you need a fresh copy or remittance details."
+              },
+              {
+                "title": "To: Billing · Ridgeway HVAC Services · $8,200 (DEMO-INV-4091)",
+                "meta": "21 days overdue · Signed work order cited",
+                "body": "Following up on DEMO-INV-4091 ($8,200 USD) tied to the signed completion sheet. Confirm expected ACH date when handy."
+              },
+              {
+                "title": "To: Office Mgr · Harborline Dental · $6,600 (DEMO-INV-4104, 4109)",
+                "meta": "17 days overdue · Card expired Dec 1",
+                "body": "Your auto-pay card on file expired Dec 1. Use the secure portal link to update the card and clear both open invoices."
+              }
+            ],
+            "exclusion": "Northshore Cabinetry ($12,900 wire receipt) and $5,500 open credit memo are excluded from all reminders."
+          },
+          "heldWire": {
+            "chip": "Inspect held wire & credit memo",
+            "userMessage": "Inspect the unposted wire receipt and open credit memo holding $18,400.",
+            "agentReply": "Two inbox items blocked outreach: a Dec 15 wire confirmation for $12,900 and an unapplied $5,500 credit memo.",
+            "drawerTitle": "Held-account reconciliation ($18,400 USD)",
+            "items": [
+              {
+                "title": "DEMO-WIRE-1215 · Northshore Cabinetry · $12,900",
+                "meta": "Inbox receipt Dec 15 · Not yet posted in bank feed",
+                "body": "Remittance PDF arrived 4:18 PM yesterday. Wait for settlement match before clearing balance."
+              },
+              {
+                "title": "DEMO-CM-218 · Open Credit Memo · $5,500",
+                "meta": "Awaiting controller approval",
+                "body": "Pricing adjustment credit memo is still in draft. Do not nudge client until net balance is finalized."
+              }
+            ],
+            "exclusion": "Zero reminder drafts created for held accounts until bank settlement and credit posting complete."
+          }
+        }
+      },
+      "manufacturing": {
+        "label": "Manufacturing",
+        "overviewTab": "Floor blockers",
+        "channel": "WhatsApp · 7:20 AM",
+        "effort": "Illustrative manual effort: ~3.0 hrs -> 18 sec",
+        "prompt": "Which jobs on this week's floor schedule are at risk from late materials or outside finishing, and who needs a call before 10 AM?",
+        "reply": "Reviewed 22 active work orders, bin counts, and vendor emails. 18 orders ($164.0K USD) are on schedule, 3 need vendor action before 10 AM, and DEMO-WO-903 is held for a missing heat-treat lot cert.",
+        "headline": "18 of 22 shop orders are on schedule. 3 need vendor action today.",
+        "scope": "Weekly floor schedule · 22 active work orders · USD · Illustrative sample",
+        "kpis": [
+          {
+            "value": "18 on track",
+            "label": "$164.0K materials & slots clear"
+          },
+          {
+            "value": "3 blocked",
+            "label": "$38.5K need action before 10 AM"
+          },
+          {
+            "value": "1 held (QA)",
+            "label": "$7.1K missing heat-treat cert"
+          }
+        ],
+        "chartTitle": "At-risk and held work orders by ship value",
+        "chartUnit": "USD order value",
+        "bars": {
+          "wo884": {
+            "label": "DEMO-WO-884 · Food-Grade Hopper",
+            "value": "$16,200 (Thu)"
+          },
+          "wo891": {
+            "label": "DEMO-WO-891 · NEMA-4 Enclosure",
+            "value": "$13,400 (Fri)"
+          },
+          "wo897": {
+            "label": "DEMO-WO-897 · Conveyor Guard Set",
+            "value": "$8,900 (Fri)"
+          },
+          "wo903": {
+            "label": "DEMO-WO-903 · High-Load Bracket Kit",
+            "value": "$7,100 (Held)"
+          }
+        },
+        "columns": [
+          "Work order",
+          "Value & due",
+          "Root blocker & prepared fix",
+          "Review status"
+        ],
+        "rows": {
+          "wo884": {
+            "name": "DEMO-WO-884 · Food-Grade Hopper",
+            "metric": "$16,200 · Thu",
+            "detail": "316L laser sheet slipped 48h in vendor email. Shift brake slot + expedite draft.",
+            "note": "Expedite needed"
+          },
+          "wo891": {
+            "name": "DEMO-WO-891 · NEMA-4 Enclosure",
+            "metric": "$13,400 · Fri",
+            "detail": "Bin short 24x SS hinges. Local same-day pickup PO ($188) drafted.",
+            "note": "Pickup PO ready"
+          },
+          "wo897": {
+            "name": "DEMO-WO-897 · Conveyor Guard Set",
+            "metric": "$8,900 · Fri",
+            "detail": "Powder-coater asked RAL-7035 confirmation Tue. Spec reply draft ready.",
+            "note": "Reply ready"
+          },
+          "wo903": {
+            "name": "DEMO-WO-903 · High-Load Bracket Kit",
+            "metric": "$7,100 · Mon",
+            "detail": "Outside heat-treat lot cert PDF missing. QA release blocked.",
+            "note": "QA cert required"
+          }
+        },
+        "boundary": "Sending the RAL-7035 spec reply and approving the $188 hinge pickup protects $22,300 of Friday shipments right away. DEMO-WO-903 stays locked from shipping until the heat-treat certificate arrives.",
+        "nextAction": "Powder-coat spec reply & $188 pickup PO ready for ops approval.",
+        "followups": {
+          "vendorReply": {
+            "chip": "Preview powder-coat reply & rush PO",
+            "userMessage": "Preview the powder-coat spec reply and the $188 local hinge pickup PO.",
+            "agentReply": "Prepared the RAL-7035 confirmation for Apex Finishing and a $188 counter-pickup PO for 24 stainless hinges.",
+            "drawerTitle": "Prepared vendor reply & rush pickup PO",
+            "items": [
+              {
+                "title": "Reply: Apex Finishing · DEMO-WO-897 ($8,900)",
+                "meta": "Confirm RAL-7035 Semi-Gloss before 10:00 AM batch",
+                "body": "Approved for RAL-7035 Semi-Gloss on all 14 conveyor guard panels. Please hold the Friday morning rack slot."
+              },
+              {
+                "title": "Rush PO: DEMO-PO-4412 · Tri-City Fasteners · $188 USD",
+                "meta": "24x 304SS NEMA-4 Hinges · Same-day counter pickup",
+                "body": "Authorize $188 local pickup to unblock DEMO-WO-891 ($13,400) assembly before 1:00 PM."
+              }
+            ],
+            "exclusion": "DEMO-WO-903 ($7,100) remains held from ship-date promise until heat-treat lot cert PDF is verified."
+          },
+          "shiftPriority": {
+            "chip": "Show shop-floor shift priority",
+            "userMessage": "Show the recommended morning shop-floor shift priority.",
+            "agentReply": "Sequenced brake #2 and assembly so crews stay productive while the 316L sheet expedite is confirmed.",
+            "drawerTitle": "Morning shift priority sequence (7:30 AM to Noon)",
+            "items": [
+              {
+                "title": "08:00 AM · Release DEMO-WO-897 to powder-coat",
+                "meta": "Protects $8,900 Friday delivery",
+                "body": "Send RAL-7035 confirmation and stage guard frames on outbound dock."
+              },
+              {
+                "title": "08:30 AM · Dispatch hinge pickup for DEMO-WO-891",
+                "meta": "Protects $13,400 Friday delivery",
+                "body": "Pick up 24 hinges ($188) so Bay 3 starts enclosure assembly by 10:30 AM."
+              },
+              {
+                "title": "09:00 AM · Pull on-track DEMO-WO-886 onto Brake #2",
+                "meta": "Avoids 4-hour idle gap",
+                "body": "Run ready 14-gauge brackets while calling steel vendor on DEMO-WO-884 316L sheet ETA."
+              }
+            ],
+            "exclusion": "DEMO-WO-903 stays in QA quarantine pending vendor heat-treat lot certification."
+          }
+        }
+      },
+      "realEstate": {
+        "label": "Real Estate",
+        "overviewTab": "Escrow & listing brief",
+        "channel": "SMS / WhatsApp · 8:30 AM",
+        "effort": "Illustrative manual effort: ~2.5 hrs -> 15 sec",
+        "prompt": "Catch me up on our active listings and escrows since yesterday afternoon, what actually needs me before noon?",
+        "reply": "Sorted 142 overnight messages across group texts, lender emails, and showing notices. 3 items need broker action before noon, and 1 unverified verbal credit is held.",
+        "headline": "142 messages distilled to 3 broker actions. 1 verbal counter held.",
+        "scope": "Active listings & escrows · Since yesterday 4:00 PM · USD · Illustrative sample",
+        "kpis": [
+          {
+            "value": "138 routine",
+            "label": "Logged to property digests"
+          },
+          {
+            "value": "3 urgent actions",
+            "label": "Appraisal, cash offer & seller update"
+          },
+          {
+            "value": "1 item held",
+            "label": "Unverified verbal credit note"
+          }
+        ],
+        "chartTitle": "Overnight message triage funnel",
+        "chartUnit": "142 messages sorted",
+        "bars": {
+          "vendorNoise": {
+            "label": "Vendor & staging chatter",
+            "value": "127 msgs"
+          },
+          "coordinator": {
+            "label": "Coordinator logged updates",
+            "value": "11 msgs"
+          },
+          "brokerActions": {
+            "label": "Broker decisions before noon",
+            "value": "3 actions"
+          },
+          "verbalHeld": {
+            "label": "Unverified verbal counter",
+            "value": "1 held"
+          }
+        },
+        "columns": [
+          "Property",
+          "Deadline",
+          "Overnight signal & deliverable",
+          "Review status"
+        ],
+        "rows": {
+          "willow": {
+            "name": "DEMO · 742 Willow Creek ($1.15M)",
+            "metric": "Today 3:00 PM",
+            "detail": "Lender moved appraisal addendum up 24h. TC + buyer nudge drafted.",
+            "note": "Urgent draft"
+          },
+          "brookside": {
+            "name": "DEMO · 315 Brookside #4B",
+            "metric": "Thu 5:00 PM",
+            "detail": "New $640K cash offer PDF landed 8:14 AM. Side-by-side net sheet ready.",
+            "note": "Net sheet ready"
+          },
+          "cedar": {
+            "name": "DEMO · 1904 Cedar Heights",
+            "metric": "Today Noon",
+            "detail": "3 buyer-agent showing emails overnight. Consolidated seller digest drafted.",
+            "note": "Digest ready"
+          },
+          "pinecrest": {
+            "name": "DEMO · 88 Pinecrest Terrace",
+            "metric": "Unconfirmed",
+            "detail": "Co-agent voice note mentions $15K credit with no signed addendum.",
+            "note": "Broker call first"
+          }
+        },
+        "boundary": "138 vendor, staging, and coordinator messages were logged cleanly without interrupting your morning. The $15,000 credit mentioned in a voice note on 88 Pinecrest is held until confirmed in writing.",
+        "nextAction": "3 client & TC drafts ready for broker review.",
+        "followups": {
+          "clientDrafts": {
+            "chip": "Preview 3 client & TC drafts",
+            "userMessage": "Preview the 3 client and transaction-coordinator drafts before noon.",
+            "agentReply": "Here are the 3 outbound drafts prepared for broker sign-off. Nothing is drafted on 88 Pinecrest until the verbal credit is verified.",
+            "drawerTitle": "Prepared client & TC drafts (3 messages)",
+            "items": [
+              {
+                "title": "742 Willow Creek · TC & Buyer Signature Nudge",
+                "meta": "Deadline: Today 3:00 PM · Appraisal addendum",
+                "body": "Quick heads-up: the lender advanced the appraisal addendum deadline to 3:00 PM today. DocuSign packet is ready for signature."
+              },
+              {
+                "title": "315 Brookside #4B · $640K Cash Offer Net Sheet",
+                "meta": "Deadline: Thu 5:00 PM · 14-day close",
+                "body": "Attached is the side-by-side net comparison for the $640,000 cash offer received at 8:14 AM versus our current list terms."
+              },
+              {
+                "title": "1904 Cedar Heights · Overnight Seller Showing Digest",
+                "meta": "3 showings summarized · Ready by noon",
+                "body": "All three buyer agents praised natural light and kitchen layout. Two asked about roof age (2021) and HOA reserve balance."
+              }
+            ],
+            "exclusion": "88 Pinecrest Terrace ($15K verbal credit) is held out of client messaging until a signed addendum is received."
+          },
+          "noiseSummary": {
+            "chip": "Show filtered vendor noise summary",
+            "userMessage": "Show what was filtered out inside the 127 vendor and routine messages.",
+            "agentReply": "All 127 routine texts were grouped into 3 quiet property logs so you can scan them in 10 seconds.",
+            "drawerTitle": "Filtered routine activity (127 messages logged)",
+            "items": [
+              {
+                "title": "64 staging & cleaning group texts",
+                "meta": "Filed to listing activity logs",
+                "body": "Confirmed patio furniture pickup and touch-up paint arrival across 4 active listings."
+              },
+              {
+                "title": "38 automated showing-window confirmations",
+                "meta": "Synced to calendar digest",
+                "body": "Standard lockbox check-ins and broker tour confirmations with zero open questions."
+              },
+              {
+                "title": "25 photographer & HOA gate-code updates",
+                "meta": "No broker action needed",
+                "body": "Twilight reshoot moved to Thursday 5:30 PM and updated gate PIN stored in property notes."
+              }
+            ],
+            "exclusion": "Zero client offers, inspection deadlines, or lender changes were placed in the routine filter."
+          }
+        }
+      },
+      "software": {
+        "label": "Software",
+        "overviewTab": "v2.14 release gate",
+        "channel": "Slack · 9:10 AM",
+        "effort": "Illustrative manual effort: ~2.5 hrs -> 16 sec",
+        "prompt": "Are we safe to cut the v2.14 Friday release, or do any merged PRs carry migration lock risk or missing tests?",
+        "reply": "Audited 17 merged PRs, SQL migrations, and CI artifacts for v2.14. 14 PRs are clear, 2 need fixes or sign-off, and DEMO-PR #426 is held for a missing staging soak log.",
+        "headline": "14 of 17 PRs clear for v2.14. 1 lock migration and 1 missing soak log block cut.",
+        "scope": "Release v2.14 candidate · 17 merged PRs · USD · Illustrative sample",
+        "kpis": [
+          {
+            "value": "14 PRs clear",
+            "label": "CI green & rollback verified"
+          },
+          {
+            "value": "2 PRs flagged",
+            "label": "Index lock + EU VAT delta"
+          },
+          {
+            "value": "1 PR held",
+            "label": "Missing staging soak log"
+          }
+        ],
+        "chartTitle": "Release v2.14 readiness breakdown",
+        "chartUnit": "17 merged PRs",
+        "bars": {
+          "clearPrs": {
+            "label": "Clear to ship (incl. DEMO-PR #418)",
+            "value": "14 PRs"
+          },
+          "pr424": {
+            "label": "DEMO-PR #424 · Migration 049",
+            "value": "~45s table lock"
+          },
+          "pr421": {
+            "label": "DEMO-PR #421 · EU VAT Rounding",
+            "value": "$0.01 USD shift"
+          },
+          "pr426": {
+            "label": "DEMO-PR #426 · Batch Export Worker",
+            "value": "Held (no soak log)"
+          }
+        },
+        "columns": [
+          "Pull request",
+          "Scope",
+          "Risk check",
+          "Release gate"
+        ],
+        "rows": {
+          "pr418": {
+            "name": "DEMO-PR #418 · Webhook Retry Queue",
+            "metric": "Payments",
+            "detail": "Idempotency key + replay tests green.",
+            "note": "Ready to ship"
+          },
+          "pr424": {
+            "name": "DEMO-PR #424 · Migration 049",
+            "metric": "Postgres",
+            "detail": "Non-concurrent index locks invoices ~45s.",
+            "note": "CONCURRENTLY patch ready"
+          },
+          "pr421": {
+            "name": "DEMO-PR #421 · EU VAT Rounding",
+            "metric": "Checkout",
+            "detail": "Shifts multi-line VAT by $0.01 USD.",
+            "note": "Needs Finance sign-off"
+          },
+          "pr426": {
+            "name": "DEMO-PR #426 · Batch Export Worker",
+            "metric": "Workers",
+            "detail": "Staging 24h memory-soak log missing.",
+            "note": "Release tag blocked"
+          }
+        },
+        "boundary": "Fourteen PRs passed CI and rollback checks. Cutting v2.14 right now would lock the live invoices table for roughly 45 seconds under Migration 049 and ship an unverified memory profile on DEMO-PR #426.",
+        "nextAction": "CONCURRENTLY patch & #release-v214 checklist prepared.",
+        "followups": {
+          "migrationPatch": {
+            "chip": "Preview CONCURRENTLY migration patch",
+            "userMessage": "Preview the non-blocking CONCURRENTLY rewrite for Migration 049.",
+            "agentReply": "Prepared the non-blocking index build rewrite and transaction-disable header for Staff Engineer approval.",
+            "drawerTitle": "Prepared SQL patch: Migration 049 (DEMO-PR #424)",
+            "items": [
+              {
+                "title": "migrations/049_invoices_org_due_idx.sql",
+                "meta": "Eliminates ~45s write lock on invoices table",
+                "body": "-- migrate:no-transaction\nCREATE INDEX CONCURRENTLY IF NOT EXISTS idx_invoices_org_due ON invoices (org_id, due_date)"
+              },
+              {
+                "title": "Rollback & verification command",
+                "meta": "Safe zero-downtime drop path",
+                "body": "DROP INDEX CONCURRENTLY IF EXISTS idx_invoices_org_due"
+              }
+            ],
+            "exclusion": "Patch is prepared as a draft diff only. Release tag remains blocked until Staff Engineer merges and CI passes."
+          },
+          "releaseChecklist": {
+            "chip": "Draft #release-v214 team checklist",
+            "userMessage": "Draft the #release-v214 team checklist naming the required sign-offs.",
+            "agentReply": "Drafted the #release-v214 checklist naming the 3 blockers and owners required before tagging.",
+            "drawerTitle": "Prepared Slack message: #release-v214 checklist",
+            "items": [
+              {
+                "title": "1. Staff Eng · Approve Migration 049 rewrite (DEMO-PR #424)",
+                "meta": "Status: Draft diff ready",
+                "body": "Swap standard CREATE INDEX for CONCURRENTLY so checkout writes stay live during deploy."
+              },
+              {
+                "title": "2. Finance · Confirm $0.01 EU VAT rounding change (DEMO-PR #421)",
+                "meta": "Status: Awaiting sign-off",
+                "body": "Confirm per-line vs invoice-total rounding rule matches Q4 EU accounting expectations."
+              },
+              {
+                "title": "3. Platform · Upload 24h staging soak log (DEMO-PR #426)",
+                "meta": "Status: Held",
+                "body": "Attach staging worker RSS memory chart before lifting the release-tag hold."
+              }
+            ],
+            "exclusion": "Nothing is posted to Slack or merged automatically. Engineering lead approves release cut."
+          }
+        }
+      },
+      "content": {
+        "label": "Content",
+        "overviewTab": "Publish readiness",
+        "channel": "Slack · 9:40 AM",
+        "effort": "Illustrative manual effort: ~2.5 hrs -> 15 sec",
+        "prompt": "Compare last month's video and article releases against retention and sponsor deliverables, what's slipping before Friday's publish window?",
+        "reply": "Checked 8 scheduled drops, retention logs, and sponsor briefs. 6 drops are cleared for Friday, 1 needs caption QC, and 1 sponsor read ($3,200 USD) is held for unsigned talking points.",
+        "headline": "6 of 8 scheduled drops are cleared. 1 sponsor read and 1 caption QC hold Friday.",
+        "scope": "Monthly release audit · 8 scheduled drops · USD · Illustrative sample",
+        "kpis": [
+          {
+            "value": "6 drops clear",
+            "label": "Audio, captions & links verified"
+          },
+          {
+            "value": "1 caption QC",
+            "label": "6 timestamp sync gaps found"
+          },
+          {
+            "value": "1 drop held",
+            "label": "$3,200 sponsor script unsigned"
+          }
+        ],
+        "chartTitle": "Deliverable retention & Friday readiness",
+        "chartUnit": "Retention % & publish gate",
+        "bars": {
+          "vid19": {
+            "label": "DEMO-VID-19 · Field Teardown Video",
+            "value": "64% hold"
+          },
+          "art42": {
+            "label": "DEMO-ART-42 · Q4 Buyer Guide",
+            "value": "58% read"
+          },
+          "vid22": {
+            "label": "DEMO-VID-22 · Setup Walkthrough",
+            "value": "6 QC fixes"
+          },
+          "spn08": {
+            "label": "DEMO-SPN-08 · Mid-Roll Sponsor Read",
+            "value": "$3,200 (Held)"
+          }
+        },
+        "columns": [
+          "Deliverable",
+          "Format & metric",
+          "Contract & QC check",
+          "Publish gate"
+        ],
+        "rows": {
+          "vid19": {
+            "name": "DEMO-VID-19 · Field Teardown",
+            "metric": "Video · 64% hold",
+            "detail": "Sponsor link, chapters, and captions verified.",
+            "note": "Ready (Fri 9 AM)"
+          },
+          "art42": {
+            "name": "DEMO-ART-42 · Q4 Buyer Guide",
+            "metric": "Article · 58% read",
+            "detail": "All 9 product specs and citations verified.",
+            "note": "Ready (Fri 10 AM)"
+          },
+          "vid22": {
+            "name": "DEMO-VID-22 · Setup Walkthrough",
+            "metric": "Video · 18m",
+            "detail": "6 timestamp caption sync errors detected.",
+            "note": "15m QC pass ready"
+          },
+          "spn08": {
+            "name": "DEMO-SPN-08 · Mid-Roll Read",
+            "metric": "Sponsor · $3,200",
+            "detail": "Revised brand talking points unsigned.",
+            "note": "Publish paused"
+          }
+        },
+        "boundary": "Six of eight scheduled drops passed editorial and link checks. The $3,200 mid-roll read stays paused until the sponsor approves the revised script in writing, and DEMO-VID-22 needs a 15-minute caption sync pass.",
+        "nextAction": "Sponsor approval nudge & caption timestamp list prepared.",
+        "followups": {
+          "sponsorNudge": {
+            "chip": "Preview sponsor approval nudge",
+            "userMessage": "Preview the sponsor approval nudge and the caption timestamp fix list.",
+            "agentReply": "Drafted a concise sign-off email to the sponsor contact with a Thursday 4:00 PM lock deadline plus the 6 caption timestamps.",
+            "drawerTitle": "Prepared sponsor nudge & caption QC sheet",
+            "items": [
+              {
+                "title": "Email draft: Sponsor Contact · DEMO-SPN-08 ($3,200)",
+                "meta": "Lock deadline: Thu 4:00 PM",
+                "body": "Sharing the updated 45-second mid-roll script with the revised product spec. Please reply Approved by Thursday 4:00 PM to keep Friday morning publish."
+              },
+              {
+                "title": "QC Timestamp List · DEMO-VID-22 (6 sync offsets)",
+                "meta": "Estimated fix: 15 min in caption editor",
+                "body": "Drift of +1.4s starts at 04:12, 07:48, 10:05, 12:30, 14:55, and 16:40 after B-roll trim."
+              }
+            ],
+            "exclusion": "DEMO-SPN-08 stays paused from upload queue until written sponsor sign-off is logged."
+          },
+          "retentionBreakdown": {
+            "chip": "Show retention breakdown by format",
+            "userMessage": "Show last month retention breakdown by content format.",
+            "agentReply": "Field teardown videos led at 64% average retention, outperforming short clip recaps (41%) and driving 72% of newsletter sign-ups.",
+            "drawerTitle": "Monthly retention breakdown by format",
+            "items": [
+              {
+                "title": "Field Teardown Videos · 64% avg retention",
+                "meta": "Top driver · 72% of new newsletter sign-ups",
+                "body": "Viewers stay through the hands-on benchmark chapter. Recommend keeping 2 teardowns per month."
+              },
+              {
+                "title": "Long-Form Buyer Guides · 58% scroll completion",
+                "meta": "Strong search referral · 4.8m avg read",
+                "body": "Comparison tables earn the highest click-through to partner links."
+              },
+              {
+                "title": "Short Clip Recaps · 41% avg retention",
+                "meta": "Drop-off after 90 seconds",
+                "body": "Trim intro recap by 25 seconds and lead directly with the test result."
+              }
+            ],
+            "exclusion": "Editorial schedule adjustments require Managing Editor review before changing next month commitments."
+          }
+        }
       }
     }
   }

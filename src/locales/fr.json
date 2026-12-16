@@ -1704,16 +1704,28 @@
     "note": "Le but n’est pas d’enlever les personnes du travail. C’est de leur rendre du temps pour la perspective et le talent qu’elles seules apportent."
   },
   "capabilityExplorer": {
-    "kicker": "Que pourriez-vous demander ?",
-    "title": "D’une bonne question à un travail à relire.",
-    "sub": "Explorez les informations nécessaires, le travail que l’agent peut préparer et la décision qui vous revient.",
-    "select": "Choisir un secteur",
-    "illustration": "Exemple illustratif, aucune connexion active",
-    "input": "Vous fournissez",
-    "output": "L’agent prépare",
-    "review": "Vous décidez",
-    "incomplete": "Revue incomplète",
-    "draft": "Brouillon à relire",
+    "kicker": "Du message au rapport prêt à valider",
+    "title": "Posez la question simplement. Obtenez toute la vue.",
+    "sub": "Essayez une question. Explorez le rapport. Demandez la suite.",
+    "disclosure": "Exemple illustratif · Toutes les entreprises, chiffres et constats sont fictifs.",
+    "industryTabsLabel": "Choisir un exemple par secteur",
+    "promptTabsLabel": "Choisir une question pour ce secteur",
+    "chatHeading": "Conversation",
+    "ownerLabel": "Vous",
+    "agentLabel": "PeopleFree AI",
+    "followupsHeading": "Poser une question de suivi",
+    "jumpToReport": "Aller au rapport mis à jour",
+    "boundaryHeading": "Constat et limite des données",
+    "previewDrafts": "Voir les brouillons préparés",
+    "hideDrafts": "Masquer la vue préparée",
+    "demoGate": "Démo uniquement. Rien n’est envoyé. · Validation humaine requise",
+    "excludedLabel": "Écarté",
+    "status": {
+      "ready": "Prêt",
+      "flagged": "À vérifier",
+      "held": "Retenu",
+      "neutral": "Filtré"
+    },
     "explore": "Explorer ce secteur",
     "connection": "Commencez avec des fichiers autorisés. Les connexions aux messageries et logiciels exigent une configuration, une permission et des tests distincts. Les capacités varient selon le déploiement.",
     "language": "Choisir la langue",
@@ -1722,64 +1734,747 @@
     "profileReview": "Périmètre et validation définis au démarrage",
     "tasks": {
       "legal": {
-        "question": "Quelles mises à jour de dossier faut-il relire avant facturation ?",
-        "input": "Notes et échanges approuvés, associés au bon dossier.",
-        "output": "Écritures proposées avec sources et incertitudes visibles.",
-        "review": "Un avocat vérifie faits, temps et frais. Aucune durée n’est déduite.",
-        "toggle": "Retirer l’association au dossier",
-        "held": "Le dossier reste non confirmé. L’écriture attend une revue.",
-        "scope": "Préparation documentaire et de facturation ; le jugement juridique revient à l’avocat.",
-        "label": "Juridique"
-      },
-      "manufacturing": {
-        "question": "Quelles commandes ouvertes nécessitent une revue de disponibilité ?",
-        "input": "Exports datés des commandes, stocks et approvisionnements, avec définitions convenues.",
-        "output": "Liste d’exceptions distinguant stock, engagements et arrivages inconnus.",
-        "review": "L’équipe confirme disponibilité et promesses au client.",
-        "toggle": "Retirer les dates d’approvisionnement",
-        "held": "Les dates d’arrivée sont inconnues. Aucun engagement de livraison ne peut être conclu.",
-        "scope": "Les exports permettent déjà des rapports utiles. L’accès ERP exige une connexion délimitée.",
-        "label": "Industrie manufacturière"
-      },
-      "realEstate": {
-        "question": "Quels messages clients faut-il suivre aujourd’hui ?",
-        "input": "Messages et mises à jour autorisés, priorités convenues.",
-        "output": "Liste privée de suivis avec sources et réponses proposées.",
-        "review": "Le courtier confirme délais, destinataires et envois.",
-        "toggle": "Retirer un canal source",
-        "held": "Ce canal est hors couverture. Ses messages ne peuvent pas être déclarés traités.",
-        "scope": "L’accès aux groupes SMS/MMS/RCS exige un pilote avec consentement et tests opérateur. Aucune surveillance active n’est démontrée ici.",
-        "label": "Immobilier"
-      },
-      "content": {
-        "question": "Comment transformer un brief approuvé en brouillon à relire ?",
-        "input": "Brief, guide de marque et références autorisées.",
-        "output": "Brouillon avec liste des sources et affirmations non résolues.",
-        "review": "L’éditeur vérifie faits, droits et ton avant publication.",
-        "toggle": "Retirer les sources",
-        "held": "Les affirmations restent non résolues. Ajoutez les sources avant validation.",
-        "scope": "Préparation de brouillons ; les outils de publication exigent accès et approbation distincts.",
-        "label": "Création de contenu"
-      },
-      "software": {
-        "question": "Que doit vérifier un ingénieur avant une livraison ?",
-        "input": "Diff approuvé, exigences et résultats des tests.",
-        "output": "Résumé du changement, risques et questions de livraison ouvertes.",
-        "review": "Un ingénieur valide code, livraison et résultat en production.",
-        "toggle": "Retirer les résultats des tests",
-        "held": "L’état des tests est inconnu. La préparation à la livraison reste non vérifiée.",
-        "scope": "La préparation technique interne est démontrée. L’accès client au dépôt et à la CI se configure séparément ; un test vert ne prouve pas la production.",
-        "label": "Ingénierie logicielle"
+        "label": "Juridique",
+        "overviewTab": "Capture pré-facture",
+        "channel": "WhatsApp · 8 h 15",
+        "effort": "Effort manuel illustratif : ~4,0 h -> 21 s",
+        "prompt": "Rassemble tout ce que notre équipe a traité cette semaine dans les e-mails approuvés et notes d’appels non encore facturés, et signale tout élément non vérifié.",
+        "reply": "Rapproché 38 fils d’e-mails approuvés et 6 notes d’appels. 14,2 heures facturables vérifiées (6 390 $ USD) sont prêtes à valider et 2 éléments non vérifiés sont retenus sans temps estimé.",
+        "headline": "14,2 heures facturables sourcées (6 390 $) capturées. 2 éléments retenus sans temps deviné.",
+        "scope": "Lun à ven · E-mails et appels approuvés · USD · Exemple illustratif",
+        "kpis": [
+          {
+            "value": "14,2 h (6 390 $)",
+            "label": "Vérifiées sur 3 dossiers"
+          },
+          {
+            "value": "11 brouillons",
+            "label": "Liés aux horodatages et pièces"
+          },
+          {
+            "value": "2 retenus",
+            "label": "Fil non mappé, 0,0 h estimée"
+          }
+        ],
+        "chartTitle": "Heures facturables capturées par dossier",
+        "chartUnit": "Heures et honoraires USD",
+        "bars": {
+          "oakwood": {
+            "label": "DEMO-24-108 · Bail Oakwood",
+            "value": "6,4 h (2 880 $)"
+          },
+          "halcyon": {
+            "label": "DEMO-24-142 · Licence Halcyon IP",
+            "value": "4,8 h (2 160 $)"
+          },
+          "apex": {
+            "label": "DEMO-24-119 · Apex Logistics",
+            "value": "3,0 h (1 350 $)"
+          },
+          "unmapped": {
+            "label": "Non mappé · Plafond garantie",
+            "value": "Retenu (0,0 h)"
+          }
+        },
+        "columns": [
+          "Dossier et client",
+          "Capturé",
+          "Preuve source",
+          "Statut"
+        ],
+        "rows": {
+          "oakwood": {
+            "name": "DEMO-24-108 · Bail commercial Oakwood",
+            "metric": "6,4 h (2 880 $)",
+            "detail": "4 fils de révision + appel bailleur de 48 min",
+            "note": "4 entrées LEDES"
+          },
+          "halcyon": {
+            "name": "DEMO-24-142 · Licence Halcyon IP",
+            "metric": "4,8 h (2 160 $)",
+            "detail": "Récépissé USPTO + 3 versions de mémo",
+            "note": "4 entrées prêtes"
+          },
+          "apex": {
+            "name": "DEMO-24-119 · Apex Logistics",
+            "metric": "3,0 h (1 350 $)",
+            "detail": "Dépôt stipulation + 2 e-mails confrère",
+            "note": "3 entrées prêtes"
+          },
+          "unmapped": {
+            "name": "Non mappé · « Re: Indemnity cap »",
+            "metric": "0,0 h",
+            "detail": "Nouvel expéditeur externe + appel non journalisé",
+            "note": "Affecter un dossier"
+          }
+        },
+        "boundary": "Les 11 entrées prêtes citent les horodatages exacts et versions de documents. Deux éléments non vérifiés du fil « Indemnity cap » restent à 0,0 h tant qu’un avocat ne confirme pas le dossier et la durée.",
+        "nextAction": "11 entrées LEDES sourcées prêtes pour revue associé.",
+        "followups": {
+          "entries": {
+            "chip": "Voir les 11 entrées facturables citées",
+            "userMessage": "Affiche un aperçu des 11 entrées facturables prêtes pour validation.",
+            "agentReply": "Voici les principales entrées LEDES préparées pour revue. Le fil non mappé est exclu.",
+            "drawerTitle": "Aperçu des entrées LEDES préparées (11 entrées)",
+            "items": [
+              {
+                "title": "DEMO-24-108 · Bail Oakwood · 2,4 h (1 080 $)",
+                "meta": "Source : 4 fils de révision + appel 48 min",
+                "body": "Négocier le plafond d’indemnisation et mettre à jour la clause 9.2 pour revue."
+              },
+              {
+                "title": "DEMO-24-142 · Licence Halcyon IP · 1,8 h (810 $)",
+                "meta": "Source : Récépissé USPTO + mémo v3",
+                "body": "Examiner la notification USPTO et consolider les commentaires sur la portée."
+              },
+              {
+                "title": "DEMO-24-119 · Apex Logistics · 1,5 h (675 $)",
+                "meta": "Source : PDF stipulation + 2 réponses",
+                "body": "Finaliser la stipulation de calendrier et confirmer la date de dépôt."
+              }
+            ],
+            "exclusion": "Le fil non mappé « Re: Indemnity cap » reste exclu de l’export avec 0,0 h estimée."
+          },
+          "heldReason": {
+            "chip": "Voir pourquoi le 4e fil est retenu",
+            "userMessage": "Explique pourquoi le 4e fil a été retenu hors facturation.",
+            "agentReply": "Deux contrôles l’ont bloqué : un domaine externe inconnu et un appel mobile de 14 minutes sans code dossier.",
+            "drawerTitle": "Audit de retenue : fil non mappé « Indemnity cap »",
+            "items": [
+              {
+                "title": "Contrôle 1 · Expéditeur externe inconnu",
+                "meta": "Aucune correspondance dans le répertoire dossiers",
+                "body": "Le fil évoque un plafond de garantie mais ne correspond à aucun dossier actif."
+              },
+              {
+                "title": "Contrôle 2 · Appel de 14 min non journalisé",
+                "meta": "Règle : aucun temps déduit",
+                "body": "La durée reste à 0,0 h jusqu’à confirmation par l’avocat responsable."
+              }
+            ],
+            "exclusion": "Une note interne de clarification est préparée pour l’avocat avant toute saisie."
+          }
+        }
       },
       "accounting": {
-        "question": "Quels soldes de factures faut-il vérifier avant une relance ?",
-        "input": "Factures, paiements, avoirs et contacts autorisés.",
-        "output": "Écarts de rapprochement et brouillon de relance.",
-        "review": "Un comptable vérifie soldes et litiges puis autorise l’envoi.",
-        "toggle": "Retirer les paiements",
-        "held": "Le solde n’est pas confirmé. La relance reste en attente.",
-        "scope": "Préparation financière ; paiements, déclarations et jugements professionnels restent humains.",
-        "label": "Comptabilité"
+        "label": "Comptabilité",
+        "overviewTab": "Relances et banque",
+        "channel": "E-mail · 8 h 05",
+        "effort": "Effort manuel illustratif : ~3,5 h -> 17 s",
+        "prompt": "Croise nos factures échues avec le flux bancaire du jour et prépare les relances clients, en retenant tout compte avec virement en attente ou litige.",
+        "reply": "Croisé 6 factures échues avec le flux bancaire de 8 h 00 et la boîte mail. 24 400 $ USD sur 4 factures sont prêts à relancer et 18 400 $ USD sont retenus pour un avis de virement et un avoir.",
+        "headline": "24,4 k$ sur 4 factures échues prêts à relancer. 18,4 k$ retenus en sécurité.",
+        "scope": "Créances >15 j · Flux bancaire 8 h 00 · USD · Exemple illustratif",
+        "kpis": [
+          {
+            "value": "42 800 $",
+            "label": "Total >15 j échu (6 factures)"
+          },
+          {
+            "value": "24 400 $ prêts",
+            "label": "4 factures vérifiées à relancer"
+          },
+          {
+            "value": "18 400 $ retenus",
+            "label": "Avis de virement + avoir ouvert"
+          }
+        ],
+        "chartTitle": "Contrôle des impayés par compte",
+        "chartUnit": "Solde ouvert USD",
+        "bars": {
+          "bramble": {
+            "label": "DEMO-INV-4082 · Bramble Roasters",
+            "value": "9 600 $ (28 j)"
+          },
+          "ridgeway": {
+            "label": "DEMO-INV-4091 · Ridgeway HVAC",
+            "value": "8 200 $ (21 j)"
+          },
+          "harborline": {
+            "label": "DEMO-INV-4104, 4109 · Harborline Dental",
+            "value": "6 600 $ (17 j)"
+          },
+          "northshore": {
+            "label": "DEMO-INV-4077 · Northshore Cabinetry (+1)",
+            "value": "18 400 $ (Retenu)"
+          }
+        },
+        "columns": [
+          "Client et facture",
+          "Solde",
+          "Contrôle banque et messagerie",
+          "Statut"
+        ],
+        "rows": {
+          "bramble": {
+            "name": "Bramble & Co. Roasters (DEMO-INV-4082)",
+            "metric": "9 600 $ · 28 j",
+            "detail": "Aucun virement ni litige. Relance courtoise + PDF joint.",
+            "note": "Brouillon prêt"
+          },
+          "ridgeway": {
+            "name": "Ridgeway HVAC Services (DEMO-INV-4091)",
+            "metric": "8 200 $ · 21 j",
+            "detail": "Bon de travail signé vérifié. Relance prête.",
+            "note": "Brouillon prêt"
+          },
+          "harborline": {
+            "name": "Harborline Dental (DEMO-INV-4104, 4109)",
+            "metric": "6 600 $ · 17 j",
+            "detail": "Carte expirée le 1er déc. Lien de mise à jour prêt.",
+            "note": "Brouillon prêt"
+          },
+          "northshore": {
+            "name": "Northshore Cabinetry (+1 retenu)",
+            "metric": "18 400 $ · 24 j",
+            "detail": "Avis de virement 12,9 k$ du 15 déc + avoir 5,5 k$ en cours.",
+            "note": "Exclu des relances"
+          }
+        },
+        "boundary": "Trois comptes ont passé le contrôle bancaire et litiges à 8 h 00. Northshore (virement de 12 900 $ reçu en boîte mail) et un avoir de 5 500 $ sont retenus pour éviter toute relance abusive.",
+        "nextAction": "3 e-mails de relance personnalisés prêts pour validation.",
+        "followups": {
+          "reminders": {
+            "chip": "Voir les 3 brouillons de relance",
+            "userMessage": "Affiche les 3 brouillons de relance clients préparés pour validation.",
+            "agentReply": "Voici les 3 brouillons adaptés par client. Northshore Cabinetry est automatiquement exclu.",
+            "drawerTitle": "Brouillons de relance préparés (3 e-mails)",
+            "items": [
+              {
+                "title": "À : Comptabilité · Bramble Roasters · 9 600 $ (DEMO-INV-4082)",
+                "meta": "28 jours de retard · PDF joint",
+                "body": "Rappel courtois concernant DEMO-INV-4082 (9 600 $ USD). Dites-nous si vous avez besoin d’un duplicata."
+              },
+              {
+                "title": "À : Facturation · Ridgeway HVAC · 8 200 $ (DEMO-INV-4091)",
+                "meta": "21 jours de retard · Bon signé cité",
+                "body": "Suivi de DEMO-INV-4091 (8 200 $ USD) liée au bon d’intervention signé. Merci de confirmer la date de règlement."
+              },
+              {
+                "title": "À : Gestion · Harborline Dental · 6 600 $ (DEMO-INV-4104, 4109)",
+                "meta": "17 jours de retard · Carte expirée",
+                "body": "Votre carte enregistrée a expiré le 1er déc. Mettez-la à jour via le portail sécurisé pour solder les 2 factures."
+              }
+            ],
+            "exclusion": "Northshore Cabinetry (virement 12 900 $) et l’avoir ouvert de 5 500 $ sont exclus de toute relance."
+          },
+          "heldWire": {
+            "chip": "Inspecter le virement et l’avoir retenus",
+            "userMessage": "Montre l’avis de virement et l’avoir qui bloquent 18 400 $.",
+            "agentReply": "Deux pièces en boîte mail ont stoppé l’envoi : un avis de virement de 12 900 $ et un avoir non imputé de 5 500 $.",
+            "drawerTitle": "Rapprochement des comptes retenus (18 400 $ USD)",
+            "items": [
+              {
+                "title": "DEMO-WIRE-1215 · Northshore Cabinetry · 12 900 $",
+                "meta": "Reçu le 15 déc · Non encore comptabilisé en banque",
+                "body": "Avis PDF reçu hier à 16 h 18. Attendre l’encaissement bancaire avant lettrage."
+              },
+              {
+                "title": "DEMO-CM-218 · Avoir ouvert · 5 500 $",
+                "meta": "En attente de signature contrôleur",
+                "body": "Avoir d’ajustement tarifaire encore en brouillon. Ne pas relancer avant solde net."
+              }
+            ],
+            "exclusion": "Aucune relance générée tant que le virement et l’avoir ne sont pas comptabilisés."
+          }
+        }
+      },
+      "manufacturing": {
+        "label": "Industrie",
+        "overviewTab": "Blocages atelier",
+        "channel": "WhatsApp · 7 h 20",
+        "effort": "Effort manuel illustratif : ~3,0 h -> 18 s",
+        "prompt": "Quels ordres du planning atelier cette semaine risquent un retard matière ou sous-traitance, et qui faut-il appeler avant 10 h ?",
+        "reply": "Analysé 22 ordres actifs, stocks bacs et e-mails fournisseurs. 18 ordres (164,0 k$ USD) sont dans les temps, 3 demandent une action avant 10 h et DEMO-WO-903 est retenu sans certificat thermique.",
+        "headline": "18 ordres sur 22 sont dans les temps. 3 demandent une action fournisseur aujourd’hui.",
+        "scope": "Planning semaine · 22 ordres actifs · USD · Exemple illustratif",
+        "kpis": [
+          {
+            "value": "18 à l’heure",
+            "label": "164,0 k$ matière et machines prêtes"
+          },
+          {
+            "value": "3 bloqués",
+            "label": "38,5 k$ à traiter avant 10 h"
+          },
+          {
+            "value": "1 retenu (QA)",
+            "label": "7,1 k$ sans certificat lot"
+          }
+        ],
+        "chartTitle": "Ordres à risque et retenus par valeur",
+        "chartUnit": "Valeur d’expédition USD",
+        "bars": {
+          "wo884": {
+            "label": "DEMO-WO-884 · Trémie alimentaire",
+            "value": "16 200 $ (Jeu)"
+          },
+          "wo891": {
+            "label": "DEMO-WO-891 · Coffret NEMA-4",
+            "value": "13 400 $ (Ven)"
+          },
+          "wo897": {
+            "label": "DEMO-WO-897 · Carter convoyeur",
+            "value": "8 900 $ (Ven)"
+          },
+          "wo903": {
+            "label": "DEMO-WO-903 · Kit supports haute charge",
+            "value": "7 100 $ (Retenu)"
+          }
+        },
+        "columns": [
+          "Ordre de fabrication",
+          "Valeur et échéance",
+          "Blocage et action préparée",
+          "Statut"
+        ],
+        "rows": {
+          "wo884": {
+            "name": "DEMO-WO-884 · Trémie alimentaire",
+            "metric": "16 200 $ · Jeu",
+            "detail": "Tôle 316L décalée de 48 h. Décaler plieuse + relance prête.",
+            "note": "Relance urgente"
+          },
+          "wo891": {
+            "name": "DEMO-WO-891 · Coffret NEMA-4",
+            "metric": "13 400 $ · Ven",
+            "detail": "Manque 24 charnières inox. Bon retrait local (188 $) prêt.",
+            "note": "Bon local prêt"
+          },
+          "wo897": {
+            "name": "DEMO-WO-897 · Carter convoyeur",
+            "metric": "8 900 $ · Ven",
+            "detail": "Thermolaqueur attend accord RAL-7035. Réponse prête.",
+            "note": "Réponse prête"
+          },
+          "wo903": {
+            "name": "DEMO-WO-903 · Kit supports haute charge",
+            "metric": "7 100 $ · Lun",
+            "detail": "Certificat PDF traitement thermique absent. QA bloqué.",
+            "note": "Certificat requis"
+          }
+        },
+        "boundary": "Envoyer l’accord RAL-7035 et valider le retrait local de 188 $ sécurise aussitôt 22 300 $ d’expéditions vendredi. DEMO-WO-903 reste bloqué tant que le certificat thermique manque.",
+        "nextAction": "Réponse thermolaquage et bon local 188 $ prêts à valider.",
+        "followups": {
+          "vendorReply": {
+            "chip": "Voir la réponse peinture et le bon urgent",
+            "userMessage": "Affiche la réponse RAL-7035 et le bon de retrait local de 188 $.",
+            "agentReply": "Préparé la confirmation RAL-7035 pour Apex Finishing et un bon comptoir de 188 $ pour 24 charnières.",
+            "drawerTitle": "Réponse fournisseur et bon urgent préparés",
+            "items": [
+              {
+                "title": "Réponse : Apex Finishing · DEMO-WO-897 (8 900 $)",
+                "meta": "Valider RAL-7035 avant le lot de 10 h 00",
+                "body": "Accord confirmé pour RAL-7035 satiné sur les 14 panneaux. Merci de maintenir le créneau vendredi matin."
+              },
+              {
+                "title": "Bon urgent : DEMO-PO-4412 · Tri-City Fasteners · 188 $ USD",
+                "meta": "24 charnières 304SS · Retrait jour même",
+                "body": "Autoriser le retrait local de 188 $ pour débloquer l’assemblage DEMO-WO-891 (13 400 $) avant 13 h."
+              }
+            ],
+            "exclusion": "DEMO-WO-903 (7 100 $) reste sans promesse client tant que le certificat de lot manque."
+          },
+          "shiftPriority": {
+            "chip": "Voir l’ordre de priorité en atelier",
+            "userMessage": "Affiche l’ordre recommandé pour l’équipe du matin.",
+            "agentReply": "Réordonné la plieuse #2 et l’assemblage pour éviter tout arrêt en attendant la tôle 316L.",
+            "drawerTitle": "Priorité d’équipe du matin (7 h 30 à 12 h 00)",
+            "items": [
+              {
+                "title": "08 h 00 · Libérer DEMO-WO-897 vers peinture",
+                "meta": "Protège 8 900 $ livrés vendredi",
+                "body": "Envoyer l’accord RAL-7035 et préparer les châssis au quai."
+              },
+              {
+                "title": "08 h 30 · Lancer le retrait charnières DEMO-WO-891",
+                "meta": "Protège 13 400 $ livrés vendredi",
+                "body": "Récupérer les 24 charnières (188 $) pour démarrer l’assemblage à 10 h 30."
+              },
+              {
+                "title": "09 h 00 · Passer DEMO-WO-886 sur Plieuse #2",
+                "meta": "Évite 4 h d’attente machine",
+                "body": "Produire les supports disponibles pendant la confirmation de délai 316L."
+              }
+            ],
+            "exclusion": "DEMO-WO-903 reste en quarantaine qualité jusqu’à réception du certificat."
+          }
+        }
+      },
+      "realEstate": {
+        "label": "Immobilier",
+        "overviewTab": "Point mandats & ventes",
+        "channel": "SMS / WhatsApp · 8 h 30",
+        "effort": "Effort manuel illustratif : ~2,5 h -> 15 s",
+        "prompt": "Résume nos mandats et dossiers sous compromis depuis hier après-midi : qu’est-ce qui demande vraiment mon action avant midi ?",
+        "reply": "Trié 142 messages entre groupes SMS, banques et visites. 3 actions courtier sont requises avant midi et 1 crédit verbal non signé est retenu.",
+        "headline": "142 messages ramenés à 3 actions courtier. 1 crédit verbal retenu.",
+        "scope": "Mandats et ventes en cours · Depuis hier 16 h · USD · Exemple illustratif",
+        "kpis": [
+          {
+            "value": "138 courants",
+            "label": "Classés par propriété"
+          },
+          {
+            "value": "3 actions clés",
+            "label": "Évaluation, offre cash et bilan"
+          },
+          {
+            "value": "1 retenu",
+            "label": "Crédit verbal sans avenant"
+          }
+        ],
+        "chartTitle": "Filtrage signal et bruit depuis hier soir",
+        "chartUnit": "142 messages triés",
+        "bars": {
+          "vendorNoise": {
+            "label": "Échanges prestataires et staging",
+            "value": "127 msg"
+          },
+          "coordinator": {
+            "label": "Suivis coordination classés",
+            "value": "11 msg"
+          },
+          "brokerActions": {
+            "label": "Décisions courtier avant midi",
+            "value": "3 actions"
+          },
+          "verbalHeld": {
+            "label": "Crédit verbal non signé",
+            "value": "1 retenu"
+          }
+        },
+        "columns": [
+          "Bien",
+          "Échéance",
+          "Signal et livrable préparé",
+          "Statut"
+        ],
+        "rows": {
+          "willow": {
+            "name": "DEMO · 742 Willow Creek (1,15 M$)",
+            "metric": "Aujourd’hui 15 h",
+            "detail": "Banque avance l’avenant d’évaluation de 24 h. Relance prête.",
+            "note": "Brouillon urgent"
+          },
+          "brookside": {
+            "name": "DEMO · 315 Brookside #4B",
+            "metric": "Jeu 17 h",
+            "detail": "Nouvelle offre cash 640 k$ reçue à 8 h 14. Tableau net prêt.",
+            "note": "Tableau prêt"
+          },
+          "cedar": {
+            "name": "DEMO · 1904 Cedar Heights",
+            "metric": "Midi",
+            "detail": "3 retours de visites nocturnes. Synthèse vendeur prête.",
+            "note": "Synthèse prête"
+          },
+          "pinecrest": {
+            "name": "DEMO · 88 Pinecrest Terrace",
+            "metric": "Non confirmé",
+            "detail": "Message vocal évoque un crédit de 15 k$ sans avenant signé.",
+            "note": "Appel requis"
+          }
+        },
+        "boundary": "138 échanges courants ont été classés sans interrompre votre matinée. Le crédit de 15 000 $ mentionné par vocal sur 88 Pinecrest reste retenu sans écrit signé.",
+        "nextAction": "3 brouillons clients et coordination prêts à relire.",
+        "followups": {
+          "clientDrafts": {
+            "chip": "Voir les 3 brouillons clients et TC",
+            "userMessage": "Affiche les 3 brouillons préparés pour clients et coordination.",
+            "agentReply": "Voici les 3 messages prêts pour votre validation. Aucun envoi n’est préparé pour 88 Pinecrest sans écrit.",
+            "drawerTitle": "Brouillons clients et coordination préparés (3 messages)",
+            "items": [
+              {
+                "title": "742 Willow Creek · Relance signature TC et acheteur",
+                "meta": "Échéance : Aujourd’hui 15 h · Avenant évaluation",
+                "body": "La banque a avancé la signature de l’avenant à 15 h aujourd’hui. Le dossier DocuSign est prêt."
+              },
+              {
+                "title": "315 Brookside #4B · Tableau net offre cash 640 k$",
+                "meta": "Échéance : Jeu 17 h · Clôture 14 j",
+                "body": "Ci-joint la comparaison nette de l’offre comptant de 640 000 $ USD reçue à 8 h 14 face au prix affiché."
+              },
+              {
+                "title": "1904 Cedar Heights · Synthèse des 3 visites vendeur",
+                "meta": "Prêt avant midi",
+                "body": "Les trois agents saluent la luminosité et la cuisine. Deux demandent l’âge du toit (2021) et la réserve syndic."
+              }
+            ],
+            "exclusion": "88 Pinecrest Terrace (15 k$ verbaux) reste écarté tant qu’aucun avenant signé n’est reçu."
+          },
+          "noiseSummary": {
+            "chip": "Voir le résumé du bruit filtré",
+            "userMessage": "Montre ce qui a été classé dans les 127 messages prestataires.",
+            "agentReply": "Les 127 messages courants ont été regroupés en 3 journaux calmes consultables en 10 secondes.",
+            "drawerTitle": "Activité courante classée (127 messages)",
+            "items": [
+              {
+                "title": "64 SMS staging et ménage",
+                "meta": "Archivés sur les fiches biens",
+                "body": "Confirmations d’enlèvement mobilier et retouches peinture sur 4 mandats actifs."
+              },
+              {
+                "title": "38 confirmations automatiques de visites",
+                "meta": "Synchronisées au calendrier",
+                "body": "Retraits boîte à clés et confirmations sans question ouverte."
+              },
+              {
+                "title": "25 notes photographe et codes d’accès",
+                "meta": "Aucune action courtier",
+                "body": "Séance crépuscule déplacée à jeudi 17 h 30 et code portail enregistré."
+              }
+            ],
+            "exclusion": "Aucune offre, date d’inspection ou alerte bancaire n’a été classée en routine."
+          }
+        }
+      },
+      "software": {
+        "label": "Logiciel",
+        "overviewTab": "Contrôle v2.14",
+        "channel": "Slack · 9 h 10",
+        "effort": "Effort manuel illustratif : ~2,5 h -> 16 s",
+        "prompt": "Pouvons-nous livrer la version v2.14 vendredi sans risque, ou des PR fusionnées présentent-elles un verrou de migration ou des tests manquants ?",
+        "reply": "Audité 17 PR fusionnées, migrations SQL et journaux CI pour v2.14. 14 PR sont prêtes, 2 demandent correctif ou accord et DEMO-PR #426 est retenue faute de log de tenue mémoire.",
+        "headline": "14 PR sur 17 prêtes pour v2.14. 1 verrou SQL et 1 log manquant bloquent la sortie.",
+        "scope": "Candidat v2.14 · 17 PR fusionnées · USD · Exemple illustratif",
+        "kpis": [
+          {
+            "value": "14 PR prêtes",
+            "label": "CI verte et rollback validé"
+          },
+          {
+            "value": "2 PR signalées",
+            "label": "Verrou index + écart TVA UE"
+          },
+          {
+            "value": "1 PR retenue",
+            "label": "Log mémoire staging manquant"
+          }
+        ],
+        "chartTitle": "Préparation de la sortie v2.14",
+        "chartUnit": "17 PR fusionnées",
+        "bars": {
+          "clearPrs": {
+            "label": "Prêtes à livrer (incl. DEMO-PR #418)",
+            "value": "14 PR"
+          },
+          "pr424": {
+            "label": "DEMO-PR #424 · Migration 049",
+            "value": "Verrou ~45 s"
+          },
+          "pr421": {
+            "label": "DEMO-PR #421 · Arrondi TVA UE",
+            "value": "Écart 0,01 $"
+          },
+          "pr426": {
+            "label": "DEMO-PR #426 · Worker export lot",
+            "value": "Retenu (sans log)"
+          }
+        },
+        "columns": [
+          "Pull request",
+          "Périmètre",
+          "Contrôle risque",
+          "Statut sortie"
+        ],
+        "rows": {
+          "pr418": {
+            "name": "DEMO-PR #418 · File de reprise Webhook",
+            "metric": "Paiements",
+            "detail": "Clé d’idempotence et tests rejeu verts.",
+            "note": "Prêt à livrer"
+          },
+          "pr424": {
+            "name": "DEMO-PR #424 · Migration 049",
+            "metric": "Postgres",
+            "detail": "Index non concurrent verrouille invoices ~45 s.",
+            "note": "Patch CONCURRENTLY prêt"
+          },
+          "pr421": {
+            "name": "DEMO-PR #421 · Arrondi TVA UE",
+            "metric": "Checkout",
+            "detail": "Décale la TVA multi-lignes de 0,01 $ USD.",
+            "note": "Accord Finance requis"
+          },
+          "pr426": {
+            "name": "DEMO-PR #426 · Worker export lot",
+            "metric": "Workers",
+            "detail": "Journal mémoire staging 24 h absent.",
+            "note": "Tag bloqué"
+          }
+        },
+        "boundary": "Quatorze PR ont validé CI et rollback. Couper v2.14 maintenant verrouillerait la table invoices ~45 secondes avec la Migration 049 et livrerait DEMO-PR #426 sans profil mémoire vérifié.",
+        "nextAction": "Patch CONCURRENTLY et check-list #release-v214 préparés.",
+        "followups": {
+          "migrationPatch": {
+            "chip": "Voir le patch CONCURRENTLY",
+            "userMessage": "Affiche la réécriture non bloquante CONCURRENTLY de la Migration 049.",
+            "agentReply": "Préparé le SQL non bloquant sans transaction pour validation par le Staff Engineer.",
+            "drawerTitle": "Patch SQL préparé : Migration 049 (DEMO-PR #424)",
+            "items": [
+              {
+                "title": "migrations/049_invoices_org_due_idx.sql",
+                "meta": "Supprime le verrou écriture ~45 s sur invoices",
+                "body": "-- migrate:no-transaction\nCREATE INDEX CONCURRENTLY IF NOT EXISTS idx_invoices_org_due ON invoices (org_id, due_date)"
+              },
+              {
+                "title": "Commande de retour arrière sûre",
+                "meta": "Sans interruption de service",
+                "body": "DROP INDEX CONCURRENTLY IF EXISTS idx_invoices_org_due"
+              }
+            ],
+            "exclusion": "Diff préparé uniquement en brouillon. Le tag reste bloqué jusqu’à validation humaine et CI verte."
+          },
+          "releaseChecklist": {
+            "chip": "Préparer la check-list #release-v214",
+            "userMessage": "Rédige la check-list #release-v214 avec les responsables attendus.",
+            "agentReply": "Rédigé le point pour #release-v214 avec les 3 blocages et propriétaires avant tag.",
+            "drawerTitle": "Message Slack préparé : check-list #release-v214",
+            "items": [
+              {
+                "title": "1. Staff Eng · Valider Migration 049 (DEMO-PR #424)",
+                "meta": "Statut : Patch prêt",
+                "body": "Passer CREATE INDEX en CONCURRENTLY pour garder les écritures actives."
+              },
+              {
+                "title": "2. Finance · Valider écart 0,01 $ TVA UE (DEMO-PR #421)",
+                "meta": "Statut : Accord attendu",
+                "body": "Confirmer l’alignement d’arrondi ligne par ligne avec la règle comptable T4."
+              },
+              {
+                "title": "3. Plateforme · Joindre le log staging 24 h (DEMO-PR #426)",
+                "meta": "Statut : Retenu",
+                "body": "Publier la courbe mémoire RSS avant de lever le blocage."
+              }
+            ],
+            "exclusion": "Rien n’est publié sur Slack ni fusionné sans feu vert du responsable ingénierie."
+          }
+        }
+      },
+      "content": {
+        "label": "Contenu",
+        "overviewTab": "Contrôle publication",
+        "channel": "Slack · 9 h 40",
+        "effort": "Effort manuel illustratif : ~2,5 h -> 15 s",
+        "prompt": "Compare nos vidéos et articles du mois dernier avec la rétention et les livrables sponsors : qu’est-ce qui glisse avant la fenêtre de vendredi ?",
+        "reply": "Vérifié 8 publications prévues, courbes de rétention et briefs sponsors. 6 sont prêtes pour vendredi, 1 demande un calage sous-titres et 1 lecture sponsor (3 200 $ USD) est retenue.",
+        "headline": "6 sorties sur 8 sont prêtes. 1 script sponsor et 1 QC sous-titres bloquent vendredi.",
+        "scope": "Audit mensuel · 8 publications prévues · USD · Exemple illustratif",
+        "kpis": [
+          {
+            "value": "6 prêtes",
+            "label": "Audio, sous-titres et liens vérifiés"
+          },
+          {
+            "value": "1 QC sous-titres",
+            "label": "6 décalages repérés"
+          },
+          {
+            "value": "1 retenue",
+            "label": "Script sponsor 3 200 $ non signé"
+          }
+        ],
+        "chartTitle": "Rétention et validation des sorties vendredi",
+        "chartUnit": "% rétention et statut",
+        "bars": {
+          "vid19": {
+            "label": "DEMO-VID-19 · Analyse terrain vidéo",
+            "value": "64% rétention"
+          },
+          "art42": {
+            "label": "DEMO-ART-42 · Guide d’achat T4",
+            "value": "58% lecture"
+          },
+          "vid22": {
+            "label": "DEMO-VID-22 · Tutoriel installation",
+            "value": "6 correctifs QC"
+          },
+          "spn08": {
+            "label": "DEMO-SPN-08 · Lecture sponsor",
+            "value": "3 200 $ (Retenu)"
+          }
+        },
+        "columns": [
+          "Livrable",
+          "Format et mesure",
+          "Contrôle contrat & QC",
+          "Publication"
+        ],
+        "rows": {
+          "vid19": {
+            "name": "DEMO-VID-19 · Analyse terrain",
+            "metric": "Vidéo · 64% rét.",
+            "detail": "Lien sponsor, chapitres et sous-titres vérifiés.",
+            "note": "Prêt (Ven 9 h)"
+          },
+          "art42": {
+            "name": "DEMO-ART-42 · Guide d’achat T4",
+            "metric": "Article · 58% lect.",
+            "detail": "9 fiches techniques et citations vérifiées.",
+            "note": "Prêt (Ven 10 h)"
+          },
+          "vid22": {
+            "name": "DEMO-VID-22 · Tutoriel complet",
+            "metric": "Vidéo · 18 min",
+            "detail": "6 décalages de sous-titres détectés.",
+            "note": "Passe QC 15 min"
+          },
+          "spn08": {
+            "name": "DEMO-SPN-08 · Lecture mi-vidéo",
+            "metric": "Sponsor · 3 200 $",
+            "detail": "Points clés révisés non signés.",
+            "note": "Publication en pause"
+          }
+        },
+        "boundary": "Six publications sur huit ont validé les contrôles éditoriaux et liens. La lecture de 3 200 $ reste en pause sans accord écrit du sponsor, et DEMO-VID-22 demande 15 minutes de recalage.",
+        "nextAction": "Relance sponsor et liste de codes temporels préparées.",
+        "followups": {
+          "sponsorNudge": {
+            "chip": "Voir la relance sponsor et la liste QC",
+            "userMessage": "Affiche la relance d’accord sponsor et les 6 codes temporels à corriger.",
+            "agentReply": "Rédigé une note courte pour le sponsor avec échéance jeudi 16 h et listé les 6 décalages sous-titres.",
+            "drawerTitle": "Relance sponsor et fiche QC préparées",
+            "items": [
+              {
+                "title": "Brouillon : Contact sponsor · DEMO-SPN-08 (3 200 $)",
+                "meta": "Échéance : Jeu 16 h 00",
+                "body": "Voici le script révisé de 45 secondes avec la spécification mise à jour. Merci de confirmer avant jeudi 16 h pour maintenir vendredi matin."
+              },
+              {
+                "title": "Liste QC · DEMO-VID-22 (6 décalages)",
+                "meta": "Temps estimé : 15 min",
+                "body": "Décalage de +1,4 s repéré à 04:12, 07:48, 10:05, 12:30, 14:55 et 16:40 après coupe B-roll."
+              }
+            ],
+            "exclusion": "DEMO-SPN-08 reste suspendu de la mise en ligne tant que l’accord écrit n’est pas enregistré."
+          },
+          "retentionBreakdown": {
+            "chip": "Voir la rétention par format",
+            "userMessage": "Montre la répartition de rétention du mois dernier par format.",
+            "agentReply": "Les analyses terrain mènent avec 64% de rétention moyenne, devant les récaps courts (41%), générant 72% des inscriptions newsletter.",
+            "drawerTitle": "Rétention mensuelle par format",
+            "items": [
+              {
+                "title": "Vidéos d’analyse terrain · 64% rétention",
+                "meta": "72% des nouveaux abonnés",
+                "body": "L’audience reste sur la section test pratique. Conserver 2 analyses par mois."
+              },
+              {
+                "title": "Guides d’achat longs · 58% lecture complète",
+                "meta": "4,8 min de lecture moyenne",
+                "body": "Les tableaux comparatifs génèrent le meilleur taux de clic."
+              },
+              {
+                "title": "Récaps courts · 41% rétention",
+                "meta": "Décrochage après 90 s",
+                "body": "Réduire l’intro de 25 s et ouvrir directement sur le résultat du test."
+              }
+            ],
+            "exclusion": "Toute modification du calendrier éditorial exige la validation du rédacteur en chef."
+          }
+        }
       }
     }
   }
